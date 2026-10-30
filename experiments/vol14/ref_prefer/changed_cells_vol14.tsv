@@ -1,0 +1,12 @@
+id	page	col	slot	char_cur	char_new	admit_cur	admit_new	channel_new	doubts_new	cov_new
+vol14:215:9:17	215	9	17	書	㳫	True	True	coord_fallback	lane_coord_fallback	0.9754
+vol14:110:6:18	110	6	18	則	期	True	True	coord_fallback	lane_coord_fallback	0.9459
+vol14:186:3:6	186	3	6	一	綱	True	False	None	库 unsure(cov=0.903);ctx_guard_ref;group_flow_abstain	0.9027
+vol14:186:3:15	186	3	15	二	秋	True	False	None	库 unsure(cov=0.906);ctx_guard_ref;group_flow_abstain	0.9063
+vol14:21:6:16	21	6	16	姑	㚲	True	True	coord_fallback	lane_coord_fallback	0.9853
+vol14:31:7:5	31	7	5	實	貫	True	True	coord_fallback	lane_coord_fallback	0.9589
+vol14:227:9:21	227	9	21	時	睦	True	True	coord_fallback	lane_coord_fallback	0.951
+vol14:117:9:21	117	9	21	事	牽	True	True	coord_fallback	lane_coord_fallback	0.9366
+vol14:6:2:20	6	2	20	狀	𣢾	True	True	coord_fallback	lane_coord_fallback	0.9095
+vol14:196:9:20	196	9	20	日	曰	False	False	None	库 unsure(cov=0.963);near_form;ctx_guard_ref;group_flow_weak	0.9627
+vol14:98:7:17	98	7	17	相	𣏌	True	True	coord_fallback	lane_coord_fallback	0.9836

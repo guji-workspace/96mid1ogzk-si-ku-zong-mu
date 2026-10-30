@@ -1,0 +1,375 @@
+{"id": "vol05:139:5:21", "sec": "s4", "cls": "第4节·看图判错", "now": "十", "sug": "士", "why": "看图判错：放行字「十」→「士」（進士）", "ctx": "康熙丙辰進【十】"}
+{"id": "vol05:175:1:5a", "sec": "s4", "cls": "第4节·看图判错", "now": "岀", "sug": "山", "why": "看图判错：放行字「岀」→「山」（山西巡撫）", "ctx": "易說十卷【岀】採西進巡本"}
+{"id": "vol05:98:1:8a", "sec": "s4", "cls": "第4节·看图判错", "now": "折", "sug": "浙", "why": "看图判错：放行字「折」→「浙」（浙江巡撫採進本）", "ctx": "眞傳一卷□【折】採江進巡本"}
+{"id": "vol05:104:5:5a", "sec": "s4", "cls": "第4节·看图判错", "now": "雨", "sug": "兩", "why": "看图判错：放行字「雨」→「兩」（兩江總督採進本）", "ctx": "原易二卷□【雨】採江進總本"}
+{"id": "vol05:55:1:2", "sec": "s4", "cls": "第4节·看图看不清", "now": "一", "sug": "", "why": "看图看不清：patch 只剩一横", "ctx": "【一】卜經卦爻辭"}
+{"id": "vol05:115:5:21b", "sec": "s4", "cls": "第4节·看图看不清", "now": "十", "sug": "", "why": "看图看不清：patch 破损", "ctx": "其僅授四待【十】"}
+{"id": "vol05:188:2:9", "sec": "s4", "cls": "第4节·看图看不清", "now": "句", "sug": "", "why": "看图看不清：patch 右半缺", "ctx": "條之下多名【句】標湜附二字"}
+{"id": "vol05:68:4:3", "sec": "s4", "cls": "第4节·看图看不清", "now": "言", "sug": "", "why": "看图看不清：patch 只有上半", "ctx": "□【言】惟說上下經"}
+{"id": "vol05:62:1:6b", "sec": "s4", "cls": "第4节·看图看不清", "now": "探", "sug": "採", "why": "看图看不清：探/採 形近，上下文「採進本」", "ctx": "解二卷□江【探】蘇進巡本撫"}
+{"id": "vol05:104:8:7a", "sec": "s4", "cls": "第4节·看图看不清", "now": "丙", "sug": "內", "why": "看图看不清：丙/內：上下文「內府藏本」，patch 顶有横似丙", "ctx": "義十二卷□【丙】藏府本"}
+{"id": "vol05:89:1:8", "sec": "s4", "cls": "第4节·看图看不清", "now": "次", "sug": "坎", "why": "看图看不清：次/坎：上下文「坎卦象爻」，patch 左部看不清", "ctx": "圖合參要旨【次】卦象爻定詞"}
+{"id": "vol05:86:9:17", "sec": "s4", "cls": "第4节·看图看不清", "now": "日", "sug": "曰", "why": "看图看不清：日/曰 看不清，上下文「者曰」", "ctx": "理有闡發者【日】附異其互"}
+{"id": "vol05:3:1:1", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "欽", "why": "occluded · 库候选 𩆷 甄 𧆔 𧅺", "ctx": "【欽】定四庫全書"}
+{"id": "vol05:3:1:2", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "定", "why": "occluded · 库候选 編", "ctx": "欽【定】四庫全書總"}
+{"id": "vol05:3:1:3", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "四", "why": "occluded · 库候选 蘇", "ctx": "欽定【四】庫全書總目"}
+{"id": "vol05:3:1:4", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "庫", "why": "occluded · 库候选 庫 䖂 𧽝 卛", "ctx": "欽定四【庫】全書總目卷"}
+{"id": "vol05:3:1:5", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "全", "why": "occluded · 库候选 𥃣 𦧅 𩆒 𧕶", "ctx": "欽定四庫【全】書總目卷八"}
+{"id": "vol05:3:1:6", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "書", "why": "occluded · 库候选 𧹺 𩇇 𮄿 𧲟", "ctx": "欽定四庫全【書】總目卷八□"}
+{"id": "vol05:3:1:7", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "總", "why": "occluded · 库候选 總 纚", "ctx": "定四庫全書【總】目卷八□□"}
+{"id": "vol05:3:1:8", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "目", "why": "occluded · 库候选 藏 𣌠", "ctx": "四庫全書總【目】卷八□□□"}
+{"id": "vol05:3:1:9", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "卷", "why": "occluded · 库候选 卷", "ctx": "庫全書總目【卷】八□□□理"}
+{"id": "vol05:3:1:10", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "八", "why": "occluded · 库候选 濂", "ctx": "全書總目卷【八】□□□理□"}
+{"id": "vol05:3:1:11", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "", "why": "occluded · 库候选 𧲕", "ctx": "書總目卷八【？】□□理□"}
+{"id": "vol05:3:1:12", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "", "why": "occluded · 库候选 𩁫", "ctx": "總目卷八□【？】□理□"}
+{"id": "vol05:3:1:13", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "", "why": "occluded · 库候选 𡬛", "ctx": "目卷八□□【？】理□"}
+{"id": "vol05:3:5:10", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "鬱", "why": "occluded · 库候选 𢒻 鬱 鬰 䆐", "ctx": "㙔撰謀㙔字【鬱】儀寧獻王七"}
+{"id": "vol05:3:7:6", "sec": "occluded", "cls": "印章遮挡", "now": "", "sug": "㫖", "why": "occluded · 库候选 㫖 旨 昔 董", "ctx": "□□十翼大【㫖】欲稍還古義"}
+{"id": "vol05:3:1:14", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "理", "why": "库里没有这个字；ctx_garble_shape · 库候选 理", "ctx": "卷八□□□【理】□"}
+{"id": "vol05:3:5:21", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "一", "why": "库里没有这个字；ctx_garble_shape · 库候选 一", "ctx": "世孫萬厯間【一】"}
+{"id": "vol05:4:5:13", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "ji_yi_si_ctx_review · 库候选 巳 己 已", "ctx": "故曰履虎尾【巳】穿鑿附會至"}
+{"id": "vol05:4:6:18", "sec": "other", "cls": "其余", "now": "", "sug": "𤓰", "why": "库 unsure(cov=0.936)；shadow_veto · 库候选 瓜 風 𰢛 𤓰", "ctx": "離爲大腹匏【𤓰】之象則"}
+{"id": "vol05:4:8:10", "sec": "other", "cls": "其余", "now": "", "sug": "瓜", "why": "库 unsure(cov=0.959)；上下文 margin 不足(0.41) · 库候选 瓜 風 𱍸 𰢛", "ctx": "大腹而生匏【瓜】因匏瓜而牽"}
+{"id": "vol05:4:8:13", "sec": "other", "cls": "其余", "now": "", "sug": "瓜", "why": "库 unsure(cov=0.982)；上下文 margin 不足(0.38) · 库候选 瓜 風 服 𰢛", "ctx": "生匏瓜因匏【瓜】而牽合於繫"}
+{"id": "vol05:4:9:21", "sec": "other", "cls": "其余", "now": "", "sug": "垂", "why": "库 unsure(cov=0.875)；ctx_garble_shape · 库候选 垂", "ctx": "曲乎又解困【垂】"}
+{"id": "vol05:5:6:19", "sec": "other", "cls": "其余", "now": "", "sug": "確", "why": "库 unsure(cov=0.984)；上下文 margin 不足(0.15) · 库候选 確 𮁎 蕥 離", "ctx": "終旣濟未濟【確】有義"}
+{"id": "vol05:8:4:12", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 己 巳 已", "ctx": "衍舊說間出【已】意亦了不異"}
+{"id": "vol05:10:9:9", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𫈉", "why": "库里没有这个字；ctx_garble_shape · 库候选 𫈉", "ctx": "釋文句也次【𫈉】𤼿意者推闡"}
+{"id": "vol05:10:9:10", "sec": "other", "cls": "其余", "now": "", "sug": "𤼿", "why": "库 unsure(cov=0.876)；ctx_garble_shape · 库候选 𤼿", "ctx": "文句也次𫈉【𤼿】意者推闡大"}
+{"id": "vol05:12:1:4", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "絜", "why": "库 unsure(cov=0.944)；上下文 margin 不足(0.19)；replace_align · 库候选 絜 潔 㓗 藻", "ctx": "頗【絜】淨不支而隨"}
+{"id": "vol05:12:9:19", "sec": "near_form", "cls": "形近字", "now": "", "sug": "臼", "why": "库 same 但准入被拦(cov=0.996, wmax=8.1)；near_form · 库候选 曰 臼 日 目", "ctx": "解亢龍有悔【臼】亢而"}
+{"id": "vol05:13:3:12", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.986)；上下文 margin 不足(0.45) · 库候选 𫎇 家", "ctx": "思雖履盛滿【𫎇】譏謗冒天下"}
+{"id": "vol05:13:9:15", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "ji_yi_si_ctx_review · 库候选 巳 己 已", "ctx": "有像象管見【巳】著錄是書雖"}
+{"id": "vol05:14:5:14", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 巳 己 已", "ctx": "列九圖後儒【已】不免異同一"}
+{"id": "vol05:19:6:5", "sec": "other", "cls": "其余", "now": "", "sug": "慨", "why": "库 unsure(cov=0.971)；上下文 margin 不足(0.42) · 库候选 慨 槪 慨 概", "ctx": "寓其【慨】也前有錢一"}
+{"id": "vol05:22:6:16", "sec": "near_form", "cls": "形近字", "now": "", "sug": "日", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.38)；near_form · 库候选 日 曰 目", "ctx": "易附見書前【日】辭會卽經傳"}
+{"id": "vol05:22:9:16", "sec": "near_form", "cls": "形近字", "now": "", "sug": "日", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.16)；near_form · 库候选 日 曰 目", "ctx": "象曰圖書數【日】總論曰畫象"}
+{"id": "vol05:23:4:3", "sec": "other", "cls": "其余", "now": "", "sug": "微", "why": "库 unsure(cov=0.985)；上下文 margin 不足(0.23) · 库候选 微 徵 徹", "ctx": "玩易【微】言摘抄六卷"}
+{"id": "vol05:23:7:21", "sec": "near_form", "cls": "形近字", "now": "", "sug": "目", "why": "库 unsure(cov=0.998)；上下文 margin 不足(0.28)；near_form · 库候选 目 自 曰", "ctx": "人論說未嘗【目】"}
+{"id": "vol05:24:1:7", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 己 巳", "ctx": "代講義而【已】"}
+{"id": "vol05:24:7:15", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己", "ctx": "經解易根本【已】謬其是非不"}
+{"id": "vol05:27:2:14", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "種", "why": "库 unsure(cov=0.966)；上下文 margin 不足(0.57)；replace_align · 库候选 種 种 稱", "ctx": "易學之第六【種】也多取通書"}
+{"id": "vol05:27:2:21", "sec": "other", "cls": "其余", "now": "", "sug": "䝉", "why": "库 unsure(cov=0.974)；ctx_guard_ref · 库候选 𫎇 蒙", "ctx": "多取通書正【䝉】"}
+{"id": "vol05:27:3:17", "sec": "other", "cls": "其余", "now": "", "sug": "䝉", "why": "库 unsure(cov=0.977)；ctx_guard_ref · 库候选 𫎇 蒙", "ctx": "一名易通正【䝉】亦多詮解"}
+{"id": "vol05:29:4:6", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 巳 已 己", "ctx": "推求不【已】則以家在閩"}
+{"id": "vol05:29:8:5", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 己 巳", "ctx": "當時【已】不甚行歟□"}
+{"id": "vol05:31:6:2", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己", "ctx": "□【已】矣□"}
+{"id": "vol05:32:8:19", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己", "ctx": "傳雖本舊說【已】失先"}
+{"id": "vol05:35:3:19", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "己", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.04)；near_form · 库候选 己 已 巳", "ctx": "諸家而參以【己】意其"}
+{"id": "vol05:35:8:5", "sec": "other", "cls": "其余", "now": "", "sug": "邦", "why": "库 unsure(cov=0.986)；上下文 margin 不足(0.41) · 库候选 邦 䢴 刋 刊", "ctx": "明王【邦】柱江柟同撰"}
+{"id": "vol05:36:6:15", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "己", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.30)；near_form · 库候选 己 巳 已", "ctx": "徒生轇轕而【己】"}
+{"id": "vol05:37:7:9", "sec": "other", "cls": "其余", "now": "", "sug": "陳", "why": "库 unsure(cov=0.941)；上下文 margin 不足(0.38) · 库候选 陳 𡻯 䗮 𤿶", "ctx": "楊瞿崍撰瞿【陳】字稚實晉江"}
+{"id": "vol05:37:8:20", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.946)；ctx_garble_rare · 库候选 𫎇 𬟃 霥 𰪓", "ctx": "之父著易經【𫎇】筌"}
+{"id": "vol05:38:2:5", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "敘", "why": "库 unsure(cov=0.977)；上下文 margin 不足(0.33)；replace_align · 库候选 敘 叙 叔 板", "ctx": "可以【敘】疇亦可以畫"}
+{"id": "vol05:38:2:17", "sec": "other", "cls": "其余", "now": "", "sug": "圓", "why": "库 unsure(cov=0.974)；shadow_veto · 库候选 圓 圖 因 䠬", "ctx": "以及橫圖圖【圓】逆數順數"}
+{"id": "vol05:39:7:9", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "辦", "why": "库 unsure(cov=0.958)；上下文 margin 不足(0.34)；replace_align · 库候选 辦 辨 辩 𠆉", "ctx": "戸部主事以【辦】倪嘉慶𡸊諸"}
+{"id": "vol05:39:7:13", "sec": "other", "cls": "其余", "now": "", "sug": "𡸊", "why": "库 unsure(cov=0.930)；上下文 margin 不足(0.28) · 库候选 𡸊 𡨚 寃 究", "ctx": "以辦倪嘉慶【𡸊】諸外旋陞南"}
+{"id": "vol05:39:7:14", "sec": "near_form", "cls": "形近字", "now": "", "sug": "諸", "why": "库 unsure(cov=0.947)；上下文 margin 不足(0.40)；near_form · 库候选 諸 謫 諭 謪", "ctx": "辦倪嘉慶𡸊【諸】外旋陞南京"}
+{"id": "vol05:41:7:3", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 己 巳", "ctx": "□【已】以其無着天"}
+{"id": "vol05:41:9:8", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.979)；上下文 margin 不足(0.19) · 库候选 𫎇 蒙", "ctx": "界自開朗論【𫎇】卦云屯者混"}
+{"id": "vol05:41:9:20", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.978)；上下文 margin 不足(0.02) · 库候选 𫎇 蒙", "ctx": "之世宜治也【𫎇】者"}
+{"id": "vol05:43:8:18", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 巴", "ctx": "家講義貫以【已】說於本"}
+{"id": "vol05:45:2:20", "sec": "other", "cls": "其余", "now": "", "sug": "𰧚", "why": "库 unsure(cov=0.895)；上下文 margin 不足(0.01) · 库候选 𰧚 𭆔 𫻒", "ctx": "萬厯壬子舉【𰧚】人"}
+{"id": "vol05:45:5:17", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𧌾", "why": "库里没有这个字；ctx_garble_shape · 库候选 𧌾", "ctx": "卷及說卦傳【𧌾】尋𤯗序卦"}
+{"id": "vol05:45:5:18", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "尋", "why": "库里没有这个字；ctx_garble_shape · 库候选 尋", "ctx": "及說卦傳𧌾【尋】𤯗序卦"}
+{"id": "vol05:45:5:19", "sec": "other", "cls": "其余", "now": "", "sug": "𤯗", "why": "库 unsure(cov=0.875)；ctx_garble_shape · 库候选 𤯗", "ctx": "說卦傳𧌾尋【𤯗】序卦"}
+{"id": "vol05:45:7:21", "sec": "variant", "cls": "异体／通道", "now": "", "sug": "𤀋", "why": "库 unsure(cov=0.948)；上下文 margin 不足(0.09)；replace_align；ref_lib_variant · 库候选 𤀋 𭳈 漺 滊", "ctx": "附會河洛推【𤀋】"}
+{"id": "vol05:45:9:8", "sec": "other", "cls": "其余", "now": "", "sug": "渺", "why": "库 unsure(cov=0.965)；上下文 margin 不足(0.00) · 库候选 渺 𣺌 𠋝 𣻾", "ctx": "示敎之本㫖【渺】不知其所在"}
+{"id": "vol05:45:9:20", "sec": "other", "cls": "其余", "now": "", "sug": "寧", "why": "库 unsure(cov=0.956)；上下文 margin 不足(0.12) · 库候选 寧 阜 𮮲 皐", "ctx": "此爲作易之【寧】小"}
+{"id": "vol05:45:9:21", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "小", "why": "库里没有这个字；ctx_garble_shape · 库候选 小", "ctx": "爲作易之寧【小】"}
+{"id": "vol05:46:3:17", "sec": "other", "cls": "其余", "now": "", "sug": "負", "why": "库 unsure(cov=0.981)；上下文 margin 不足(0.08) · 库候选 負 賁 貢 賈", "ctx": "書豈龍馬所【負】一圖而有"}
+{"id": "vol05:46:7:5a", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𡈈", "why": "库里没有这个字；ctx_garble_shape · 库候选 𡈈", "ctx": "汪卷啟數淑【𡈈】家浙藏江本"}
+{"id": "vol05:46:8:5", "sec": "other", "cls": "其余", "now": "", "sug": "潤", "why": "库 unsure(cov=0.966)；上下文 margin 不足(0.03) · 库候选 潤 𤁵 𤄃 𤃷", "ctx": "□明程玉【潤】撰玉潤字鉉"}
+{"id": "vol05:46:8:10", "sec": "other", "cls": "其余", "now": "", "sug": "鉉", "why": "库 unsure(cov=0.944)；上下文 margin 不足(0.42) · 库候选 鉉 铉 絃", "ctx": "潤撰玉潤字【鉉】吉常熟人萬"}
+{"id": "vol05:46:8:20", "sec": "other", "cls": "其余", "now": "", "sug": "十", "why": "库 same 但准入被拦(cov=0.998, wmax=19.5) · 库候选 十", "ctx": "萬厯癸丑進【十】亠"}
+{"id": "vol05:46:8:21", "sec": "other", "cls": "其余", "now": "", "sug": "亠", "why": "库 unsure(cov=0.942)；上下文 margin 不足(0.00) · 库候选 亠 𰀁", "ctx": "厯癸丑進十【亠】"}
+{"id": "vol05:49:1:15", "sec": "near_form", "cls": "形近字", "now": "", "sug": "曰", "why": "护栏:never_match；库 unsure(cov=0.999)；上下文 margin 不足(0.61)；near_form；iron_confusable_ref · 库候选 曰 目 日", "ctx": "中官邸多暇【曰】以樂玩爲業"}
+{"id": "vol05:49:3:7", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 己 已 巳", "ctx": "□獨楊簡之【已】易蘇軾之易"}
+{"id": "vol05:49:3:21", "sec": "other", "cls": "其余", "now": "", "sug": "博", "why": "库 unsure(cov=0.964)；上下文 margin 不足(0.03) · 库候选 博 簿 海 糐", "ctx": "之易筌鄒德【博】"}
+{"id": "vol05:49:8:18", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "己", "why": "护栏:conflict；库 unsure(cov=0.998)；上下文 margin 不足(0.12)；near_form · 库候选 己 已 巳", "ctx": "人之說斷以【己】意許譽"}
+{"id": "vol05:51:5:5", "sec": "other", "cls": "其余", "now": "", "sug": "慨", "why": "库 unsure(cov=0.965)；上下文 margin 不足(0.51) · 库候选 慨 概 槪 惟", "ctx": "事感【慨】激烈其講象"}
+{"id": "vol05:52:8:14", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "ji_yi_si_ctx_review · 库候选 巳 巴", "ctx": "稱易當從自【巳】性徹入不可"}
+{"id": "vol05:53:8:7", "sec": "other", "cls": "其余", "now": "", "sug": "傳", "why": "库 unsure(cov=0.966)；上下文 margin 不足(0.02) · 库候选 傳 傅", "ctx": "據惟雜卦【傳】古音考一篇"}
+{"id": "vol05:53:9:13", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.983)；上下文 margin 不足(0.07) · 库候选 𫎇 蒙", "ctx": "而不失其居【𫎇】雜而著第謂"}
+{"id": "vol05:54:1:9", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己", "ctx": "引詩蟋蟀無【已】太康職思其"}
+{"id": "vol05:54:7:16", "sec": "other", "cls": "其余", "now": "", "sug": "確", "why": "库 unsure(cov=0.978)；上下文 margin 不足(0.41) · 库候选 確 雜 瓘", "ctx": "知其考辨之【確】而惜非𰀁人"}
+{"id": "vol05:54:7:20", "sec": "other", "cls": "其余", "now": "", "sug": "𰀁", "why": "库 unsure(cov=0.880)；ctx_garble_shape · 库候选 𰀁", "ctx": "之確而惜非【𰀁】人"}
+{"id": "vol05:54:7:21", "sec": "near_form", "cls": "形近字", "now": "", "sug": "人", "why": "库 unsure(cov=0.976)；上下文 margin 不足(0.37)；near_form · 库候选 人 入", "ctx": "確而惜非𰀁【人】"}
+{"id": "vol05:55:9:6", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𠚧", "why": "库里没有这个字；ctx_garble_shape · 库候选 𠚧", "ctx": "□【𠚧】韣𨤍𡬞□□"}
+{"id": "vol05:55:9:7", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "韣", "why": "库里没有这个字；ctx_garble_shape · 库候选 韣", "ctx": "□𠚧【韣】𨤍𡬞□□"}
+{"id": "vol05:55:9:10", "sec": "other", "cls": "其余", "now": "", "sug": "𨤍", "why": "库 unsure(cov=0.890)；上下文 margin 不足(0.00) · 库候选 𨤍 釃 𨣷", "ctx": "□𠚧韣【𨤍】𡬞□□"}
+{"id": "vol05:55:9:11", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𡬞", "why": "库里没有这个字；ctx_garble_shape · 库候选 𡬞", "ctx": "□𠚧韣𨤍【𡬞】□□"}
+{"id": "vol05:56:3:2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𧟩", "why": "库里没有这个字；ctx_garble_shape · 库候选 𧟩", "ctx": "□【𧟩】十二篇之數"}
+{"id": "vol05:57:2:17", "sec": "other", "cls": "其余", "now": "", "sug": "孤", "why": "库 unsure(cov=0.976)；上下文 margin 不足(0.00) · 库候选 孤 弧 掋 挀", "ctx": "卷究爲單詞【孤】證經傳别"}
+{"id": "vol05:57:7:18", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 巴", "ctx": "實則臆說而【已】矣"}
+{"id": "vol05:57:8:8a", "sec": "other", "cls": "其余", "now": "", "sug": "𨽾", "why": "库 unsure(cov=0.932)；shadow_veto · 库候选 𨽾 隷 裁", "ctx": "註十卷直採【𨽾】進總本督"}
+{"id": "vol05:59:3:18", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 巳 已 巴", "ctx": "編綴成帙而【已】□"}
+{"id": "vol05:61:1:11", "sec": "other", "cls": "其余", "now": "", "sug": "𨬿", "why": "库 unsure(cov=0.909)；shadow_veto · 库候选 𨬿 𨯒 鋨 𮢾", "ctx": "之撰安之字【𨬿】庵夷陵人天"}
+{"id": "vol05:61:2:15", "sec": "variant", "cls": "异体／通道", "now": "", "sug": "粵", "why": "库 unsure(cov=0.938)；上下文 margin 不足(0.15)；replace_align；ref_lib_variant · 库候选 粵 粤 奥 𫀫", "ctx": "朱由榔僭號【粵】西以爲大學"}
+{"id": "vol05:62:7:7", "sec": "near_form", "cls": "形近字", "now": "", "sug": "日", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.24)；near_form · 库候选 日 曰 目", "ctx": "圃名齋故【日】耨義此書書"}
+{"id": "vol05:63:1:9", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "ji_yi_si_ctx_review · 库候选 已 巳 巴 己", "ctx": "諸說而參以【巳】見然牽合附"}
+{"id": "vol05:63:6:4", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己", "ctx": "以【已】意兼主義理"}
+{"id": "vol05:64:4:8", "sec": "other", "cls": "其余", "now": "", "sug": "奥", "why": "库 unsure(cov=0.975)；上下文 margin 不足(0.32) · 库候选 奥 典 異 奧", "ctx": "爲標識亦無【奥】㫖□"}
+{"id": "vol05:64:8:13", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "ji_yi_si_ctx_review · 库候选 已 巳 巴", "ctx": "知縣鄭友元【巳】入爲御史先"}
+{"id": "vol05:64:9:21", "sec": "other", "cls": "其余", "now": "", "sug": "𠂤", "why": "库 unsure(cov=0.954)；ctx_guard_ref_blank · 库候选 𠂤 自", "ctx": "尙書畢自嚴【𠂤】"}
+{"id": "vol05:67:6:19", "sec": "other", "cls": "其余", "now": "", "sug": "𢓝", "why": "库 unsure(cov=0.945)；shadow_veto · 库候选 佛 侃 從 化", "ctx": "多涉明季纎【𢓝】之習"}
+{"id": "vol05:68:1:11", "sec": "variant", "cls": "异体／通道", "now": "", "sug": "祯", "why": "库 unsure(cov=0.927)；上下文 margin 不足(0.24)；replace_align；ref_lib_variant · 库候选 祯 祺 𩈦 𪱥", "ctx": "元調前則啟【祯】間人也是書"}
+{"id": "vol05:68:1:12", "sec": "near_form", "cls": "形近字", "now": "", "sug": "間", "why": "库 unsure(cov=0.979)；上下文 margin 不足(0.09)；near_form；replace_align · 库候选 間 聞 闢 閣", "ctx": "調前則啟祯【間】人也是書明"}
+{"id": "vol05:69:9:9", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "丗", "why": "库 unsure(cov=0.945)；上下文 margin 不足(0.67)；replace_align · 库候选 丗 出 毌 岀", "ctx": "天爲連山又【丗】邵氏本論之"}
+{"id": "vol05:70:7:8", "sec": "other", "cls": "其余", "now": "", "sug": "荒", "why": "库 unsure(cov=0.947)；上下文 margin 不足(0.60) · 库候选 荒 𮎰 𦬸 蒐", "ctx": "書其說頗近【荒】渺又先天圖"}
+{"id": "vol05:71:2:12", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.974)；上下文 margin 不足(0.47) · 库候选 𫎇 蒙 家", "ctx": "韓邦竒作啟【𫎇】意見五卷推"}
+{"id": "vol05:71:8:9a", "sec": "other", "cls": "其余", "now": "", "sug": "江", "why": "库 unsure(cov=0.980)；上下文 margin 不足(0.15) · 库候选 江 汪", "ctx": "周卷厚數堉【江】藏蘇本"}
+{"id": "vol05:71:8:10a", "sec": "other", "cls": "其余", "now": "", "sug": "蘇", "why": "库 unsure(cov=0.960)；上下文 margin 不足(0.42) · 库候选 蘇 誎 譧 諌", "ctx": "厚數堉江藏【蘇】本"}
+{"id": "vol05:72:1:7", "sec": "other", "cls": "其余", "now": "", "sug": "山", "why": "护栏:never_match；库 unsure(cov=0.998)；上下文 margin 不足(0.31) · 库候选 山 由 出 曲", "ctx": "□戊辰進士【山】兵部主事改"}
+{"id": "vol05:72:3:17", "sec": "near_form", "cls": "形近字", "now": "", "sug": "曰", "why": "护栏:never_match；库 unsure(cov=0.998)；上下文 margin 不足(0.28)；near_form · 库候选 曰 日 目", "ctx": "周易之㫖者【曰】庖然發歸"}
+{"id": "vol05:72:4:7", "sec": "near_form", "cls": "形近字", "now": "", "sug": "曰", "why": "护栏:conflict；库 unsure(cov=1.000)；上下文 margin 不足(0.29)；near_form · 库候选 曰 日 目", "ctx": "□藏之義者【曰】漱然闡連山"}
+{"id": "vol05:72:4:21", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 巳 已 己", "ctx": "蘊者日飶然【已】"}
+{"id": "vol05:73:2:8", "sec": "other", "cls": "其余", "now": "", "sug": "𢑱", "why": "库 unsure(cov=0.953)；上下文 margin 不足(0.45) · 库候选 𢑱 𢑴 彞 霙", "ctx": "者則去之朱【𢑱】尊經義考載"}
+{"id": "vol05:73:5:13", "sec": "near_form", "cls": "形近字", "now": "", "sug": "會", "why": "库 unsure(cov=0.983)；上下文 margin 不足(0.29)；near_form · 库候选 會 曾", "ctx": "權奇字巽倩【會】稽人崇禎辛"}
+{"id": "vol05:74:7:10", "sec": "other", "cls": "其余", "now": "", "sug": "𢑴", "why": "库 unsure(cov=0.958)；上下文 margin 不足(0.07) · 库候选 𢑴 𭑘 𠁊 𦮸", "ctx": "似非足本朱【𢑴】尊經義考惟"}
+{"id": "vol05:75:1:7", "sec": "near_form", "cls": "形近字", "now": "", "sug": "曰", "why": "护栏:never_match；库 unsure(cov=0.999)；上下文 margin 不足(0.65)；near_form · 库候选 曰 目 日", "ctx": "有小引題【曰】霞舟易箋又"}
+{"id": "vol05:75:1:14", "sec": "near_form", "cls": "形近字", "now": "", "sug": "日", "why": "护栏:never_match；库 unsure(cov=0.999)；near_form；ctx_guard_ref；iron_confusable_ref · 库候选 曰 目 日", "ctx": "舟易箋又題【日】十願齋全集"}
+{"id": "vol05:76:1:5", "sec": "other", "cls": "其余", "now": "", "sug": "提", "why": "库 unsure(cov=0.959)；上下文 margin 不足(0.11) · 库候选 提 搜 㨗 𭡈", "ctx": "周易翼簡【提】解十六卷附"}
+{"id": "vol05:76:8:20", "sec": "other", "cls": "其余", "now": "", "sug": "出", "why": "库 same 但准入被拦(cov=0.993, wmax=13.5) · 库候选 出 山", "ctx": "實其八比高【出】□"}
+{"id": "vol05:78:1:18", "sec": "other", "cls": "其余", "now": "", "sug": "十", "why": "库 same 但准入被拦(cov=0.993, wmax=29.1) · 库候选 十", "ctx": "崇禎丁丑進【十】言呈𬻜"}
+{"id": "vol05:78:1:19", "sec": "other", "cls": "其余", "now": "", "sug": "言", "why": "库 unsure(cov=0.928)；上下文 margin 不足(0.20) · 库候选 言 書", "ctx": "禎丁丑進十【言】呈𬻜"}
+{"id": "vol05:78:1:20", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "呈", "why": "库里没有这个字；ctx_garble_shape · 库候选 呈", "ctx": "丁丑進十言【呈】𬻜"}
+{"id": "vol05:78:1:21", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𬻜", "why": "库里没有这个字；ctx_garble_shape · 库候选 𬻜", "ctx": "丑進十言呈【𬻜】"}
+{"id": "vol05:78:9:21", "sec": "other", "cls": "其余", "now": "", "sug": "一", "why": "库 unsure(cov=0.971)；ctx_guard_ref_blank · 库候选 一", "ctx": "然謂四聖本【一】"}
+{"id": "vol05:79:8:13", "sec": "other", "cls": "其余", "now": "", "sug": "𢑴", "why": "库 unsure(cov=0.963)；上下文 margin 不足(0.66) · 库候选 𢑴 彝 彚 彞", "ctx": "不分卷數朱【𢑴】尊經義考作"}
+{"id": "vol05:79:9:17", "sec": "other", "cls": "其余", "now": "", "sug": "𢑴", "why": "库 unsure(cov=0.957)；上下文 margin 不足(0.40) · 库候选 𢑴 彝 𦮸", "ctx": "必非一卷疑【𢑴】尊所見或"}
+{"id": "vol05:81:2:17", "sec": "other", "cls": "其余", "now": "", "sug": "𡺻", "why": "库 unsure(cov=0.926)；shadow_veto · 库候选 𡺻 𤚜 𧖝 𢶡", "ctx": "於子水歸於【𡺻】見其始而"}
+{"id": "vol05:82:8:11", "sec": "near_form", "cls": "形近字", "now": "", "sug": "日", "why": "护栏:never_match；库 unsure(cov=0.999)；near_form；ctx_guard_ref；iron_confusable_ref · 库候选 曰 目 日", "ctx": "未盡之意故【日】緒言首以八"}
+{"id": "vol05:82:9:21", "sec": "other", "cls": "其余", "now": "", "sug": "謹", "why": "库 unsure(cov=0.895)；ctx_garble_shape · 库候选 謹", "ctx": "說次爲繫傳【謹】"}
+{"id": "vol05:84:1:5", "sec": "other", "cls": "其余", "now": "", "sug": "泓", "why": "库 unsure(cov=0.944)；上下文 margin 不足(0.37) · 库候选 泓 沮 𣲞 温", "ctx": "□明沈【泓】撰沮字臨秋"}
+{"id": "vol05:84:1:7", "sec": "other", "cls": "其余", "now": "", "sug": "沮", "why": "库 unsure(cov=0.905)；上下文 margin 不足(0.00) · 库候选 沮 渱 𣲞 𣵾", "ctx": "□明沈泓撰【沮】字臨秋華亭"}
+{"id": "vol05:84:3:2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𪉲", "why": "库里没有这个字；ctx_garble_shape · 库候选 𪉲", "ctx": "□【𪉲】目一一與本"}
+{"id": "vol05:84:3:3", "sec": "near_form", "cls": "形近字", "now": "", "sug": "目", "why": "库 unsure(cov=0.982)；上下文 margin 不足(0.28)；near_form · 库候选 目 曰 𠄿", "ctx": "□𪉲【目】一一與本義"}
+{"id": "vol05:84:6:20", "sec": "other", "cls": "其余", "now": "", "sug": "捩", "why": "库 unsure(cov=0.943)；上下文 margin 不足(0.07) · 库候选 捩 掖 板 披", "ctx": "人崇禎中由【捩】貢"}
+{"id": "vol05:85:2:8", "sec": "other", "cls": "其余", "now": "", "sug": "𢑴", "why": "库 unsure(cov=0.974)；上下文 margin 不足(0.02) · 库候选 𢑴 彝 彚 𣕓", "ctx": "乖次序按朱【𢑴】尊經義考載"}
+{"id": "vol05:85:6:3", "sec": "other", "cls": "其余", "now": "", "sug": "㸃", "why": "库 unsure(cov=0.973)；上下文 margin 不足(0.08) · 库候选 㸃 點 黜 𪒻", "ctx": "桂林【㸃】易丹十六卷"}
+{"id": "vol05:87:3:10", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳", "ctx": "氏間或附以【已】意則以彦陵"}
+{"id": "vol05:88:5:3", "sec": "other", "cls": "其余", "now": "", "sug": "𢑴", "why": "库 unsure(cov=0.966)；上下文 margin 不足(0.21) · 库候选 𢑴 彝 彚 𦮸", "ctx": "□【𢑴】尊靜志居詩"}
+{"id": "vol05:88:6:13", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 巴 己", "ctx": "註三卷註曰【已】佚而不及此"}
+{"id": "vol05:88:7:16", "sec": "other", "cls": "其余", "now": "", "sug": "𢑴", "why": "库 unsure(cov=0.969)；上下文 margin 不足(0.09) · 库候选 𢑴 彞 彝 彛", "ctx": "存久乃復出【𢑴】尊未及見也"}
+{"id": "vol05:89:5:9", "sec": "other", "cls": "其余", "now": "", "sug": "𫝑", "why": "库 unsure(cov=0.957)；shadow_veto · 库候选 勢 𫝑 芳 蒡", "ctx": "隱切明季時【𫝑】立言至釋晉"}
+{"id": "vol05:89:6:12", "sec": "near_form", "cls": "形近字", "now": "", "sug": "曰", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.48)；near_form · 库候选 曰 日 目", "ctx": "且言天地一【曰】不改此法終"}
+{"id": "vol05:90:1:21", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "邵", "why": "库 unsure(cov=0.979)；上下文 margin 不足(0.30)；replace_align · 库候选 邵 部 郎 𮟼", "ctx": "兼取焦京陳【邵】"}
+{"id": "vol05:90:2:13", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己", "ctx": "一而推闡以【已】意其根柢則"}
+{"id": "vol05:91:5:6", "sec": "other", "cls": "其余", "now": "", "sug": "𫉬", "why": "库 unsure(cov=0.969)；上下文 margin 不足(0.32) · 库候选 𫉬 獲 䝏 複", "ctx": "以明經【𫉬】雋而烽火交"}
+{"id": "vol05:92:3:12", "sec": "other", "cls": "其余", "now": "", "sug": "千", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.69) · 库候选 千 干 子", "ctx": "步奇門九宫【千】支納音雖不"}
+{"id": "vol05:92:4:18", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "徽", "why": "库 unsure(cov=0.932)；上下文 margin 不足(0.16)；replace_align · 库候选 徽 𰎫 撤 𤝟", "ctx": "廣而推及五【徽】地形禹"}
+{"id": "vol05:92:9:21", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𫉞", "why": "库里没有这个字；ctx_garble_shape · 库候选 𫉞", "ctx": "往乖舛如謂【𫉞】"}
+{"id": "vol05:93:2:6", "sec": "near_form", "cls": "形近字", "now": "", "sug": "水", "why": "库 unsure(cov=0.952)；上下文 margin 不足(0.00)；near_form；replace_align · 库候选 水 未 永 朱", "ctx": "□履霜堅【水】乃指忠臣孝"}
+{"id": "vol05:93:3:10", "sec": "near_form", "cls": "形近字", "now": "", "sug": "朱", "why": "库 unsure(cov=0.950)；上下文 margin 不足(0.65)；near_form；replace_align · 库候选 朱 冰 未 末", "ctx": "久不𠮓爲堅【朱】自有易以來"}
+{"id": "vol05:93:7:6", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.984)；replace_align；context_vs_ref · 库候选 卷", "ctx": "周易辨正一【卷】□浙採江進"}
+{"id": "vol05:94:6:12", "sec": "other", "cls": "其余", "now": "", "sug": "𡨋", "why": "库 unsure(cov=0.984)；shadow_veto · 库候选 㝠 𡨋 其 𡨕", "ctx": "正四聖知必【𡨋】慰何其誕也"}
+{"id": "vol05:96:1:2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "今", "why": "库里没有这个字；ctx_garble_shape · 库候选 今", "ctx": "□【今】尊三𠮓爲乾"}
+{"id": "vol05:96:1:3", "sec": "other", "cls": "其余", "now": "", "sug": "尊", "why": "库 unsure(cov=0.926)；上下文 margin 不足(0.34) · 库候选 尊 龷 伞", "ctx": "□今【尊】三𠮓爲乾九"}
+{"id": "vol05:96:7:20", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𭆢", "why": "库里没有这个字；ctx_garble_shape · 库候选 𭆢", "ctx": "年合需訟一【𭆢】到"}
+{"id": "vol05:96:7:21", "sec": "other", "cls": "其余", "now": "", "sug": "到", "why": "库 unsure(cov=0.861)；ctx_garble_shape · 库候选 到", "ctx": "合需訟一𭆢【到】"}
+{"id": "vol05:96:9:21", "sec": "other", "cls": "其余", "now": "", "sug": "令", "why": "库 unsure(cov=0.864)；ctx_garble_shape · 库候选 令 令", "ctx": "九卽九十戸【令】"}
+{"id": "vol05:97:3:1", "sec": "near_form", "cls": "形近字", "now": "", "sug": "而", "why": "库 unsure(cov=0.906)；上下文 margin 不足(0.00)；near_form · 库候选 而 兩 面 河", "ctx": "【而】洛眞傳一卷"}
+{"id": "vol05:97:6:9", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "傳", "why": "库 unsure(cov=0.987)；上下文 margin 不足(0.61)；replace_align · 库候选 傳 傅 倳", "ctx": "附以河洛眞【傳】說數頁辨蓍"}
+{"id": "vol05:97:9:12", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.21)；near_form · 库候选 巳 已", "ctx": "圖經諸書而【巳】□"}
+{"id": "vol05:98:1:7", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.989)；replace_align；context_vs_ref · 库候选 卷", "ctx": "生生眞傳一【卷】□折採江進"}
+{"id": "vol05:98:1:8a", "sec": "other", "cls": "其余", "now": "", "sug": "折", "why": "vision_flag · 库候选 浙 沂 漸 折", "ctx": "眞傳一卷□【折】採江進巡本"}
+{"id": "vol05:98:3:3", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "繫", "why": "库 unsure(cov=0.964)；上下文 margin 不足(0.01)；replace_align · 库候选 繫 繋 𧆉 𥿏", "ctx": "【繫】辭生生之謂"}
+{"id": "vol05:98:8:6", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "繫", "why": "库 unsure(cov=0.956)；上下文 margin 不足(0.14)；replace_align · 库候选 繫 縏 蘻 䌓", "ctx": "又每篇【繫】以贊語其最"}
+{"id": "vol05:98:8:8", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "贊", "why": "库 unsure(cov=0.981)；上下文 margin 不足(0.06)；replace_align · 库候选 贊 實 簣 賞", "ctx": "又每篇繫以【贊】語其最異者"}
+{"id": "vol05:99:2:5", "sec": "near_form", "cls": "形近字", "now": "", "sug": "曰", "why": "库 same 但准入被拦(cov=0.996, wmax=9.1)；near_form；iron_confusable_ref · 库候选 曰 日 目", "ctx": "據一【曰】後天周易以"}
+{"id": "vol05:99:2:13", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "傳", "why": "库 unsure(cov=0.977)；上下文 margin 不足(0.23)；replace_align · 库候选 傳 傅 𠊼 𢖥", "ctx": "周易以解經【傳】雖言象數而"}
+{"id": "vol05:99:7:4", "sec": "other", "cls": "其余", "now": "", "sug": "㝠", "why": "库 unsure(cov=0.988)；上下文 margin 不足(0.01) · 库候选 㝠 𡨋 其 𭓿", "ctx": "杳【㝠】恍惚陳玉兼"}
+{"id": "vol05:100:2:5", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 巳 巴 己 已", "ctx": "而以【已】所發明附贅"}
+{"id": "vol05:101:1:21", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "一", "why": "库里没有这个字；ctx_garble_shape · 库候选 一", "ctx": "正義十二卷【一】湖採北進巡"}
+{"id": "vol05:104:5:5a", "sec": "other", "cls": "其余", "now": "", "sug": "雨", "why": "vision_flag · 库候选 兩 雨 而 面", "ctx": "原易二卷□【雨】採江進總本"}
+{"id": "vol05:104:7:16", "sec": "other", "cls": "其余", "now": "", "sug": "獲", "why": "库 unsure(cov=0.960)；上下文 margin 不足(0.24) · 库候选 獲 𫉬 𮏶 複", "ctx": "舊文別無創【獲】"}
+{"id": "vol05:105:3:6", "sec": "near_form", "cls": "形近字", "now": "", "sug": "揀", "why": "库 unsure(cov=0.980)；上下文 margin 不足(0.00)；near_form；replace_align · 库候选 揀 棟 梀 枝", "ctx": "□楷曹寅【揀】亭書目亦載"}
+{"id": "vol05:108:2:20", "sec": "other", "cls": "其余", "now": "", "sug": "軯", "why": "库 unsure(cov=0.939)；上下文 margin 不足(0.00) · 库候选 軯 䡲 𨍝 𨌻", "ctx": "猶明季諸人【軯】一"}
+{"id": "vol05:108:2:21", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "一", "why": "库里没有这个字；ctx_garble_shape · 库候选 一", "ctx": "明季諸人軯【一】"}
+{"id": "vol05:108:7:1", "sec": "other", "cls": "其余", "now": "", "sug": "中", "why": "库 unsure(cov=0.925)；ctx_guard_ref_blank · 库候选 中", "ctx": "□【中】四朝官至大"}
+{"id": "vol05:108:7:2", "sec": "other", "cls": "其余", "now": "", "sug": "四", "why": "库 unsure(cov=0.947)；上下文 margin 不足(0.29) · 库候选 四 國 團 𡈷", "ctx": "□中【四】朝官至大學"}
+{"id": "vol05:109:2:5a", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.980)；replace_align；context_vs_ref · 库候选 卷", "ctx": "感義□無總【卷】督數採進兩"}
+{"id": "vol05:110:5:16", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.984)；replace_align；context_vs_ref · 库候选 卷", "ctx": "標二編第幾【卷】者殆本有初"}
+{"id": "vol05:111:2:6", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.979)；replace_align；context_vs_ref · 库候选 卷", "ctx": "易學筮貞四【卷】浙墀江家吳"}
+{"id": "vol05:111:6:5", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.986)；replace_align；context_vs_ref · 库候选 卷", "ctx": "□輯一【卷】曰綴集本旨"}
+{"id": "vol05:111:7:3", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.978)；replace_align；context_vs_ref · 库候选 卷", "ctx": "□【卷】曰蓍法指南"}
+{"id": "vol05:111:7:10", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.985)；replace_align；context_vs_ref · 库候选 卷", "ctx": "蓍法指南三【卷】曰占𠮓詳考"}
+{"id": "vol05:111:7:17", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.986)；replace_align；context_vs_ref · 库候选 卷", "ctx": "占𠮓詳考四【卷】曰易道同"}
+{"id": "vol05:112:1:7", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.986)；replace_align；context_vs_ref · 库候选 卷", "ctx": "易明善錄二【卷】□江採西進"}
+{"id": "vol05:112:9:7", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "ji_yi_si_ctx_review · 库候选 巳 己", "ctx": "之别傳而【巳】□"}
+{"id": "vol05:113:1:9a", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.981)；replace_align；context_vs_ref · 库候选 卷", "ctx": "講義□無勵【卷】守數謙家編"}
+{"id": "vol05:113:6:8", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.990)；replace_align；context_vs_ref · 库候选 卷", "ctx": "憤參二十五【卷】浙採江進廵"}
+{"id": "vol05:114:9:19", "sec": "near_form", "cls": "形近字", "now": "", "sug": "象", "why": "库 unsure(cov=0.988)；上下文 margin 不足(0.21)；near_form · 库候选 象 彖 𧰼 𮙝", "ctx": "以道周喜談【象】數與"}
+{"id": "vol05:115:2:6a", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.986)；replace_align；context_vs_ref · 库候选 卷", "ctx": "辨疑□無廵【卷】撫數採進山"}
+{"id": "vol05:115:6:14", "sec": "near_form", "cls": "形近字", "now": "", "sug": "象", "why": "库 unsure(cov=0.985)；上下文 margin 不足(0.11)；near_form · 库候选 象 彖 𧰼 䝆", "ctx": "故其書詮解【象】數多推闡其"}
+{"id": "vol05:115:9:8", "sec": "near_form", "cls": "形近字", "now": "", "sug": "象", "why": "库 unsure(cov=0.978)；上下文 margin 不足(0.66)；near_form · 库候选 象 集 彖 篆", "ctx": "馬而爻詞取【象】於龍朱子以"}
+{"id": "vol05:116:5:11", "sec": "other", "cls": "其余", "now": "", "sug": "𧰼", "why": "库 unsure(cov=0.979)；shadow_veto · 库候选 象 彖 𧰼 䝆", "ctx": "二卦皆取龍【𧰼】聖人繫易偶"}
+{"id": "vol05:116:8:7", "sec": "other", "cls": "其余", "now": "", "sug": "獻", "why": "库 unsure(cov=0.882)；上下文 margin 不足(0.41) · 库候选 獻 𮯆", "ctx": "易存家【獻】𣙾寺□無卿"}
+{"id": "vol05:116:8:8", "sec": "other", "cls": "其余", "now": "", "sug": "𣙾", "why": "库 unsure(cov=0.882)；上下文 margin 不足(0.00) · 库候选 𣙾 𭬳 𣟐 㰒", "ctx": "易存家獻【𣙾】寺□無卿卷"}
+{"id": "vol05:116:8:9", "sec": "other", "cls": "其余", "now": "", "sug": "寺", "why": "库 unsure(cov=0.990)；上下文 margin 不足(0.63) · 库候选 寺 手 壽 書", "ctx": "易存家獻𣙾【寺】□無卿卷王"}
+{"id": "vol05:116:8:4a", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.980)；replace_align；context_vs_ref · 库候选 卷", "ctx": "𣙾寺□無卿【卷】王數昶"}
+{"id": "vol05:116:9:2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "㟛", "why": "库里没有这个字；ctx_garble_shape · 库候选 㟛", "ctx": "□國【㟛】𩤹肅雲從撰"}
+{"id": "vol05:116:9:3", "sec": "other", "cls": "其余", "now": "", "sug": "𩤹", "why": "库 unsure(cov=0.894)；上下文 margin 不足(0.10) · 库候选 𩤹 䥣 琞 𧖥", "ctx": "□國㟛【𩤹】肅雲從撰雲"}
+{"id": "vol05:116:9:4", "sec": "other", "cls": "其余", "now": "", "sug": "肅", "why": "库 unsure(cov=0.883)；ctx_garble_shape · 库候选 肅", "ctx": "□國㟛𩤹【肅】雲從撰雲從"}
+{"id": "vol05:117:4:12", "sec": "other", "cls": "其余", "now": "", "sug": "千", "why": "护栏:never_match；库 unsure(cov=0.997)；上下文 margin 不足(0.32) · 库候选 千 干 手 乎", "ctx": "卦氣以及支【千】陰陽五行生"}
+{"id": "vol05:117:5:20", "sec": "other", "cls": "其余", "now": "", "sug": "絃", "why": "库 unsure(cov=0.974)；上下文 margin 不足(0.52) · 库候选 絃 統 鉉 紇", "ctx": "詞曲聲調管【絃】以"}
+{"id": "vol05:118:3:13", "sec": "near_form", "cls": "形近字", "now": "", "sug": "象", "why": "库 unsure(cov=0.986)；上下文 margin 不足(0.03)；near_form · 库候选 象 彖 𧰼 篆", "ctx": "旣濟未濟之【象】也至於五運"}
+{"id": "vol05:118:6:8", "sec": "variant", "cls": "异体／通道", "now": "", "sug": "拘", "why": "库 unsure(cov=0.945)；上下文 margin 不足(0.39)；replace_align；ref_lib_variant · 库候选 拘 扐 擷 揭", "ctx": "一書凡吳體【拘】句俱强使協"}
+{"id": "vol05:118:9:13", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.978)；replace_align；context_vs_ref · 库候选 卷", "ctx": "律呂古義二【卷】純以河圖洛"}
+{"id": "vol05:119:2:6", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.984)；replace_align；context_vs_ref · 库候选 卷", "ctx": "周易說畧四【卷】□山採東進"}
+{"id": "vol05:119:4:18", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.988)；replace_align；context_vs_ref · 库候选 卷", "ctx": "㫖内惟第四【卷】分爲二"}
+{"id": "vol05:119:5:7", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.990)；replace_align；context_vs_ref · 库候选 卷", "ctx": "故亦作五【卷】李煥章作爾"}
+{"id": "vol05:119:5:17", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.979)；replace_align；context_vs_ref · 库候选 卷", "ctx": "爾岐傳云八【卷】者誤也"}
+{"id": "vol05:119:6:8", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.986)；replace_align；context_vs_ref · 库候选 卷", "ctx": "纂解正宗六【卷】江採西進廵"}
+{"id": "vol05:120:2:6a", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.957)；replace_align；context_vs_ref · 库候选 卷", "ctx": "易麈談無馬【卷】裕數家藏兩"}
+{"id": "vol05:120:2:9b", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "本", "why": "库 same 但准入被拦(cov=0.990, wmax=4.7)；replace_align · 库候选 本 𠥽", "ctx": "裕數家藏兩【本】淮"}
+{"id": "vol05:120:4:7", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.987)；replace_align；context_vs_ref · 库候选 卷", "ctx": "麈談十二【卷】疑此本是也"}
+{"id": "vol05:120:6:16", "sec": "near_form", "cls": "形近字", "now": "", "sug": "日", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.29)；near_form · 库候选 日 曰 目", "ctx": "標曰解或標【日】傳每章之中"}
+{"id": "vol05:120:8:5b", "sec": "other", "cls": "其余", "now": "", "sug": "巡", "why": "库 unsure(cov=0.955)；上下文 margin 不足(0.32) · 库候选 巡 延 廵 𪎂", "ctx": "易纂注□無【巡】卷廵數採進"}
+{"id": "vol05:120:8:6a", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.978)；replace_align；context_vs_ref · 库候选 卷", "ctx": "纂注□無巡【卷】廵數採進江"}
+{"id": "vol05:121:2:5", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "ji_yi_si_ctx_review · 库候选 巳 已 己 巴", "ctx": "參以【巳】說後有附錄"}
+{"id": "vol05:121:2:12", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.985)；replace_align；context_vs_ref · 库候选 卷", "ctx": "後有附錄一【卷】則其子所刻"}
+{"id": "vol05:121:4:6", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.985)；replace_align；context_vs_ref · 库候选 卷", "ctx": "易史參錄二【卷】江採西進廵"}
+{"id": "vol05:121:5:1", "sec": "other", "cls": "其余", "now": "", "sug": "中", "why": "库 unsure(cov=0.923)；ctx_guard_ref_blank · 库候选 中", "ctx": "□【中】國朝葉矯然"}
+{"id": "vol05:121:6:14", "sec": "near_form", "cls": "形近字", "now": "", "sug": "象", "why": "库 unsure(cov=0.970)；上下文 margin 不足(0.01)；near_form · 库候选 象 彖 𧰼 㒸", "ctx": "是書於每卦【象】爻各證以史"}
+{"id": "vol05:121:9:19", "sec": "near_form", "cls": "形近字", "now": "", "sug": "象", "why": "库 unsure(cov=0.985)；上下文 margin 不足(0.66)；near_form · 库候选 象 𧰼 彖 䝆", "ctx": "不可至於每【象】每爻"}
+{"id": "vol05:122:2:6", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.986)；replace_align；context_vs_ref · 库候选 卷", "ctx": "大易疏義五【卷】江採蘇進廵"}
+{"id": "vol05:122:9:17", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "朕", "why": "库 unsure(cov=0.943)；上下文 margin 不足(0.03)；replace_align · 库候选 朕 𢋑 𪎦 廡", "ctx": "德以輔皇極【朕】徵以驗五"}
+{"id": "vol05:122:9:18", "sec": "variant", "cls": "异体／通道", "now": "", "sug": "徵", "why": "库 unsure(cov=0.945)；上下文 margin 不足(0.14)；replace_align；ref_lib_variant · 库候选 徵 微", "ctx": "以輔皇極朕【徵】以驗五"}
+{"id": "vol05:123:1:8", "sec": "other", "cls": "其余", "now": "", "sug": "𥨖", "why": "库 unsure(cov=0.925)；shadow_veto · 库候选 𥨖 窺 窥 𥦂", "ctx": "之說未足以【𥨖】易書之奥葢"}
+{"id": "vol05:123:1:18", "sec": "near_form", "cls": "形近字", "now": "", "sug": "象", "why": "库 unsure(cov=0.960)；上下文 margin 不足(0.34)；near_form · 库候选 象 𧰼 數 䝆", "ctx": "葢芝藻並主【象】數故立"}
+{"id": "vol05:123:5:11", "sec": "other", "cls": "其余", "now": "", "sug": "眩", "why": "库 unsure(cov=0.944)；上下文 margin 不足(0.00) · 库候选 眩 𤰢 昡 畡", "ctx": "書也芝藻亦【眩】於舊文未之"}
+{"id": "vol05:123:6:7a", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.977)；replace_align；context_vs_ref · 库候选 卷", "ctx": "露集□無總【卷】督數採進直"}
+{"id": "vol05:123:7:16", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "頄", "why": "库 unsure(cov=0.945)；上下文 margin 不足(0.00)；replace_align · 库候选 頄 䪲 煩 𩑖", "ctx": "良哉平原人【頄】治乙未進士"}
+{"id": "vol05:123:8:12", "sec": "near_form", "cls": "形近字", "now": "", "sug": "象", "why": "库 unsure(cov=0.960)；上下文 margin 不足(0.35)；near_form · 库候选 象 𧰼 篆 䝆", "ctx": "釋文句不及【象】數大旨取朱"}
+{"id": "vol05:123:9:1", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "陰", "why": "库里没有这个字；ctx_garble_shape · 库候选 陰", "ctx": "【陰】訁臣馬卜野"}
+{"id": "vol05:123:9:2", "sec": "other", "cls": "其余", "now": "", "sug": "訁", "why": "库 unsure(cov=0.879)；ctx_garble_shape · 库候选 訁", "ctx": "陰【訁】臣馬卜野𩦦"}
+{"id": "vol05:123:9:3", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "臣", "why": "库里没有这个字；ctx_garble_shape · 库候选 臣", "ctx": "陰訁【臣】馬卜野𩦦乚"}
+{"id": "vol05:123:9:4", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "馬", "why": "库里没有这个字；ctx_garble_shape · 库候选 馬", "ctx": "陰訁臣【馬】卜野𩦦乚經"}
+{"id": "vol05:123:9:5", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "卜", "why": "库里没有这个字；ctx_garble_shape · 库候选 卜", "ctx": "陰訁臣馬【卜】野𩦦乚經部"}
+{"id": "vol05:123:9:6", "sec": "other", "cls": "其余", "now": "", "sug": "野", "why": "库 unsure(cov=0.875)；ctx_garble_shape · 库候选 野", "ctx": "陰訁臣馬卜【野】𩦦乚經部乚"}
+{"id": "vol05:123:9:7", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𩦦", "why": "库里没有这个字；ctx_garble_shape · 库候选 𩦦", "ctx": "訁臣馬卜野【𩦦】乚經部乚"}
+{"id": "vol05:123:9:8", "sec": "other", "cls": "其余", "now": "", "sug": "乚", "why": "库 unsure(cov=0.965)；上下文 margin 不足(0.25) · 库候选 乚 𠃊 兦", "ctx": "臣馬卜野𩦦【乚】經部乚"}
+{"id": "vol05:123:9:16", "sec": "near_form", "cls": "形近字", "now": "", "sug": "乚", "why": "库 unsure(cov=0.968)；上下文 margin 不足(0.22)；near_form · 库候选 乚 匕 𠃊 兦", "ctx": "野𩦦乚經部【乚】"}
+{"id": "vol05:124:1:18", "sec": "other", "cls": "其余", "now": "", "sug": "情", "why": "库 unsure(cov=0.984)；上下文 margin 不足(0.16) · 库候选 情 清 淸 𰜲", "ctx": "吳璉訂疑蔡【情】𫎇引姚"}
+{"id": "vol05:124:1:19", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.970)；上下文 margin 不足(0.69) · 库候选 𫎇 蒙", "ctx": "璉訂疑蔡情【𫎇】引姚"}
+{"id": "vol05:124:2:15", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "己", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.08)；near_form · 库候选 己 巳 已", "ctx": "多間亦附以【己】意所注僅上"}
+{"id": "vol05:124:4:6", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.978)；replace_align；context_vs_ref · 库候选 卷", "ctx": "周易疏畧四【卷】□河採南進"}
+{"id": "vol05:124:7:19", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "ji_yi_si_ctx_review · 库候选 巳 己 已", "ctx": "取舊文融以【巳】意不"}
+{"id": "vol05:125:1:3", "sec": "other", "cls": "其余", "now": "", "sug": "巻", "why": "库 unsure(cov=0.982)；ctx_guard_ref · 库候选 卷", "ctx": "【巻】首其洛書條"}
+{"id": "vol05:126:2:8", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.981)；replace_align；context_vs_ref · 库候选 卷", "ctx": "堂講易十二【卷】編家修藏戈"}
+{"id": "vol05:127:2:11", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.985)；replace_align；context_vs_ref · 库候选 卷", "ctx": "去取末附一【卷】闢洛書之僞"}
+{"id": "vol05:127:2:20", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 same 但准入被拦(cov=0.992, wmax=5.1)；replace_align；iron_vs_ref · 库候选 卷", "ctx": "之僞首弁一【卷】别"}
+{"id": "vol05:128:1:6", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.980)；replace_align；context_vs_ref · 库候选 卷", "ctx": "讀易近解二【卷】□江採西進"}
+{"id": "vol05:128:7:8", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.984)；replace_align；context_vs_ref · 库候选 卷", "ctx": "郁溪記十四【卷】□江採蘇進"}
+{"id": "vol05:128:9:17", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.979)；replace_align；context_vs_ref · 库候选 卷", "ctx": "刊凡總論一【卷】上下經九"}
+{"id": "vol05:129:1:3", "sec": "other", "cls": "其余", "now": "", "sug": "巻", "why": "库 unsure(cov=0.981)；ctx_guard_ref · 库候选 卷", "ctx": "□【巻】繫辭上傳三"}
+{"id": "vol05:129:1:9", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.982)；replace_align；context_vs_ref · 库候选 卷", "ctx": "繫辭上傳三【卷】而繫辭下傳"}
+{"id": "vol05:129:6:11", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 巳 已 己", "ctx": "之中行需是【已】坤爲血脈之"}
+{"id": "vol05:129:7:10", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "己", "why": "护栏:never_match；库 unsure(cov=0.997)；上下文 margin 不足(0.27)；near_form · 库候选 己 已 巳", "ctx": "之中行晉是【己】出自穴者謂"}
+{"id": "vol05:129:8:5", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己 巴", "ctx": "□耳穴【已】有而今則天"}
+{"id": "vol05:130:3:7", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "卷", "why": "库 same 但准入被拦(cov=0.993, wmax=4.2)；replace_align · 库候选 卷", "ctx": "易起元十八【卷】江採西進巡"}
+{"id": "vol05:132:6:8", "sec": "other", "cls": "其余", "now": "", "sug": "范", "why": "库 unsure(cov=0.923)；上下文 margin 不足(0.35) · 库候选 范 𦲉 𦶜", "ctx": "段則書慾海【范】范不計深其"}
+{"id": "vol05:132:6:9", "sec": "other", "cls": "其余", "now": "", "sug": "范", "why": "库 unsure(cov=0.917)；上下文 margin 不足(0.29) · 库候选 范 𮏍 訑", "ctx": "則書慾海范【范】不計深其中"}
+{"id": "vol05:133:6:16", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "卷", "why": "库 same 但准入被拦(cov=0.991, wmax=8.1)；replace_align · 库候选 卷", "ctx": "經義考作一【卷】稱其友始安"}
+{"id": "vol05:134:5:10", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 己 巳", "ctx": "獲罪千古蓋【已】自知之矣前"}
+{"id": "vol05:135:8:7", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.982)；replace_align；context_vs_ref · 库候选 卷", "ctx": "惜陰詩集三【卷】□兩採江進"}
+{"id": "vol05:136:5:6", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.977)；replace_align；context_vs_ref · 库候选 卷", "ctx": "圖易定本一【卷】江堉蘇家周"}
+{"id": "vol05:137:5:5a", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.977)；replace_align；context_vs_ref · 库候选 卷", "ctx": "易經述無巡【卷】撫數採進浙"}
+{"id": "vol05:139:5:21", "sec": "other", "cls": "其余", "now": "", "sug": "十", "why": "vision_flag · 库候选 十", "ctx": "康熙丙辰進【十】"}
+{"id": "vol05:139:9:4a", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.988)；replace_align；context_vs_ref · 库候选 卷", "ctx": "易論無柱【卷】家數天一浙"}
+{"id": "vol05:140:7:19", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "櫝", "why": "库 unsure(cov=0.958)；上下文 margin 不足(0.05)；replace_align · 库候选 櫝 横 楨 椅", "ctx": "論之才辨縱【櫝】而頗"}
+{"id": "vol05:141:1:18", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "己", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.15)；near_form · 库候选 己 已 巳", "ctx": "錢塘人康熙【己】未嘗舉"}
+{"id": "vol05:141:2:10", "sec": "other", "cls": "其余", "now": "", "sug": "𢑴", "why": "库 unsure(cov=0.963)；上下文 margin 不足(0.25) · 库候选 𢑴 彝 美", "ctx": "鴻詞是書朱【𢑴】尊經義考作"}
+{"id": "vol05:142:2:18", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 same 但准入被拦(cov=0.991, wmax=14.1)；replace_align；iron_vs_ref · 库候选 卷", "ctx": "圖與說爲次【卷】其古本"}
+{"id": "vol05:142:4:3", "sec": "other", "cls": "其余", "now": "", "sug": "釐", "why": "库 unsure(cov=0.986)；上下文 margin 不足(0.00) · 库候选 釐 𨤲 𬫁 𧄚", "ctx": "□【釐】訂惟所載圖"}
+{"id": "vol05:144:1:20", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "己", "why": "护栏:conflict；库 unsure(cov=1.000)；上下文 margin 不足(0.09)；near_form · 库候选 己 已 巳", "ctx": "人前有康熙【己】未"}
+{"id": "vol05:145:1:21", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "ji_yi_si_ctx_review · 库候选 巳 己 已", "ctx": "說易者解以【巳】"}
+{"id": "vol05:145:4:18", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 巴", "ctx": "使相通而後【已】其說不"}
+{"id": "vol05:145:9:12", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "橫", "why": "库 unsure(cov=0.962)；replace_align；context_vs_ref · 库候选 橫 撗 𱣱 愦", "ctx": "附於史事縱【橫】曼衍辨而太"}
+{"id": "vol05:146:2:7", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.979)；replace_align；context_vs_ref · 库候选 卷", "ctx": "易辨二十四【卷】□浙墀江家"}
+{"id": "vol05:146:3:21", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "遂", "why": "库 unsure(cov=0.967)；上下文 margin 不足(0.58)；replace_align · 库候选 遂 送 遵 邃", "ctx": "王天下之文【遂】"}
+{"id": "vol05:147:2:16", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "傳", "why": "库 unsure(cov=0.965)；上下文 margin 不足(0.35)；replace_align · 库候选 傳 偁", "ctx": "疑亦經義考【傳】寫之誤也"}
+{"id": "vol05:147:3:6", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "卷", "why": "库 unsure(cov=0.983)；replace_align；context_vs_ref · 库候选 卷", "ctx": "周易義參六【卷】浙採江進巡"}
+{"id": "vol05:147:6:4", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "貌", "why": "库 unsure(cov=0.937)；上下文 margin 不足(0.06)；replace_align · 库候选 貌 𩳏 貎 貔", "ctx": "□其【貌】其自作者如"}
+{"id": "vol05:147:9:9", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "土", "why": "库 same 但准入被拦(cov=0.998, wmax=3.6)；replace_align · 库候选 土 士", "ctx": "山右列爲柔【土】火石左列爲"}
+{"id": "vol05:148:1:20", "sec": "other", "cls": "其余", "now": "", "sug": "目", "why": "库 unsure(cov=0.872)；ctx_garble_shape · 库候选 目", "ctx": "男成女圖作【目】巳"}
+{"id": "vol05:148:1:21", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "巳", "why": "库里没有这个字；near_form；ctx_garble_shape · 库候选 巳", "ctx": "成女圖作目【巳】"}
+{"id": "vol05:148:2:14", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "一", "why": "库里没有这个字；ctx_garble_shape · 库候选 一", "ctx": "之謂道圖作【一】形益恠誕矣"}
+{"id": "vol05:149:2:14", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己", "ctx": "齡有仲氏易【已】著錄河圖洛"}
+{"id": "vol05:149:8:17", "sec": "near_form", "cls": "形近字", "now": "", "sug": "閣", "why": "库 unsure(cov=0.955)；上下文 margin 不足(0.00)；near_form；replace_align · 库候选 閣 間 鬬 鬭", "ctx": "解鬬轉益其【閣】而□矣□"}
+{"id": "vol05:149:8:19", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己 巴", "ctx": "轉益其閣而【已】矣□"}
+{"id": "vol05:151:1:19", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己", "ctx": "斥先儒殊爲【已】甚又"}
+{"id": "vol05:152:1:15", "sec": "near_form", "cls": "形近字", "now": "", "sug": "日", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.35)；near_form · 库候选 日 曰 目", "ctx": "分爲二卷名【日】孔子讀易傳"}
+{"id": "vol05:154:8:20", "sec": "other", "cls": "其余", "now": "", "sug": "艹", "why": "库 unsure(cov=0.912)；ctx_garble_rare · 库候选 艹", "ctx": "傳本義爲主【艹】雜"}
+{"id": "vol05:154:9:15", "sec": "near_form", "cls": "形近字", "now": "", "sug": "而", "why": "库 unsure(cov=0.941)；上下文 margin 不足(0.35)；near_form · 库候选 而 𪪢 𡔥 商", "ctx": "多朱墨校正【而】確之處葢猶"}
+{"id": "vol05:154:9:16", "sec": "other", "cls": "其余", "now": "", "sug": "確", "why": "库 unsure(cov=0.979)；上下文 margin 不足(0.18) · 库候选 確 礭 𮁎 蓶", "ctx": "朱墨校正而【確】之處葢猶未"}
+{"id": "vol05:155:2:11", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "别", "why": "库 same 但准入被拦(cov=0.999, wmax=2.3)；replace_align · 库候选 别 別", "ctx": "提要附易解【别】錄無史卷黃"}
+{"id": "vol05:156:5:12", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 己 巳", "ctx": "稱家傳易學【已】歴六世自其"}
+{"id": "vol05:156:8:11", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.977)；上下文 margin 不足(0.14) · 库候选 𫎇 蒙", "ctx": "說見之文者【𫎇】混支離大象"}
+{"id": "vol05:160:9:21", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "靈", "why": "库里没有这个字；ctx_garble_shape · 库候选 靈", "ctx": "以不反對之【靈】"}
+{"id": "vol05:161:2:7", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "官", "why": "库 unsure(cov=0.990)；上下文 margin 不足(0.23)；replace_align · 库候选 官 宫 宮", "ctx": "卦合爲一【官】上經三十卦"}
+{"id": "vol05:161:4:17", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "官", "why": "库 unsure(cov=0.993)；上下文 margin 不足(0.07)；replace_align · 库候选 官 宫", "ctx": "邵子三十六【官】之義故以"}
+{"id": "vol05:162:2:2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "令", "why": "库里没有这个字；ctx_garble_shape · 库候选 令", "ctx": "□【令】查二爲蓍數"}
+{"id": "vol05:162:2:3", "sec": "other", "cls": "其余", "now": "", "sug": "查", "why": "库 unsure(cov=0.862)；上下文 margin 不足(0.25) · 库候选 查 杢 奎", "ctx": "□令【查】二爲蓍數太"}
+{"id": "vol05:162:2:4", "sec": "other", "cls": "其余", "now": "", "sug": "二", "why": "库 unsure(cov=0.989)；上下文 margin 不足(0.18) · 库候选 二 一 𠄠", "ctx": "□令查【二】爲蓍數太極"}
+{"id": "vol05:162:2:13", "sec": "near_form", "cls": "形近字", "now": "", "sug": "大", "why": "库 unsure(cov=0.978)；上下文 margin 不足(0.57)；near_form；replace_align · 库候选 大 太", "ctx": "太極圖卦象【大】極圖性理太"}
+{"id": "vol05:162:4:16", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.981)；上下文 margin 不足(0.40) · 库候选 𫎇 蒙", "ctx": "𠮓卷五爲啟【𫎇】三十二圖而"}
+{"id": "vol05:163:3:18", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.977)；上下文 margin 不足(0.46) · 库候选 𫎇 蒙", "ctx": "文葢鄉塾課【𫎇】之本也"}
+{"id": "vol05:164:1:21", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己", "ctx": "爲未善而以【已】"}
+{"id": "vol05:164:6:20", "sec": "near_form", "cls": "形近字", "now": "", "sug": "曾", "why": "库 unsure(cov=0.900)；上下文 margin 不足(0.32)；near_form · 库候选 曾 詹 簡 篤", "ctx": "熙庚辰卷首【曾】周"}
+{"id": "vol05:164:6:21", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "周", "why": "库里没有这个字；ctx_garble_shape · 库候选 周", "ctx": "庚辰卷首曾【周】"}
+{"id": "vol05:164:8:2", "sec": "other", "cls": "其余", "now": "", "sug": "一", "why": "库 unsure(cov=0.985)；ctx_guard_ref_blank · 库候选 一", "ctx": "【一】申以洛書爲"}
+{"id": "vol05:164:8:3", "sec": "other", "cls": "其余", "now": "", "sug": "申", "why": "库 unsure(cov=0.896)；ctx_garble_shape · 库候选 申", "ctx": "一【申】以洛書爲八"}
+{"id": "vol05:164:9:2", "sec": "other", "cls": "其余", "now": "", "sug": "一", "why": "库 unsure(cov=0.960)；ctx_guard_ref_blank · 库候选 一", "ctx": "□【一】曲無說殆傳"}
+{"id": "vol05:164:9:3", "sec": "other", "cls": "其余", "now": "", "sug": "曲", "why": "库 unsure(cov=0.950)；上下文 margin 不足(0.69) · 库候选 曲 酶", "ctx": "□一【曲】無說殆傳寫"}
+{"id": "vol05:165:5:3", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "別", "why": "库 unsure(cov=0.995)；上下文 margin 不足(0.00)；replace_align；iron_vs_ref · 库候选 別 别", "ctx": "【別】有全書此特"}
+{"id": "vol05:167:2:9", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "博", "why": "库 unsure(cov=0.946)；上下文 margin 不足(0.11)；replace_align · 库候选 博 持 携 抽", "ctx": "候之術而陳【博】所傳先天諸"}
+{"id": "vol05:167:7:20", "sec": "other", "cls": "其余", "now": "", "sug": "𫎇", "why": "库 unsure(cov=0.979)；上下文 margin 不足(0.05) · 库候选 𫎇 蒙", "ctx": "大全蔡淸之【𫎇】引"}
+{"id": "vol05:167:9:13", "sec": "other", "cls": "其余", "now": "", "sug": "雨", "why": "库 unsure(cov=0.988)；上下文 margin 不足(0.54) · 库候选 雨 兩 兩 𫝃", "ctx": "元王弼截然【雨】派一漢一魏"}
+{"id": "vol05:167:9:14", "sec": "other", "cls": "其余", "now": "", "sug": "派", "why": "库 unsure(cov=0.950)；上下文 margin 不足(0.10) · 库候选 派 洃 㳁 祗", "ctx": "王弼截然雨【派】一漢一魏時"}
+{"id": "vol05:169:4:4", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "鉤", "why": "库 unsure(cov=0.977)；上下文 margin 不足(0.17)；replace_align · 库候选 鉤 銅 夠 鈎", "ctx": "易象數【鉤】深圖三卷山"}
+{"id": "vol05:169:7:17", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "己", "why": "护栏:conflict；库 unsure(cov=0.998)；上下文 margin 不足(0.60)；near_form · 库候选 己 已 巳", "ctx": "泰安聶鈫而【己】是編稱本"}
+{"id": "vol05:169:9:20", "sec": "other", "cls": "其余", "now": "", "sug": "鉤", "why": "库 unsure(cov=0.975)；上下文 margin 不足(0.19) · 库候选 鉤 鈎 錦 銅", "ctx": "如劉牧易數【鉤】隱"}
+{"id": "vol05:171:6:15", "sec": "other", "cls": "其余", "now": "", "sug": "㸃", "why": "库 unsure(cov=0.980)；上下文 margin 不足(0.24) · 库候选 㸃 點 𪒏 黗", "ctx": "有此五十五【㸃】黑白之圖伏"}
+{"id": "vol05:172:1:19", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己 巴", "ctx": "之故根本先【已】轇轕"}
+{"id": "vol05:173:2:14", "sec": "other", "cls": "其余", "now": "", "sug": "𤪍", "why": "库 unsure(cov=0.870)；ctx_garble_shape · 库候选 𤪍", "ctx": "其文理朱謀【𤪍】等摭拾吳澄"}
+{"id": "vol05:174:5:21", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "水", "why": "库 unsure(cov=0.958)；上下文 margin 不足(0.16)；replace_align · 库候选 水 米 氷 冰", "ctx": "小象履霜堅【水】"}
+{"id": "vol05:175:1:5a", "sec": "other", "cls": "其余", "now": "", "sug": "岀", "why": "vision_flag · 库候选 岀", "ctx": "易說十卷【岀】採西進巡本"}
+{"id": "vol05:175:2:9", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "穀", "why": "库 unsure(cov=0.961)；上下文 margin 不足(0.23)；replace_align · 库候选 穀 𧹲 藏 覈", "ctx": "田嘉穀撰嘉【穀】字樹滋陽城"}
+{"id": "vol05:177:3:7", "sec": "variant", "cls": "异体／通道", "now": "", "sug": "教", "why": "库 unsure(cov=0.949)；上下文 margin 不足(0.31)；replace_align；ref_lib_variant · 库候选 教 啟 攽 裁", "ctx": "也故詩之【教】理性情明勸"}
+{"id": "vol05:177:8:10", "sec": "other", "cls": "其余", "now": "", "sug": "垂", "why": "库 unsure(cov=0.987)；上下文 margin 不足(0.46) · 库候选 垂 埀 䪞", "ctx": "是見之用以【垂】訓示戒曰蓍"}
+{"id": "vol05:179:6:21", "sec": "ji_yi_si", "cls": "己已巳", "now": "", "sug": "已", "why": "ji_yi_si_ctx_review · 库候选 已 巳 己", "ctx": "義全文而以【已】"}
+{"id": "vol05:179:9:6", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "𰁲", "why": "库 unsure(cov=0.936)；上下文 margin 不足(0.00)；replace_align · 库候选 𰁲 倲 𬾓 偭", "ctx": "而以所【𰁲】之畫陽作𰟾"}
+{"id": "vol05:179:9:11", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𰟾", "why": "库里没有这个字；ctx_garble_shape · 库候选 𰟾", "ctx": "𰁲之畫陽作【𰟾】陰作又以别"}
+{"id": "vol05:179:9:14", "sec": "other", "cls": "其余", "now": "", "sug": "又", "why": "库 unsure(cov=0.981)；shadow_veto · 库候选 㐅 又", "ctx": "陽作𰟾陰作【又】以别之如世"}
+{"id": "vol05:179:9:16", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "别", "why": "库 unsure(cov=0.994)；上下文 margin 不足(0.07)；replace_align · 库候选 别 別 刖", "ctx": "𰟾陰作又以【别】之如世傳錢"}
+{"id": "vol05:182:8:20", "sec": "near_form", "cls": "形近字", "now": "", "sug": "日", "why": "护栏:conflict；库 unsure(cov=0.999)；上下文 margin 不足(0.57)；near_form · 库候选 日 曰 目", "ctx": "人是書卷一【日】卦"}
+{"id": "vol05:183:7:11", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "翉", "why": "库里没有这个字；ctx_garble_shape · 库候选 翉", "ctx": "課講周易進【翉】酉無巡卷撫"}
+{"id": "vol05:184:9:21", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𢿌", "why": "库里没有这个字；ctx_garble_shape · 库候选 𢿌", "ctx": "名以及先天【𢿌】"}
+{"id": "vol05:185:7:8", "sec": "replace_align", "cls": "对齐改字层", "now": "", "sug": "官", "why": "库 unsure(cov=0.987)；上下文 margin 不足(0.15)；replace_align · 库候选 官 宫", "ctx": "正意又如分【官】卦象次序一"}
+{"id": "vol05:186:5:21", "sec": "other", "cls": "其余", "now": "", "sug": "一", "why": "库 unsure(cov=0.987)；ctx_guard_ref_blank · 库候选 一", "ctx": "圖書之說焉【一】"}
+{"id": "vol05:187:2:19", "sec": "other", "cls": "其余", "now": "", "sug": "䝉", "why": "库 unsure(cov=0.987)；ctx_guard_ref · 库候选 𫎇 蒙", "ctx": "舜始增加屯【䝉】諸卦"}
+{"id": "vol05:187:6:21", "sec": "other", "cls": "其余", "now": "", "sug": "一", "why": "库 unsure(cov=0.967)；ctx_guard_ref_blank · 库候选 一", "ctx": "據亦皆未確【一】"}
+{"id": "vol05:187:7:6b", "sec": "ref_conflict", "cls": "与整理本冲突", "now": "", "sug": "𰔮", "why": "库 unsure(cov=0.851)；replace_align；context_vs_ref · 库候选 𰔮", "ctx": "錄疑無巡卷【𰔮】数採進福本"}
+{"id": "vol05:188:2:8", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "名", "why": "库里没有这个字；ctx_garble_shape · 库候选 名", "ctx": "每條之下多【名】句標湜附二"}
+{"id": "vol05:188:4:-2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "曤", "why": "库里没有这个字；ctx_garble_shape · 库候选 曤", "ctx": "【曤】𨞂馱責𣷪□"}
+{"id": "vol05:188:4:-1", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𨞂", "why": "库里没有这个字；ctx_garble_shape · 库候选 𨞂", "ctx": "曤【𨞂】馱責𣷪□□"}
+{"id": "vol05:188:4:1", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "馱", "why": "库里没有这个字；ctx_garble_shape · 库候选 馱", "ctx": "曤𨞂【馱】責𣷪□□"}
+{"id": "vol05:188:4:2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "責", "why": "库里没有这个字；ctx_garble_shape · 库候选 責", "ctx": "曤𨞂馱【責】𣷪□□"}
+{"id": "vol05:188:4:3", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𣷪", "why": "库里没有这个字；ctx_garble_shape · 库候选 𣷪", "ctx": "曤𨞂馱責【𣷪】□□"}
+{"id": "vol05:188:5:-2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𬎉", "why": "库里没有这个字；ctx_garble_shape · 库候选 𬎉", "ctx": "【𬎉】𬷲𩁆𤩉翿𦐘"}
+{"id": "vol05:188:5:-1", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𬷲", "why": "库里没有这个字；ctx_garble_shape · 库候选 𬷲", "ctx": "𬎉【𬷲】𩁆𤩉翿𦐘"}
+{"id": "vol05:188:5:1", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𩁆", "why": "库里没有这个字；ctx_garble_shape · 库候选 𩁆", "ctx": "𬎉𬷲【𩁆】𤩉翿𦐘"}
+{"id": "vol05:188:5:2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𤩉", "why": "库里没有这个字；ctx_garble_shape · 库候选 𤩉", "ctx": "𬎉𬷲𩁆【𤩉】翿𦐘"}
+{"id": "vol05:188:5:3", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "翿", "why": "库里没有这个字；ctx_garble_shape · 库候选 翿", "ctx": "𬎉𬷲𩁆𤩉【翿】𦐘"}
+{"id": "vol05:188:5:4", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𦐘", "why": "库里没有这个字；ctx_garble_shape · 库候选 𦐘", "ctx": "𬎉𬷲𩁆𤩉翿【𦐘】"}
+{"id": "vol05:188:6:-1", "sec": "other", "cls": "其余", "now": "", "sug": "忇", "why": "库 unsure(cov=0.909)；上下文 margin 不足(0.00) · 库候选 忇 𨸒", "ctx": "【忇】𩹇𤔺𲊑倗□"}
+{"id": "vol05:188:6:1", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𩹇", "why": "库里没有这个字；ctx_garble_shape · 库候选 𩹇", "ctx": "忇【𩹇】𤔺𲊑倗□"}
+{"id": "vol05:188:6:2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𤔺", "why": "库里没有这个字；ctx_garble_shape · 库候选 𤔺", "ctx": "忇𩹇【𤔺】𲊑倗□"}
+{"id": "vol05:188:6:3", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𲊑", "why": "库里没有这个字；ctx_garble_shape · 库候选 𲊑", "ctx": "忇𩹇𤔺【𲊑】倗□"}
+{"id": "vol05:188:6:4", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "倗", "why": "库里没有这个字；ctx_garble_shape · 库候选 倗", "ctx": "忇𩹇𤔺𲊑【倗】□"}
+{"id": "vol05:188:7:-2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𦟟", "why": "库里没有这个字；ctx_garble_shape · 库候选 𦟟", "ctx": "【𦟟】书𠻽"}
+{"id": "vol05:188:7:2", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "书", "why": "库里没有这个字；ctx_garble_shape · 库候选 书", "ctx": "𦟟【书】𠻽"}
+{"id": "vol05:188:7:4", "sec": "lib_miss", "cls": "库里没有", "now": "", "sug": "𠻽", "why": "库里没有这个字；ctx_garble_shape · 库候选 𠻽", "ctx": "𦟟书【𠻽】"}

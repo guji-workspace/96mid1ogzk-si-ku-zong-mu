@@ -1,0 +1,15 @@
+channel	A放行	A送审或弃权	B放行	B送审或弃权
+(none)	0	355	0	246
+context	384	0	250	0
+coord_fallback	71	0	82	0
+group_flow	83	0	92	0
+iron	13	0	11	0
+match_margin	2	0	2	0
+match_ref	35659	0	35636	0
+match_replace	111	0	115	0
+match_solo	65	0	48	0
+note_lexicon	26	0	32	0
+rare_ref	840	0	991	0
+seal	251	0	168	0
+split_ref	49	0	50	0
+witness3	339	0	383	0

@@ -1,0 +1,400 @@
+page	col	cell_a	cell_b	state_a	state_b	char_a	char_b	change	new_channel	provenance	group	cov	ctx_margin
+3	1	vol19:3:1:9	vol19:3:1:10	review	review		三	review→review				0.9386	
+3	1	vol19:3:1:11a		review				切没了					
+3	1	vol19:3:1:11b		review				切没了					
+3	1	vol19:3:1:12a		review				切没了					
+3	1		vol19:3:1:12		review		八	新切出				0.9745	
+3	2	vol19:3:2:-1		admit				切没了					
+3	2	vol19:3:2:6		admit				切没了					
+3	3	vol19:3:3:-1		admit				切没了					
+3	3	vol19:3:3:1		admit				切没了					
+3	3	vol19:3:3:4		admit				切没了					
+3	3	vol19:3:3:10		admit				切没了					
+3	3	vol19:3:3:11		admit				切没了					
+3	3	vol19:3:3:12		admit				切没了					
+3	3	vol19:3:3:13		admit				切没了					
+3	3	vol19:3:3:14		admit				切没了					
+3	4	vol19:3:4:1		admit				切没了					
+3	4	vol19:3:4:2		admit				切没了					
+3	4	vol19:3:4:3		admit				切没了					
+3	5	vol19:3:5:8	vol19:3:5:8	review	admit	伏	伏	review→admit	seal	seal		0.9743	
+3	5	vol19:3:5:1		admit				切没了					
+3	6	vol19:3:6:16b	vol19:3:6:16b	admit	review	葢	蓋	admit→review			b	0.9335	0.5622
+3	6	vol19:3:6:1		admit				切没了					
+3	6	vol19:3:6:2		admit				切没了					
+3	7	vol19:3:7:5a	vol19:3:7:5a	review	admit	所	所	review→admit	seal	seal	a	0.9954	
+3	7	vol19:3:7:5b	vol19:3:7:5b	review	admit	樂	樂	review→admit	seal	seal	b	0.9766	
+3	7	vol19:3:7:6a	vol19:3:7:6a	review	admit	立	立	review→admit	seal	seal	a	0.9892	
+3	7	vol19:3:7:6b	vol19:3:7:6b	review	admit	日	日	review→admit	seal	seal	b	0.9909	
+3	7	vol19:3:7:7a	vol19:3:7:7a	review	admit	賈	賈	review→admit	seal	seal	a	0.9601	
+3	7	vol19:3:7:7b	vol19:3:7:7b	review	admit	當	當	review→admit	seal	seal	b	0.9749	
+3	7	vol19:3:7:8a	vol19:3:7:8a	review	admit	公	公	review→admit	seal	seal	a	0.9757	
+3	7	vol19:3:7:8b	vol19:3:7:8b	review	admit	卽	卽	review→admit	seal	seal	b	0.9679	
+3	7	vol19:3:7:9a	vol19:3:7:9a	review	admit	彦	彦	review→admit	seal	seal	a	0.9469	
+3	7	vol19:3:7:9b	vol19:3:7:9b	review	admit	莽	莽	review→admit	seal	seal	b	0.9556	
+3	7	vol19:3:7:10a	vol19:3:7:10a	review	admit	考	考	review→admit	seal	seal	a	0.9172	
+3	7	vol19:3:7:10b	vol19:3:7:10b	review	admit	書	書	review→admit	seal	seal	b	0.9535	
+3	7	vol19:3:7:11a	vol19:3:7:11a	review	admit	工	工	review→admit	seal	seal	a	0.9807	
+3	7	vol19:3:7:11b	vol19:3:7:11b	review	admit	非	非	review→admit	seal	seal	b	0.9665	
+3	7	vol19:3:7:12a	vol19:3:7:12a	review	admit	記	記	review→admit	seal	seal	a	0.9715	
+3	7	vol19:3:7:12b	vol19:3:7:12b	review	admit	古	古	review→admit	seal	seal	b	0.9729	
+3	7	vol19:3:7:13a	vol19:3:7:13a	review	admit	磬	磬	review→admit	seal	seal	a	0.8975	
+3	7	vol19:3:7:13b	vol19:3:7:13b	review	admit	樂	樂	review→admit	seal	seal	b	0.9716	
+3	7	vol19:3:7:14a	vol19:3:7:14a	review	admit	氏	氏	review→admit	seal	seal	a	0.9424	
+3	7	vol19:3:7:14b	vol19:3:7:14b	review	admit	經	經	review→admit	seal	seal	b	0.9508	
+3	7	vol19:3:7:15a	vol19:3:7:15a	review	admit	疏	疏	review→admit	seal	seal	a	0.9731	
+3	7	vol19:3:7:15b	vol19:3:7:15b	review	admit	也	也	review→admit	seal	seal	b	0.987	
+3	7	vol19:3:7:1		review				切没了					
+3	7	vol19:3:7:2		review				切没了					
+3	7	vol19:3:7:4		review				切没了					
+3	7		vol19:3:7:4a		admit		年	新切出	seal	seal	a	0.955	
+3	7		vol19:3:7:4b		admit		稱	新切出	seal	seal	b	0.9697	
+3	8	vol19:3:8:5	vol19:3:8:5	review	admit	具	具	review→admit	seal	seal		0.9936	
+3	8	vol19:3:8:-1		admit				切没了					
+3	8	vol19:3:8:1		admit				切没了					
+3	8	vol19:3:8:2		admit				切没了					
+3	8	vol19:3:8:3		admit				切没了					
+3	9	vol19:3:9:-1		admit				切没了					
+3	9	vol19:3:9:1		admit				切没了					
+3	9	vol19:3:9:2		admit				切没了					
+3	9	vol19:3:9:3		admit				切没了					
+7	3	vol19:7:3:15	vol19:7:3:15	admit	review	鎭	鎮	admit→review				0.9088	0.0565
+7	8	vol19:7:8:19		admit		一		切没了					
+7	8	vol19:7:8:20		admit		一		切没了					
+7	8		vol19:7:8:20		admit		二	新切出	match_ref	match		0.9996	1.0
+10	6	vol19:10:6:21	vol19:10:6:21	admit	review	一	一	admit→review				0.9416	1.0
+13	4	vol19:13:4:14	vol19:13:4:14	review	admit	官	宫	review→admit	rare_ref	rare_ref		0.9892	0.4873
+14	6	vol19:14:6:19	vol19:14:6:19	review	admit	㑹	會	review→admit	group_flow	context		0.9848	0.6221
+17	6	vol19:17:6:16	vol19:17:6:16	review	admit	晩	晚	review→admit	match_replace	match		0.9694	0.7349
+18	9	vol19:18:9:10	vol19:18:9:10	admit	review	圓	圖	admit→review				0.9769	0.6809
+18	9	vol19:18:9:20	vol19:18:9:20	admit	admit	圍	四	放行字变	match_ref	match		0.9487	0.2005
+21	2	vol19:21:2:21	vol19:21:2:21	admit	admit	烝	悉	放行字变	context	context		0.9147	1.0
+21	9	vol19:21:9:7	vol19:21:9:7	review	review	絃	經	review→review				0.9679	0.7665
+22	7	vol19:22:7:21	vol19:22:7:21	review	admit	而	商	review→admit	witness3	witness3		0.9503	0.1063
+22	8	vol19:22:8:1		review		𬼀		切没了					
+24	3	vol19:24:3:4	vol19:24:3:4	review	admit	鍾	鐘	review→admit	rare_ref	rare_ref		0.958	0.5484
+24	3	vol19:24:3:11	vol19:24:3:11	review	admit	鍾	鐘	review→admit	witness3	witness3		0.9538	0.5328
+24	3		vol19:24:3:21		admit		一	新切出	match_ref	match		0.9997	1.0
+24	5	vol19:24:5:4	vol19:24:5:4	admit	admit	吕	宫	放行字变	match_ref	match		0.9943	0.1852
+24	5	vol19:24:5:3		review		𪉫		切没了					
+24	7	vol19:24:7:20		admit		一		切没了					
+24	7		vol19:24:7:21		admit		一	新切出	match_ref	match		0.9999	1.0
+25	3	vol19:25:3:5	vol19:25:3:5	review	admit	會	會	review→admit	group_flow	match		0.9819	0.5166
+26	8	vol19:26:8:19	vol19:26:8:19	admit	review	舌	旨	admit→review				0.8803	1.0
+28	2	vol19:28:2:20	vol19:28:2:20	admit	review	么	全	admit→review				0.8608	1.0
+28	2	vol19:28:2:21	vol19:28:2:21	review	review	絃	經	review→review				0.9542	0.8934
+29	1	vol19:29:1:9	vol19:29:1:9	review	review	𪅋	幄	review→review				0.9422	0.0161
+29	1	vol19:29:1:10	vol19:29:1:10	review	review	跋	偶	review→review				0.8695	0.0038
+29	1	vol19:29:1:11	vol19:29:1:11	admit	review	丁	前	admit→review				0.7245	1.0
+29	1	vol19:29:1:13	vol19:29:1:14	review	review	屢	且	review→review				0.8321	1.0
+29	1	vol19:29:1:14	vol19:29:1:15	review	review	匡	重	review→review				0.8894	0.4526
+29	1	vol19:29:1:15	vol19:29:1:16	review	review	𭜵	三	review→review				0.5945	1.0
+29	1	vol19:29:1:1		review		事		切没了					
+29	1	vol19:29:1:12		admit		一		切没了					
+29	1		vol19:29:1:12		review		二	新切出				0.7555	1.0
+29	1		vol19:29:1:13		review		至	新切出				0.7037	1.0
+29	2	vol19:29:2:1		review		𭅡		切没了					
+29	2	vol19:29:2:2		review		疏		切没了					
+29	2	vol19:29:2:3		review		書		切没了					
+29	2		vol19:29:2:3		review		至	新切出				0.7854	1.0
+29	2		vol19:29:2:4		review		華	新切出				0.7208	1.0
+30	8	vol19:30:8:1		review		一		切没了					
+31	1	vol19:31:1:2		review		𧅸		切没了					
+32	8	vol19:32:8:13	vol19:32:8:13	admit	review	𧰼	象	admit→review				0.9713	0.4771
+32	9	vol19:32:9:21	vol19:32:9:21	admit	admit	鐘	鍾	放行字变	context	context		0.9377	0.8428
+33	3	vol19:33:3:6	vol19:33:3:6	review	review	𮑮	藻	review→review				0.9506	0.0788
+33	7	vol19:33:7:15	vol19:33:7:15	admit	review	𮑮	藻	admit→review				0.9506	0.0623
+37	3	vol19:37:3:3	vol19:37:3:3	review	review	蕤	雜	review→review				0.8706	0.0005
+37	3	vol19:37:3:4	vol19:37:3:4	admit	review	賓	實	admit→review				0.9251	0.1989
+37	4	vol19:37:4:21	vol19:37:4:21	review	admit	𢔉	徑	review→admit	rare_ref	rare_ref		0.9454	0.2344
+40	5	vol19:40:5:4	vol19:40:5:4	review	review	甤	㽔	review→review				0.9131	0.1931
+43	2	vol19:43:2:7	vol19:43:2:7	review	admit	仰	爲	review→admit	match_ref	match		0.9732	1.0
+43	2	vol19:43:2:16	vol19:43:2:16	review	admit	句	勾	review→admit	witness3	witness3		0.9708	0.1581
+43	2	vol19:43:2:20	vol19:43:2:20	review	admit	信	倍	review→admit	match_ref	match		0.979	0.0791
+43	2	vol19:43:2:6		review		術		切没了					
+44	9	vol19:44:9:15	vol19:44:9:15	review	review	𱮲	弦	review→review				0.9356	0.0042
+44	9	vol19:44:9:21	vol19:44:9:21	review	admit	𬜝	術	review→admit	match_ref	match		0.9515	0.0018
+49	9	vol19:49:9:20	vol19:49:9:20	review	admit	鍾	鐘	review→admit	witness3	witness3		0.9358	0.2834
+49	9	vol19:49:9:-1		review		𣶇		切没了					
+49	9	vol19:49:9:1		admit		一		切没了					
+51	3	vol19:51:3:1		review		𱵠		切没了					
+52	8	vol19:52:8:4	vol19:52:8:4	review	admit	諭	論	review→admit	group_flow	match		0.9775	0.4904
+54	6	vol19:54:6:20	vol19:54:6:20	review	admit	櫛	櫛	review→admit	rare_ref	rare_ref		0.9654	0.0751
+54	8	vol19:54:8:20	vol19:54:8:20	review	admit	會	會	review→admit	context	context		0.982	0.8798
+54	8	vol19:54:8:-1		review		人		切没了					
+54	8	vol19:54:8:1		review		卽		切没了					
+54	8		vol19:54:8:1		admit		命	新切出	match_ref	match		0.9901	1.0
+55	3	vol19:55:3:15	vol19:55:3:16	admit	admit	土	古	放行字变	witness3	witness3		0.981	0.627
+55	3	vol19:55:3:17	vol19:55:3:17	review	admit	右	若	review→admit	match_ref	match		0.9843	1.0
+55	3	vol19:55:3:16		review		𤽧		切没了					
+55	8	vol19:55:8:14	vol19:55:8:14	admit	review	葢	若	admit→review				0.9536	0.0175
+55	8		vol19:55:8:15		admit		一	新切出	match_solo	match		0.9961	1.0
+57	2	vol19:57:2:2		admit		實		切没了					
+57	2		vol19:57:2:3		admit		實	新切出	match_ref	match		0.9896	0.0208
+58	7	vol19:58:7:11		review		龶		切没了					
+58	7	vol19:58:7:12		review		曰		切没了					
+58	7		vol19:58:7:12		admit		音	新切出	match_ref	match		0.9797	0.8295
+59	1	vol19:59:1:14	vol19:59:1:14	review	admit	會	會	review→admit	group_flow	match		0.9813	0.0101
+59	8	vol19:59:8:1	vol19:59:8:1	review	review	䕆	諭	review→review				0.7926	1.0
+60	8	vol19:60:8:17	vol19:60:8:18	review	admit	摭	瑟	review→admit	rare_ref	rare_ref		0.8429	1.0
+60	8	vol19:60:8:20	vol19:60:8:21	review	admit	上	千	review→admit	match_ref	match		0.987	0.7863
+60	8	vol19:60:8:19		review		亠		切没了					
+60	8	vol19:60:8:21		review		無		切没了					
+60	8		vol19:60:8:20		admit		一	新切出	match_ref	match		0.9918	1.0
+61	1	vol19:61:1:21		review		丨		切没了					
+63	1	vol19:63:1:1		review		叶		切没了					
+64	2	vol19:64:2:7	vol19:64:2:7	admit	admit	宫	宮	放行字变	match_replace	match		0.987	0.2375
+66	9	vol19:66:9:18	vol19:66:9:18	review	admit	圖	圓	review→admit	witness3	witness3		0.9607	0.3032
+66	9	vol19:66:9:19	vol19:66:9:19	review	admit	雨	兩	review→admit	witness3	witness3		0.9599	0.0507
+66	9	vol19:66:9:21	vol19:66:9:21	review	admit	倔	相	review→admit	match_ref	match		0.9506	0.4203
+67	6	vol19:67:6:9	vol19:67:6:9	review	admit	齢	齡	review→admit	match_ref	match		0.942	0.027
+68	3	vol19:68:3:20		admit		一		切没了					
+68	3		vol19:68:3:20		admit		一	新切出	match_ref	match		0.9998	1.0
+69	6	vol19:69:6:17	vol19:69:6:17	review	admit	𠮓	變	review→admit	match_ref	match		0.9559	1.0
+70	5	vol19:70:5:7	vol19:70:5:7	admit	admit	龄	齡	放行字变	match_ref	match		0.9557	0.9184
+70	7	vol19:70:7:6a		admit		浙		切没了					
+70	7	vol19:70:7:6b		admit		採		切没了					
+70	7		vol19:70:7:7		review		裨	新切出				0.8016	1.0
+70	9	vol19:70:9:13	vol19:70:9:13	review	admit	𤪹	環	review→admit	match_ref	match		0.9584	0.9249
+71	3	vol19:71:3:2	vol19:71:3:3	review	admit	毋	推	review→admit	match_ref	match		0.965	0.0326
+71	3	vol19:71:3:4	vol19:71:3:4	review	admit	𭅁	高	review→admit	match_ref	match		0.9641	0.0177
+71	3	vol19:71:3:3		review		鑿		切没了					
+72	5	vol19:72:5:3	vol19:72:5:3	review	admit	什	存	review→admit	match_ref	match		0.9811	1.0
+72	5	vol19:72:5:2		review		一		切没了					
+74	2	vol19:74:2:20	vol19:74:2:21	review	admit	十	之	review→admit	match_ref	match		0.9986	1.0
+74	2	vol19:74:2:21		review		一		切没了					
+74	9	vol19:74:9:20	vol19:74:9:21	admit	admit	十	士	放行字变	match_ref	match		0.9815	0.9409
+76	5	vol19:76:5:9	vol19:76:5:9	review	review	絃	經	review→review				0.9668	0.7866
+76	5	vol19:76:5:10	vol19:76:5:10	admit	admit	音	書	放行字变	context	context		0.9244	0.8877
+76	5	vol19:76:5:12	vol19:76:5:12	admit	admit	黄	黃	放行字变	match_ref	match		0.926	0.2571
+76	7	vol19:76:7:13	vol19:76:7:13	admit	admit	损	損	放行字变	rare_ref	rare_ref		0.9367	0.138
+77	2	vol19:77:2:19	vol19:77:2:19	review	review	經	絃	review→review				0.9573	0.3715
+79	4	vol19:79:4:7	vol19:79:4:7	review	admit	𠮓	𠮓	review→admit	context	context		0.9041	0.9697
+80	1	vol19:80:1:14	vol19:80:1:14	review	admit	集	算	review→admit	rare_ref	rare_ref		0.9174	0.2127
+80	1	vol19:80:1:15	vol19:80:1:15	review	admit	往	術	review→admit	rare_ref	rare_ref		0.9462	0.6631
+80	1	vol19:80:1:17	vol19:80:1:17	review	admit	訓	誤	review→admit	match_ref	match		0.9493	0.1912
+80	1	vol19:80:1:18	vol19:80:1:18	review	admit	諸	論	review→admit	match_ref	match		0.9779	0.9555
+80	1	vol19:80:1:19	vol19:80:1:19	review	admit	得	律	review→admit	match_ref	match		0.9626	0.0451
+80	1	vol19:80:1:20	vol19:80:1:20	review	admit	今	生	review→admit	rare_ref	rare_ref		0.9432	0.0976
+80	2	vol19:80:2:9	vol19:80:2:9	review	admit	岀	出	review→admit	match_replace	match		0.9961	1.0
+81	5	vol19:81:5:10	vol19:81:5:10	admit	review	圓	圖	admit→review				0.9721	0.1147
+82	6	vol19:82:6:4	vol19:82:6:4	review	review	䝮	弦	review→review				0.8958	0.0009
+82	7		vol19:82:7:3		admit		一	新切出	match_ref	match		1.0	1.0
+82	8	vol19:82:8:15	vol19:82:8:15	admit	review	圓	圓	admit→review				0.971	0.5787
+83	3	vol19:83:3:8	vol19:83:3:8	review	admit	𨕙	邊	review→admit	match_ref	match		0.9437	0.8002
+83	5	vol19:83:5:5	vol19:83:5:5	review	review	蕤	㽔	review→review				0.9222	0.0093
+84	7	vol19:84:7:4	vol19:84:7:4	review	review	甤	惟	review→review				0.8694	0.5204
+84	7	vol19:84:7:5	vol19:84:7:5	review	admit	廣	廣	review→admit	context	context		0.9035	1.0
+85	7	vol19:85:7:17	vol19:85:7:17	review	review	蕤	㽔	review→review				0.9425	0.1472
+85	9	vol19:85:9:8	vol19:85:9:8	review	admit	句	勾	review→admit	witness3	witness3		0.9427	0.3604
+85	9	vol19:85:9:6		review		𥇇		切没了					
+85	9	vol19:85:9:7		review		𱟱		切没了					
+85	9		vol19:85:9:6		admit		方	新切出	match_ref	match		0.9969	1.0
+85	9		vol19:85:9:7		admit		圓	新切出	witness3	witness3		0.9749	0.5272
+86	3	vol19:86:3:2	vol19:86:3:2	review	admit	𩥲	屬	review→admit	context	context		0.9024	1.0
+86	3	vol19:86:3:3	vol19:86:3:3	review	admit	冊	丹	review→admit	context	context		0.9283	1.0
+86	3	vol19:86:3:4	vol19:86:3:4	review	review	𡋘	三	review→review				0.7737	1.0
+86	3	vol19:86:3:5	vol19:86:3:5	review	review	歐	覽	review→review				0.696	1.0
+86	3	vol19:86:3:6	vol19:86:3:6	review	review	𡁯	厯	review→review				0.7431	1.0
+86	3	vol19:86:3:7	vol19:86:3:7	review	review	𮔕	崖	review→review				0.7311	1.0
+86	3	vol19:86:3:8	vol19:86:3:8	review	review	𪔢	歴	review→review				0.8063	1.0
+86	3	vol19:86:3:9	vol19:86:3:9	review	review	訁	呈	review→review				0.7907	1.0
+86	3	vol19:86:3:10	vol19:86:3:10	review	review	定	官	review→review				0.7968	1.0
+86	3	vol19:86:3:11	vol19:86:3:11	review	review	𠧩	甘	review→review				0.8888	1.0
+86	3	vol19:86:3:14	vol19:86:3:14	review	review	丶	峰	review→review				0.8172	1.0
+86	3	vol19:86:3:15	vol19:86:3:15	review	admit	十	十	review→admit	context	context		0.9466	0.761
+86	3	vol19:86:3:16	vol19:86:3:16	review	review	厯	處	review→review				0.7323	1.0
+86	3	vol19:86:3:17	vol19:86:3:17	review	review	訁	靈	review→review				0.7324	1.0
+86	3	vol19:86:3:19	vol19:86:3:19	review	review	𠓿	雲	review→review				0.8457	1.0
+86	3	vol19:86:3:20	vol19:86:3:20	review	review	𠦀	卜	review→review				0.8936	0.6921
+86	3	vol19:86:3:21	vol19:86:3:21	review	review	𥁬	怪	review→review				0.5791	1.0
+86	4	vol19:86:4:8	vol19:86:4:8	review	review	𧕸	空	review→review				0.7938	1.0
+86	4	vol19:86:4:9	vol19:86:4:9	review	review	𪓤	毛	review→review				0.882	1.0
+86	4	vol19:86:4:10	vol19:86:4:10	review	review	安	妥	review→review				0.8199	1.0
+86	4	vol19:86:4:11	vol19:86:4:11	review	review	孒	下	review→review				0.8979	1.0
+86	4	vol19:86:4:13	vol19:86:4:13	review	review	典	史	review→review				0.785	1.0
+86	4	vol19:86:4:14	vol19:86:4:14	review	review	𬼀	及	review→review				0.6201	1.0
+86	4	vol19:86:4:15	vol19:86:4:15	review	review	丨	卜	review→review				0.9395	0.1771
+86	4	vol19:86:4:16	vol19:86:4:16	review	review	歹	珍	review→review				0.8149	1.0
+86	4	vol19:86:4:17	vol19:86:4:17	review	review	𭘒	王	review→review				0.8588	1.0
+86	4	vol19:86:4:20	vol19:86:4:20	review	review	諸	培	review→review				0.8111	1.0
+86	4	vol19:86:4:2		review		𣒪		切没了					
+86	6	vol19:86:6:15	vol19:86:6:15	review	review	𡕼	華	review→review				0.805	1.0
+86	6	vol19:86:6:20	vol19:86:6:20	review	review	蔗	庶	review→review				0.9588	0.0113
+86	6	vol19:86:6:21		review		宋		切没了					
+86	6		vol19:86:6:21		review		等	新切出				0.7329	1.0
+88	3	vol19:88:3:13	vol19:88:3:13	review	review	絃	經	review→review				0.9501	0.76
+88	8	vol19:88:8:21	vol19:88:8:21	review	review	絃	經	review→review				0.9759	0.7733
+89	1	vol19:89:1:12	vol19:89:1:12	review	admit	言	一	review→admit	witness3	witness3		0.7696	1.0
+89	1	vol19:89:1:13	vol19:89:1:13	review	admit	徵	徽	review→admit	witness3	witness3		0.876	1.0
+89	1	vol19:89:1:16	vol19:89:1:16	review	admit	經	經	review→admit	context	context		0.9467	0.9138
+89	1	vol19:89:1:18	vol19:89:1:18	review	admit	匱	上	review→admit	witness3	witness3		0.711	1.0
+89	1	vol19:89:1:20	vol19:89:1:20	review	admit	𡽪	徽	review→admit	witness3	witness3		0.9508	0.1803
+89	1	vol19:89:1:-1		review		丨		切没了					
+89	2	vol19:89:2:15	vol19:89:2:15	review	review	𠔑	葵	review→review				0.804	1.0
+89	2	vol19:89:2:16	vol19:89:2:16	review	review	𫢊	今	review→review				0.8119	1.0
+89	2	vol19:89:2:21	vol19:89:2:21	review	review	𢩸	準	review→review				0.5969	1.0
+89	3	vol19:89:3:14	vol19:89:3:14	review	admit	絃	經	review→admit	context	context		0.9603	0.8494
+89	7	vol19:89:7:5	vol19:89:7:5	review	review	維	絃	review→review				0.9531	0.0124
+89	7	vol19:89:7:18	vol19:89:7:18	review	review	𥤠	翼	review→review				0.8648	0.4
+89	7	vol19:89:7:20	vol19:89:7:20	review	review	官	道	review→review				0.8004	1.0
+89	7	vol19:89:7:21	vol19:89:7:21	review	review	𩀗	作	review→review				0.8795	1.0
+89	9	vol19:89:9:3	vol19:89:9:3	review	admit	干	三	review→admit	match_ref	match		0.9982	1.0
+89	9	vol19:89:9:4	vol19:89:9:4	review	admit	𡽪	徽	review→admit	match_ref	match		0.9637	0.2843
+89	9	vol19:89:9:8	vol19:89:9:8	review	admit	湖	濁	review→admit	witness3	witness3		0.9287	0.0532
+89	9	vol19:89:9:13	vol19:89:9:13	review	admit	𤪉	實	review→admit	rare_ref	rare_ref		0.9146	0.2128
+89	9	vol19:89:9:15	vol19:89:9:16	review	admit	臣	應	review→admit	match_ref	match		0.98	1.0
+89	9	vol19:89:9:20	vol19:89:9:21	review	admit	王	至	review→admit	match_ref	match		0.9947	1.0
+89	9	vol19:89:9:2		admit		一		切没了					
+89	9	vol19:89:9:21		admit		一		切没了					
+89	9		vol19:89:9:14		admit		音	新切出	match_ref	match		0.9606	0.6922
+90	1	vol19:90:1:1		review		音		切没了					
+90	2	vol19:90:2:18	vol19:90:2:18	review	admit	徴	徵	review→admit	match_replace	match		0.9667	0.5729
+90	2	vol19:90:2:19	vol19:90:2:19	review	admit	徴	徵	review→admit	match_replace	match		0.9706	0.2974
+90	3	vol19:90:3:3	vol19:90:3:3	review	admit	南	商	review→admit	match_ref	match		0.9503	0.0051
+90	9	vol19:90:9:9	vol19:90:9:8	review	admit	因	囚	review→admit	witness3	witness3		0.9926	0.6113
+90	9	vol19:90:9:16	vol19:90:9:16	review	admit	暉	遁	review→admit	match_ref	match		0.9609	0.615
+90	9	vol19:90:9:17	vol19:90:9:17	review	admit	𱞢	辭	review→admit	match_ref	match		0.9524	0.0061
+90	9	vol19:90:9:18	vol19:90:9:18	review	admit	𣇨	於	review→admit	match_ref	match		0.9872	1.0
+90	9	vol19:90:9:19	vol19:90:9:19	review	admit	𪗾	言	review→admit	match_ref	match		0.8382	1.0
+90	9	vol19:90:9:12		review		𰷋		切没了					
+90	9	vol19:90:9:13		review		𪋴		切没了					
+90	9	vol19:90:9:14		review		區		切没了					
+90	9	vol19:90:9:15		review		𥊀		切没了					
+90	9		vol19:90:9:11		admit		於	新切出	match_ref	match		0.983	1.0
+90	9		vol19:90:9:12		admit		言	新切出	match_ref	match		0.9751	0.3146
+90	9		vol19:90:9:13		admit		樂	新切出	match_ref	match		0.9683	1.0
+90	9		vol19:90:9:14		admit		理	新切出	match_ref	match		0.9662	1.0
+90	9		vol19:90:9:15		admit		又	新切出	match_ref	match		0.9968	1.0
+91	2	vol19:91:2:19	vol19:91:2:19	admit	review	䕫	夔	admit→review				0.954	0.0175
+91	3	vol19:91:3:5	vol19:91:3:5	admit	review	尙	尙	admit→review				0.9741	
+91	3	vol19:91:3:14	vol19:91:3:14	review	admit	哉	哉	review→admit	seal	seal		0.9561	
+91	4	vol19:91:4:1		admit				切没了					
+91	4	vol19:91:4:2		admit				切没了					
+91	4	vol19:91:4:3		admit				切没了					
+91	4	vol19:91:4:4		admit				切没了					
+91	5	vol19:91:5:8	vol19:91:5:8	review	admit	宫	宫	review→admit	seal	seal		0.9863	
+91	5	vol19:91:5:1		admit				切没了					
+91	5	vol19:91:5:2		admit				切没了					
+91	5	vol19:91:5:3		admit				切没了					
+91	5	vol19:91:5:4		admit				切没了					
+91	6	vol19:91:6:2		admit				切没了					
+91	6	vol19:91:6:3		admit				切没了					
+91	6	vol19:91:6:4		admit				切没了					
+91	7	vol19:91:7:1		admit				切没了					
+91	7	vol19:91:7:3		admit				切没了					
+91	7	vol19:91:7:4		admit				切没了					
+93	2	vol19:93:2:1		admit				切没了					
+93	2	vol19:93:2:7		admit				切没了					
+93	3	vol19:93:3:1		admit				切没了					
+93	3	vol19:93:3:2		admit				切没了					
+93	4	vol19:93:4:13		admit				切没了					
+93	9	vol19:93:9:1		admit				切没了					
+93	9	vol19:93:9:2		admit				切没了					
+94	7	vol19:94:7:8	vol19:94:7:8	review	review	䕫	夔	review→review				0.9625	0.0926
+96	4	vol19:96:4:7	vol19:96:4:7	review	admit	䧳	雌	review→admit	rare_ref	rare_ref		0.9616	0.2189
+96	7	vol19:96:7:13	vol19:96:7:13	admit	review	賔	須	admit→review				0.9073	0.1228
+96	7	vol19:96:7:15	vol19:96:7:15	admit	review	賔	須	admit→review				0.9089	0.2398
+98	8	vol19:98:8:8	vol19:98:8:8	review	review	蕤	㽔	review→review				0.9038	0.2426
+100	7	vol19:100:7:21		admit		一		切没了					
+101	2	vol19:101:2:21	vol19:101:2:21	admit	review	𮎰	荒	admit→review				0.9397	0.2789
+102	8	vol19:102:8:20		admit		可		切没了					
+102	8		vol19:102:8:21		admit		可	新切出	rare_ref	rare_ref		0.7907	1.0
+104	4	vol19:104:4:11	vol19:104:4:11	admit	review	諭	諭	admit→review				0.9791	0.7734
+106	9	vol19:106:9:18	vol19:106:9:18	review	review	刋	邦	review→review				0.9885	0.27
+108	9	vol19:108:9:12	vol19:108:9:12	review	admit	人	八	review→admit	match_ref	match		0.9938	0.5033
+112	1	vol19:112:1:21		admit		一		切没了					
+114	8	vol19:114:8:4	vol19:114:8:4	admit	admit	呂	吕	放行字变	match_replace	match		0.9953	1.0
+116	9	vol19:116:9:8	vol19:116:9:8	admit	admit	一	二	放行字变	group_flow	match		0.985	1.0
+118	5	vol19:118:5:8	vol19:118:5:8b	review	admit	採	採	review→admit	match_ref	match	b	0.9802	1.0
+118	5	vol19:118:5:9a	vol19:118:5:9a	review	admit	永	東	review→admit	witness3	witness3	a	0.9239	0.4192
+118	5		vol19:118:5:8a		admit		山	新切出	witness3	witness3	a	0.7809	1.0
+121	4	vol19:121:4:11	vol19:121:4:11	admit	review	宫	官	admit→review				0.9947	0.1843
+121	4	vol19:121:4:18	vol19:121:4:18	admit	review	止	此	admit→review				0.8609	1.0
+122	1	vol19:122:1:11	vol19:122:1:11	review	review	甤	㽔	review→review				0.9701	0.1359
+123	1	vol19:123:1:3	vol19:123:1:3	admit	review	鐘	鐵	admit→review				0.9627	0.001
+124	5	vol19:124:5:21	vol19:124:5:21	review	admit	戸	吕	review→admit	match_ref	match		0.9973	1.0
+124	5	vol19:124:5:20		review		口		切没了					
+124	7	vol19:124:7:10	vol19:124:7:10	review	admit	𣽋	澔	review→admit	rare_ref	rare_ref		0.9368	0.0112
+125	1	vol19:125:1:21	vol19:125:1:21	review	admit	𦻪	二	review→admit	witness3	witness3		0.6559	1.0
+125	1	vol19:125:1:20		admit		一		切没了					
+127	7	vol19:127:7:20	vol19:127:7:20	admit	review	邦	邦	admit→review				0.9687	0.522
+129	2	vol19:129:2:12	vol19:129:2:12	admit	admit	縦	縱	放行字变	match_ref	match		0.9538	0.535
+129	5	vol19:129:5:4	vol19:129:5:4	admit	review	宻	密	admit→review				0.9401	0.0798
+129	5	vol19:129:5:11	vol19:129:5:11	admit	review	面	而	admit→review				0.9802	0.5359
+130	1	vol19:130:1:10	vol19:130:1:10	admit	admit	釐	𨤲	放行字变	coord_fallback	coord_fallback		0.97	0.0578
+130	3	vol19:130:3:7	vol19:130:3:7	review	admit	横	橫	review→admit	witness3	witness3		0.9597	0.0538
+130	3	vol19:130:3:12	vol19:130:3:12	review	admit	十	寸	review→admit	match_ref	match		0.9924	0.7325
+130	3	vol19:130:3:16	vol19:130:3:16	review	admit	𨝟	𨤲	review→admit	coord_fallback	coord_fallback		0.9635	0.0636
+130	3	vol19:130:3:19	vol19:130:3:19	review	admit	而	而	review→admit	match_ref	match		0.9913	1.0
+130	4	vol19:130:4:6	vol19:130:4:6	review	admit	鍾	鐘	review→admit	witness3	witness3		0.9618	0.6242
+131	2	vol19:131:2:5	vol19:131:2:5	review	admit	從	徑	review→admit	coord_fallback	coord_fallback		0.9414	0.0733
+131	2	vol19:131:2:7	vol19:131:2:7	review	review	冪	纂	review→review				0.9538	0.1675
+131	5		vol19:131:5:21		admit		一	新切出	match_ref	match		0.9999	1.0
+133	1	vol19:133:1:19	vol19:133:1:19	review	admit	𢓶	角	review→admit	match_ref	match		0.8845	0.385
+138	3	vol19:138:3:15	vol19:138:3:15	review	admit	𡨴	寧	review→admit	match_ref	match		0.9628	0.4436
+138	9	vol19:138:9:21	vol19:138:9:21	review	review	䰲	亂	review→review				0.8633	1.0
+140	7	vol19:140:7:2		review		𪈅		切没了					
+141	1	vol19:141:1:16	vol19:141:1:16	review	admit	晚	晚	review→admit	match_ref	match		0.9671	0.0244
+143	4	vol19:143:4:6	vol19:143:4:6	review	review	陰	隆	review→review				0.9347	0.1984
+143	4	vol19:143:4:12	vol19:143:4:12	admit	review	陰	陰	admit→review				0.9461	0.684
+143	7	vol19:143:7:9	vol19:143:7:9	review	review	陰	險	review→review				0.9336	0.2384
+143	9	vol19:143:9:6	vol19:143:9:6	review	review	蕤	述	review→review				0.9107	0.0006
+146	2	vol19:146:2:3		admit		一		切没了					
+146	6		vol19:146:6:3		admit		一	新切出	match_ref	match		0.9998	1.0
+149	7	vol19:149:7:8	vol19:149:7:8	review	admit	𦴋	夢	review→admit	match_ref	match		0.9586	0.1258
+153	1	vol19:153:1:15	vol19:153:1:15	admit	admit	颇	頗	放行字变	match_ref	match		0.9611	0.5395
+155	3	vol19:155:3:10	vol19:155:3:10	review	admit	八	八	review→admit	group_flow	match		0.9973	0.0951
+155	7	vol19:155:7:9	vol19:155:7:9	review	admit	𨂷	𨇠	review→admit	coord_fallback	coord_fallback		0.9269	0.2612
+155	7	vol19:155:7:7		review		𩈂		切没了					
+155	7		vol19:155:7:6		admit		月	新切出	match_ref	match		0.9962	0.7024
+155	7		vol19:155:7:7		admit		建	新切出	match_ref	match		0.9327	0.9038
+155	8	vol19:155:8:3	vol19:155:8:3	review	admit	𥃧	出	review→admit	witness3	witness3		0.806	1.0
+155	8	vol19:155:8:4	vol19:155:8:4	review	admit	說	蔡	review→admit	rare_ref	rare_ref		0.7701	1.0
+155	8	vol19:155:8:1		review		乁		切没了					
+157	8	vol19:157:8:4	vol19:157:8:4	review	review	𮆵	工	review→review				0.8742	0.1254
+157	8	vol19:157:8:6	vol19:157:8:6	review	review	止	上	review→review				0.8372	1.0
+157	8	vol19:157:8:17	vol19:157:8:17	review	review	丬	改	review→review				0.6634	1.0
+157	8	vol19:157:8:18	vol19:157:8:18a	review	review	雖	難	review→review			a	0.8999	0.2056
+157	8	vol19:157:8:19	vol19:157:8:19	review	review	丬	具	review→review				0.7099	1.0
+157	8	vol19:157:8:20	vol19:157:8:20a	review	review	翰	辨	review→review			a	0.9283	0.1448
+157	9	vol19:157:9:6	vol19:157:9:6	review	review	而	蘭	review→review				0.9365	0.299
+157	9	vol19:157:9:11	vol19:157:9:11	review	review	連	又	review→review				0.8675	1.0
+157	9	vol19:157:9:13	vol19:157:9:13	review	review	異	其	review→review				0.7525	1.0
+158	1	vol19:158:1:5	vol19:158:1:5	review	review	穆	星	review→review				0.8086	1.0
+158	1	vol19:158:1:6	vol19:158:1:6a	review	review	教	載	review→review			a	0.9389	0.0833
+158	1	vol19:158:1:18	vol19:158:1:18	review	review	珍	畧	review→review				0.8285	1.0
+158	1	vol19:158:1:21	vol19:158:1:21	review	review	𩂙	壇	review→review				0.7817	1.0
+158	1	vol19:158:1:19		review		𩇔		切没了					
+158	1		vol19:158:1:19a		admit		愛	新切出	match_ref	match	a	0.9706	0.4775
+158	1		vol19:158:1:19b		admit		聲	新切出	match_ref	match	b	0.9485	0.0863
+158	3	vol19:158:3:5	vol19:158:3:5	review	review	𠻝	畧	review→review				0.7573	1.0
+158	3	vol19:158:3:7	vol19:158:3:7	review	review	𬇑	子	review→review				0.8718	1.0
+159	7	vol19:159:7:20		review		小		切没了					
+159	9	vol19:159:9:16	vol19:159:9:16	review	review	𭖚	妄	review→review				0.8657	1.0
+159	9	vol19:159:9:19	vol19:159:9:19a	review	review	𨞌	部	review→review			a	0.9352	0.1429
+159	9	vol19:159:9:21	vol19:159:9:21a	review	review	易	烏	review→review			a	0.8883	0.0134
+160	3	vol19:160:3:7	vol19:160:3:7	admit	review	衆	墨	admit→review				0.8552	1.0
+160	3	vol19:160:3:9	vol19:160:3:8	admit	review	並	呈	admit→review				0.8499	1.0
+160	3	vol19:160:3:16	vol19:160:3:15b	review	review	事	干	review→review			b	0.8235	1.0
+160	3	vol19:160:3:17	vol19:160:3:16	review	review	𨎶	曉	review→review				0.8198	1.0
+160	3	vol19:160:3:18	vol19:160:3:17b	review	review	手	千	review→review			b	0.8974	0.127
+160	3	vol19:160:3:19	vol19:160:3:18b	review	review	更	工	review→review			b	0.9057	0.1395
+160	3	vol19:160:3:21	vol19:160:3:20b	review	review	可	其	review→review			b	0.821	1.0
+160	3	vol19:160:3:8		admit		音		切没了					
+160	3		vol19:160:3:17a		review		三	新切出			a	0.7578	1.0
+160	4	vol19:160:4:3	vol19:160:4:3a	review	review	歸	屬	review→review			a	0.9205	0.0043
+160	4	vol19:160:4:4	vol19:160:4:4	review	review	彦	要	review→review				0.875	0.0033
+160	4	vol19:160:4:11	vol19:160:4:11a	admit	review	額	頼	admit→review			a	0.9585	0.3132
+160	4	vol19:160:4:12	vol19:160:4:12	review	review	𧦒	王	review→review				0.8282	1.0
+160	4	vol19:160:4:13	vol19:160:4:13a	admit	review	額	類	admit→review			a	0.947	0.1173
+160	4	vol19:160:4:17	vol19:160:4:17	review	review	軍	玉	review→review				0.8005	1.0
+160	4	vol19:160:4:19	vol19:160:4:19	review	review	夣	謬	review→review				0.8621	1.0
+160	6	vol19:160:6:14	vol19:160:6:14	review	review	𡷝	軍	review→review				0.6946	1.0
+160	6	vol19:160:6:15	vol19:160:6:15a	admit	review	額	顧	admit→review			a	0.9518	0.2774
+160	7	vol19:160:7:11	vol19:160:7:11	review	review	𢊎	跡	review→review				0.688	1.0
+160	7	vol19:160:7:12	vol19:160:7:12a	admit	review	顚	顚	admit→review			a	0.9242	0.0057
+163	4	vol19:163:4:14a	vol19:163:4:15a	admit	review	内	徴	admit→review			a	0.885	0.4906
+163	4	vol19:163:4:15a	vol19:163:4:16a	admit	review	四	世	admit→review			a	0.9164	0.6951
+163	4	vol19:163:4:16a	vol19:163:4:17a	admit	review	部	司	admit→review			a	0.9276	0.459
+164	1	vol19:164:1:9	vol19:164:1:9	admit	review	焉	而	admit→review				0.9703	0.7788

@@ -1,0 +1,413 @@
+{"cell": "vol04:6:6:-1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𧀍", "note": "[S8] 非字（碎块/界行/污点读成字）：抬头空格的框线被读成𧀍", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:9:7:12", "v": "ok", "judge": "claude-opus-5-5", "shown": "孔", "note": "[S8] 孔对；证人「幾」在旁边漏切", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:10:1:-1", "v": "wrong", "judge": "claude-opus-5-5", "char": "乙", "shown": "之", "note": "[S8] 恭呈乙覽，放行了「之」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:11:4:20", "v": "ok", "judge": "claude-opus-5-5", "shown": "闡", "note": "[S8] 闡对；「御」抬头到下一列", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:12:6:20", "v": "ok", "judge": "claude-opus-5-5", "shown": "𫎇", "note": "[S8] 蒙的异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:12:7:2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "一", "note": "[S8] 切分错：一个「三」被切成 一+䒑", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:12:7:3", "v": "wrong", "judge": "claude-opus-5-5", "shown": "䒑", "note": "[S8] 切分错：同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:14:4:19", "v": "unsure", "judge": "claude-opus-5-5", "shown": "下", "note": "[S8] 王还是下，看不清", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:16:1:6", "v": "wrong", "judge": "claude-opus-5-5", "char": "己", "shown": "巳", "note": "[S8] 己說", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:17:6:18", "v": "ok", "judge": "claude-opus-5-5", "shown": "負", "note": "[S8] 負，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:18:6:7a", "v": "ok", "judge": "claude-opus-5-5", "shown": "𨽾", "note": "[S8] 隸异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:20:7:18", "v": "ok", "judge": "claude-opus-5-5", "shown": "達", "note": "[S8] 達/逹异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:20:9:2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "中", "note": "[S8] 非字（碎块/界行/污点读成字）：「以」顶上的碎块被读成「中」（切分碎片）", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:23:1:3", "v": "wrong", "judge": "claude-opus-5-5", "char": "三", "shown": "一", "note": "[S8] 图是「三」（前三卷），放行了「一」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:23:5:2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "圖", "note": "[S8] 非字（碎块/界行/污点读成字）：「大」上方小碎块读成「圖」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:23:7:20", "v": "wrong", "judge": "claude-opus-5-5", "char": "爻", "shown": "戮", "note": "[S8] 動爻", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:26:4:7", "v": "ok", "judge": "claude-opus-5-5", "shown": "確", "note": "[S8] 精確，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:31:6:19", "v": "ok", "judge": "claude-opus-5-5", "shown": "𫎇", "note": "[S8] 蒙异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:34:4:1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "一", "note": "[S8] 非字（碎块/界行/污点读成字）：「國」上方的抬头小块读成「一」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:34:9:20", "v": "wrong", "judge": "claude-opus-5-5", "char": "「", "shown": "考", "note": "[S8] 切分错：格框跨「於古」两字，放行「考」；应为「於」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:34:9:21", "v": "wrong", "judge": "claude-opus-5-5", "char": "「", "shown": "中", "note": "[S8] 切分错：应为「古」，放行「中」；与上格同一处切分错", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:35:7:21", "v": "ok", "judge": "claude-opus-5-5", "shown": "其", "note": "[S8] 其对（至其代）；证人「一」处是对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:36:7:8", "v": "ok", "judge": "claude-opus-5-5", "shown": "𢑴", "note": "[S8] 彝异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:40:1:18", "v": "ok", "judge": "claude-opus-5-5", "shown": "也", "note": "[S8] 也对；证人的书名「讀易日鈔六卷」在下一列，对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:41:2:18", "v": "ok", "judge": "claude-opus-5-5", "shown": "𫎇", "note": "[S8] 蒙异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:41:8:8", "v": "wrong", "judge": "claude-opus-5-5", "char": "干", "shown": "千", "note": "[S8] 干國家易名之典，图是「干」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:46:7:21", "v": "wrong", "judge": "claude-opus-5-5", "shown": "一", "note": "[S8] 非字（碎块/界行/污点读成字）：框是一条横线，读成「一」；证人「恩」在旁漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:48:5:8a", "v": "wrong", "judge": "claude-opus-5-5", "char": "直", "shown": "祖", "note": "[S8] 直隸，图是「直」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:48:5:9a", "v": "ok", "judge": "claude-opus-5-5", "shown": "𨽾", "note": "[S8] 隸异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:48:6:8", "v": "wrong", "judge": "claude-opus-5-5", "char": "羽", "shown": "翁", "note": "[S8] 字羽修", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:51:2:-1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "一", "note": "[S8] 非字（碎块/界行/污点读成字）：列顶横线读成「一」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:51:8:2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "廦", "note": "[S8] 非字（碎块/界行/污点读成字）：「小」上方碎点读成「廦」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:52:9:21", "v": "wrong", "judge": "claude-opus-5-5", "char": "樽", "shown": "墏", "note": "[S8] 图是「樽」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:55:9:10", "v": "ok", "judge": "claude-opus-5-5", "shown": "𫎇", "note": "[S8] 蒙异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:56:3:19", "v": "wrong", "judge": "claude-opus-5-5", "char": "盾", "shown": "㢗", "note": "[S8] 矛盾，格框偏在两字之间", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:56:4:18", "v": "ok", "judge": "claude-opus-5-5", "shown": "日", "note": "[S8] 當日，图窄高是「日」；杳冥本作曰", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:60:2:15a", "v": "ok", "judge": "claude-opus-5-5", "shown": "𨽾", "note": "[S8] 隸异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:60:8:21", "v": "ok", "judge": "claude-opus-5-5", "shown": "負", "note": "[S8] 勝負，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:60:9:6", "v": "wrong", "judge": "claude-opus-5-5", "char": "日", "shown": "曰", "note": "[S8] 卦直日（iron）", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:62:4:7", "v": "ok", "judge": "claude-opus-5-5", "shown": "垂", "note": "[S8] 聖人垂教，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:63:1:17", "v": "wrong", "judge": "claude-opus-5-5", "char": "自", "shown": "𢈂", "note": "[S8] 自唐以來", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:63:1:19", "v": "wrong", "judge": "claude-opus-5-5", "char": "唐", "shown": "片", "note": "[S8] 同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:65:9:16", "v": "ok", "judge": "claude-opus-5-5", "shown": "𫎇", "note": "[S8] 蒙异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:69:4:12", "v": "ok", "judge": "claude-opus-5-5", "shown": "達", "note": "[S8] 達异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:69:5:3", "v": "ok", "judge": "claude-opus-5-5", "shown": "𫎇", "note": "[S8] 御覽蒙皇上（蒙=承蒙），光盘本漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:70:8:18", "v": "ok", "judge": "claude-opus-5-5", "shown": "𡚁", "note": "[S8] 弊/獘异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:71:2:7", "v": "wrong", "judge": "claude-opus-5-5", "char": "尸", "shown": "𠃜", "note": "[S8] 图是「尸」，放行码位𠃜", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:76:5:6", "v": "ok", "judge": "claude-opus-5-5", "shown": "𨽾", "note": "[S8] 隸异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:76:7:5", "v": "ok", "judge": "claude-opus-5-5", "shown": "彖", "note": "[S8] 震彖，杳冥本作衆", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:79:7:14", "v": "wrong", "judge": "claude-opus-5-5", "char": "○", "shown": "𩰣", "note": "[S8] 图是圈号「○」（奇作○偶作●），读成𩰣", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:10", "v": "wrong", "judge": "claude-opus-5-5", "shown": "訁", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:11", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𪊵", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:12", "v": "wrong", "judge": "claude-opus-5-5", "shown": "僅", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:13", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𭦋", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:14", "v": "wrong", "judge": "claude-opus-5-5", "shown": "孓", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:15", "v": "wrong", "judge": "claude-opus-5-5", "shown": "輯", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:16", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𩞤", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:17", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𠭍", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:18", "v": "wrong", "judge": "claude-opus-5-5", "shown": "世", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:19", "v": "wrong", "judge": "claude-opus-5-5", "shown": "讠", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:20", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𱞄", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:21", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𠤞", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:3", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𬑹", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:4", "v": "wrong", "judge": "claude-opus-5-5", "shown": "小", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:5", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𢍺", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:6", "v": "wrong", "judge": "claude-opus-5-5", "shown": "箵", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:7", "v": "wrong", "judge": "claude-opus-5-5", "shown": "㫖", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:8", "v": "wrong", "judge": "claude-opus-5-5", "shown": "是", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:5:9", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𠳋", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:10", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𢎧", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:11", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𪜊", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:12", "v": "wrong", "judge": "claude-opus-5-5", "shown": "文", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:13", "v": "wrong", "judge": "claude-opus-5-5", "shown": "蟾", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:14", "v": "wrong", "judge": "claude-opus-5-5", "shown": "丿", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:15", "v": "wrong", "judge": "claude-opus-5-5", "shown": "貔", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:16", "v": "wrong", "judge": "claude-opus-5-5", "shown": "渢", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:17", "v": "wrong", "judge": "claude-opus-5-5", "shown": "三", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:19", "v": "wrong", "judge": "claude-opus-5-5", "shown": "安", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:3", "v": "wrong", "judge": "claude-opus-5-5", "shown": "熟", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:4", "v": "wrong", "judge": "claude-opus-5-5", "shown": "驣", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:5", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𪜊", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:6", "v": "wrong", "judge": "claude-opus-5-5", "shown": "理", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:8", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𪜊", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:6:9", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𰹉", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:127:4:-1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𠜴", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:127:4:-2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𩲊", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:127:4:1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "繹", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:127:4:2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "喡", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:10", "v": "wrong", "judge": "claude-opus-5-5", "shown": "霻", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:11", "v": "wrong", "judge": "claude-opus-5-5", "shown": "題", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:12", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𩯐", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:15", "v": "wrong", "judge": "claude-opus-5-5", "shown": "亅", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:16", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𦌮", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:17", "v": "wrong", "judge": "claude-opus-5-5", "shown": "匱", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:18", "v": "wrong", "judge": "claude-opus-5-5", "shown": "畧", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:19", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𲆌", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:20", "v": "wrong", "judge": "claude-opus-5-5", "shown": "彑", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:21", "v": "wrong", "judge": "claude-opus-5-5", "shown": "且", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:3", "v": "wrong", "judge": "claude-opus-5-5", "shown": "甘", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:4", "v": "wrong", "judge": "claude-opus-5-5", "shown": "言", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:5", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𨇭", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:6", "v": "wrong", "judge": "claude-opus-5-5", "shown": "夣", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:8", "v": "wrong", "judge": "claude-opus-5-5", "shown": "臣", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:2:9", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𥏬", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:10", "v": "wrong", "judge": "claude-opus-5-5", "shown": "穹", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:12", "v": "wrong", "judge": "claude-opus-5-5", "shown": "事", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:13", "v": "wrong", "judge": "claude-opus-5-5", "shown": "卜", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:14", "v": "wrong", "judge": "claude-opus-5-5", "shown": "永", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:15", "v": "wrong", "judge": "claude-opus-5-5", "shown": "㐶", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:16", "v": "wrong", "judge": "claude-opus-5-5", "shown": "夏", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:17", "v": "wrong", "judge": "claude-opus-5-5", "shown": "曼", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:19", "v": "wrong", "judge": "claude-opus-5-5", "shown": "氵", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:20", "v": "wrong", "judge": "claude-opus-5-5", "shown": "氵", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:3", "v": "wrong", "judge": "claude-opus-5-5", "shown": "博", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:4", "v": "wrong", "judge": "claude-opus-5-5", "shown": "曾", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:5", "v": "wrong", "judge": "claude-opus-5-5", "shown": "昘", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:6", "v": "wrong", "judge": "claude-opus-5-5", "shown": "冊", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:7", "v": "wrong", "judge": "claude-opus-5-5", "shown": "馤", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:8", "v": "wrong", "judge": "claude-opus-5-5", "shown": "翁", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:3:9", "v": "wrong", "judge": "claude-opus-5-5", "shown": "阝", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:4:-1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "勲", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:4:-2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𩧞", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:4:1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𠓺", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:4:2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "蘀", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:4:4", "v": "wrong", "judge": "claude-opus-5-5", "shown": "一", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:5:-2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "觀", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:5:1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "丶", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:5:4", "v": "wrong", "judge": "claude-opus-5-5", "shown": "魗", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:6:-1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "䟞", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:6:1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "藝", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:6:2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "圖", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:6:3", "v": "wrong", "judge": "claude-opus-5-5", "shown": "圖", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:6:4", "v": "wrong", "judge": "claude-opus-5-5", "shown": "㠚", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:7:-2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "俪", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:220:7:4", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𢴡", "note": "[S8] 乱码列（列切窄/卷末印章），见 overview#427", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:7:12", "v": "ok", "judge": "claude-opus-5-5", "shown": "㫖", "note": "[S8] 旨异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:80:7:8", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[S8] 光祿寺卿，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:84:4:8", "v": "ok", "judge": "claude-opus-5-5", "shown": "遵", "note": "[S8] 遵对；「御」抬头", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:85:5:13", "v": "wrong", "judge": "claude-opus-5-5", "char": "榘", "shown": "集", "note": "[S8] 图是「榘」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:86:8:10a", "v": "ok", "judge": "claude-opus-5-5", "shown": "守", "note": "[S8] 守对；「謙」在旁漏切", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:1:18", "v": "wrong", "judge": "claude-opus-5-5", "char": "古", "shown": "占", "note": "[S8] 去古寖遠", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:7:10a", "v": "ok", "judge": "claude-opus-5-5", "shown": "陸", "note": "[S8] 夹注「光祿寺卿陸錫熊家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:7:10b", "v": "ok", "judge": "claude-opus-5-5", "shown": "本", "note": "[S8] 同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:7:6a", "v": "ok", "judge": "claude-opus-5-5", "shown": "光", "note": "[S8] 同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:7:6b", "v": "ok", "judge": "claude-opus-5-5", "shown": "錫", "note": "[S8] 同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:7:7a", "v": "ok", "judge": "claude-opus-5-5", "shown": "祿", "note": "[S8] 同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:7:7b", "v": "ok", "judge": "claude-opus-5-5", "shown": "熊", "note": "[S8] 同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:7:8a", "v": "ok", "judge": "claude-opus-5-5", "shown": "寺", "note": "[S8] 夹注，证人不录", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:7:8b", "v": "ok", "judge": "claude-opus-5-5", "shown": "家", "note": "[S8] 同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:7:9a", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[S8] 同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:7:9b", "v": "ok", "judge": "claude-opus-5-5", "shown": "藏", "note": "[S8] 同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:93:9:8", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[S8] 孟長卿，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:94:1:8", "v": "wrong", "judge": "claude-opus-5-5", "char": "鄭", "shown": "郖", "note": "[S8] 鄭康成；字有残损，读成郖", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:94:6:1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "一", "note": "[S8] 非字（碎块/界行/污点读成字）：列顶横线读成「一」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:101:8:6", "v": "unsure", "judge": "claude-opus-5-5", "shown": "人", "note": "[S8] 切人事/切入事，图上人入难辨，证人作入", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:102:3:15", "v": "wrong", "judge": "claude-opus-5-5", "char": "上", "shown": "千", "note": "[S8] 切分错：格框偏，「上」被切开，放行千；应为上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:102:3:16", "v": "wrong", "judge": "claude-opus-5-5", "char": "元", "shown": "士", "note": "[S8] 切分错：同上偏移，应为元，放行士", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:102:6:14", "v": "ok", "judge": "claude-opus-5-5", "shown": "與", "note": "[S8] 图是「與」，证人作於", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:102:6:2", "v": "wrong", "judge": "claude-opus-5-5", "char": "論", "shown": "聿", "note": "[S8] 切分错：格框偏在「論」上半，放行聿；应为論", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:103:3:20", "v": "wrong", "judge": "claude-opus-5-5", "char": "比", "shown": "凡", "note": "[S8] 承乘比應", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:110:7:6", "v": "ok", "judge": "claude-opus-5-5", "shown": "確", "note": "[S8] 精確，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:111:1:21", "v": "ok", "judge": "claude-opus-5-5", "shown": "而", "note": "[S8] 而对；证人「恭疏其大旨於簡端」在旁", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:112:9:17", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[S8] 公卿，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:114:5:10", "v": "ok", "judge": "claude-opus-5-5", "shown": "大", "note": "[S8] 樂大典，大对", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:118:2:4", "v": "ok", "judge": "claude-opus-5-5", "shown": "疏", "note": "[S8] 疏/䟽异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:119:6:5", "v": "unsure", "judge": "claude-opus-5-5", "shown": "邵", "note": "[S8] 隋書王劭傳；图右旁像阝，刻作邵还是劭待人看", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:126:5:21", "v": "ok", "judge": "claude-opus-5-5", "shown": "確", "note": "[S8] 至確，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:127:3:13", "v": "wrong", "judge": "claude-opus-5-5", "char": "淆", "shown": "藴", "note": "[S8] 切分错：p127c3 格框整体偏半格；应为淆", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:127:3:14", "v": "wrong", "judge": "claude-opus-5-5", "shown": "哴", "note": "[S8] 切分错：同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:127:3:18", "v": "wrong", "judge": "claude-opus-5-5", "char": "正", "shown": "𬞊", "note": "[S8] 切分错：同上，应为正", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:127:3:7", "v": "wrong", "judge": "claude-opus-5-5", "char": "等", "shown": "𡔏", "note": "[S8] 切分错：同上，应为等", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:127:3:8", "v": "wrong", "judge": "claude-opus-5-5", "shown": "奇", "note": "[S8] 切分错：p127c3 偏格", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:130:3:14", "v": "wrong", "judge": "claude-opus-5-5", "shown": "繞", "note": "[S8] 非字（碎块/界行/污点读成字）：墨点污渍读成「繞」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:130:3:15", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𧄡", "note": "[S8] 非字（碎块/界行/污点读成字）：同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:130:4:15", "v": "wrong", "judge": "claude-opus-5-5", "shown": "疒", "note": "[S8] 非字（碎块/界行/污点读成字）：污点", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:131:5:10a", "v": "ok", "judge": "claude-opus-5-5", "shown": "玉", "note": "[S8] 吳玉墀，图是玉", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:133:3:7", "v": "wrong", "judge": "claude-opus-5-5", "char": "曰", "shown": "日", "note": "[S8] 象統曰，字形扁宽是「曰」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:136:9:21", "v": "wrong", "judge": "claude-opus-5-5", "char": "主", "shown": "本", "note": "[S8] 图是「主」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:137:8:2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "一", "note": "[S8] 切分错：「永」上点被切出读成一", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:138:9:12", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[S8] 少卿，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:141:8:8", "v": "wrong", "judge": "claude-opus-5-5", "char": "睽", "shown": "暌", "note": "[S8] 目旁，睽卦", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:1:11", "v": "unsure", "judge": "claude-opus-5-5", "shown": "焉", "note": "[S8] 字残损，读成「焉」；证人此处有「大易衍說」书名", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:2:10a", "v": "ok", "judge": "claude-opus-5-5", "shown": "徽", "note": "[S8] 安徽", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:2:5a", "v": "ok", "judge": "claude-opus-5-5", "shown": "無", "note": "[S8] 夹注「無卷數安徽巡撫採進本」，图都对；证人缺书名「大易衍說」致对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:2:5b", "v": "ok", "judge": "claude-opus-5-5", "shown": "巡", "note": "[S8] 夹注「無卷數安徽巡撫採進本」，图都对；证人缺书名「大易衍說」致对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:2:6a", "v": "ok", "judge": "claude-opus-5-5", "shown": "卷", "note": "[S8] 夹注「無卷數安徽巡撫採進本」，图都对；证人缺书名「大易衍說」致对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:2:6b", "v": "ok", "judge": "claude-opus-5-5", "shown": "撫", "note": "[S8] 夹注「無卷數安徽巡撫採進本」，图都对；证人缺书名「大易衍說」致对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:2:7a", "v": "ok", "judge": "claude-opus-5-5", "shown": "數", "note": "[S8] 夹注「無卷數安徽巡撫採進本」，图都对；证人缺书名「大易衍說」致对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:2:7b", "v": "ok", "judge": "claude-opus-5-5", "shown": "採", "note": "[S8] 夹注「無卷數安徽巡撫採進本」，图都对；证人缺书名「大易衍說」致对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:2:8b", "v": "ok", "judge": "claude-opus-5-5", "shown": "進", "note": "[S8] 夹注「無卷數安徽巡撫採進本」，图都对；证人缺书名「大易衍說」致对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:2:9a", "v": "ok", "judge": "claude-opus-5-5", "shown": "安", "note": "[S8] 夹注「無卷數安徽巡撫採進本」，图都对；证人缺书名「大易衍說」致对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:142:2:9b", "v": "ok", "judge": "claude-opus-5-5", "shown": "本", "note": "[S8] 夹注「無卷數安徽巡撫採進本」，图都对；证人缺书名「大易衍說」致对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:145:6:17", "v": "ok", "judge": "claude-opus-5-5", "shown": "劔", "note": "[S8] 劍的异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:146:4:11", "v": "ok", "judge": "claude-opus-5-5", "shown": "邦", "note": "[S8] 造邦勲賢錄，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:146:4:9", "v": "ok", "judge": "claude-opus-5-5", "shown": "褘", "note": "[S8] 王褘，图是衤旁", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:146:9:13", "v": "ok", "judge": "claude-opus-5-5", "shown": "邦", "note": "[S8] 造邦，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:147:6:7", "v": "ok", "judge": "claude-opus-5-5", "shown": "𫎇", "note": "[S8] 蒙异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:149:9:18", "v": "ok", "judge": "claude-opus-5-5", "shown": "一", "note": "[S8] 一曰，一对；证人此处有一串字，对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:153:4:20", "v": "wrong", "judge": "claude-opus-5-5", "char": "亨", "shown": "子", "note": "[S8] 切分错：格框偏在「亨」下半，放行子；应为亨", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:153:4:21", "v": "ok", "judge": "claude-opus-5-5", "shown": "耶", "note": "[S8] 耶，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:154:8:6", "v": "ok", "judge": "claude-opus-5-5", "shown": "也", "note": "[S8] 也对；证人书名在下一列", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:156:2:21", "v": "ok", "judge": "claude-opus-5-5", "shown": "𨤲", "note": "[S8] 釐异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:157:9:21", "v": "ok", "judge": "claude-opus-5-5", "shown": "𨽾", "note": "[S8] 隸异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:162:8:9", "v": "ok", "judge": "claude-opus-5-5", "shown": "廷", "note": "[S8] 图是「廷」（廴+壬），证人作延", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:163:1:9", "v": "ok", "judge": "claude-opus-5-5", "shown": "也", "note": "[S8] 也对", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:167:3:8", "v": "ok", "judge": "claude-opus-5-5", "shown": "𢑱", "note": "[S8] 彝异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:168:7:8", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[S8] 光祿寺卿，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:172:5:5", "v": "ok", "judge": "claude-opus-5-5", "shown": "確", "note": "[S8] 乾確然（iron），证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:174:5:10a", "v": "ok", "judge": "claude-opus-5-5", "shown": "南", "note": "[S8] 夹注「無卷數河南巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:174:5:5a", "v": "ok", "judge": "claude-opus-5-5", "shown": "無", "note": "[S8] 夹注「無卷數河南巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:174:5:5b", "v": "ok", "judge": "claude-opus-5-5", "shown": "巡", "note": "[S8] 夹注「無卷數河南巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:174:5:6a", "v": "ok", "judge": "claude-opus-5-5", "shown": "卷", "note": "[S8] 夹注「無卷數河南巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:174:5:6b", "v": "ok", "judge": "claude-opus-5-5", "shown": "撫", "note": "[S8] 夹注「無卷數河南巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:174:5:7a", "v": "ok", "judge": "claude-opus-5-5", "shown": "數", "note": "[S8] 夹注「無卷數河南巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:174:5:7b", "v": "ok", "judge": "claude-opus-5-5", "shown": "採", "note": "[S8] 夹注「無卷數河南巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:174:5:8b", "v": "ok", "judge": "claude-opus-5-5", "shown": "進", "note": "[S8] 夹注「無卷數河南巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:174:5:9a", "v": "ok", "judge": "claude-opus-5-5", "shown": "河", "note": "[S8] 夹注「無卷數河南巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:174:5:9b", "v": "ok", "judge": "claude-opus-5-5", "shown": "本", "note": "[S8] 夹注「無卷數河南巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:176:8:21", "v": "ok", "judge": "claude-opus-5-5", "shown": "𣏌", "note": "[S8] 杞的异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:177:6:10b", "v": "ok", "judge": "claude-opus-5-5", "shown": "進", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:177:6:11a", "v": "ok", "judge": "claude-opus-5-5", "shown": "浙", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:177:6:11b", "v": "ok", "judge": "claude-opus-5-5", "shown": "本", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:177:6:12a", "v": "ok", "judge": "claude-opus-5-5", "shown": "江", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:177:6:7a", "v": "ok", "judge": "claude-opus-5-5", "shown": "無", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:177:6:7b", "v": "ok", "judge": "claude-opus-5-5", "shown": "巡", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:177:6:8a", "v": "ok", "judge": "claude-opus-5-5", "shown": "卷", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:177:6:8b", "v": "ok", "judge": "claude-opus-5-5", "shown": "撫", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:177:6:9a", "v": "ok", "judge": "claude-opus-5-5", "shown": "數", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:177:6:9b", "v": "ok", "judge": "claude-opus-5-5", "shown": "採", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:10a", "v": "ok", "judge": "claude-opus-5-5", "shown": "江", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:10b", "v": "ok", "judge": "claude-opus-5-5", "shown": "本", "note": "[S8] 夹注「無卷數浙江巡撫採進本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:5a", "v": "ok", "judge": "claude-opus-5-5", "shown": "無", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:5b", "v": "ok", "judge": "claude-opus-5-5", "shown": "吳", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:6a", "v": "ok", "judge": "claude-opus-5-5", "shown": "卷", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:6b", "v": "ok", "judge": "claude-opus-5-5", "shown": "玉", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:7a", "v": "ok", "judge": "claude-opus-5-5", "shown": "數", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:7b", "v": "ok", "judge": "claude-opus-5-5", "shown": "墀", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:8b", "v": "ok", "judge": "claude-opus-5-5", "shown": "家", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:9a", "v": "ok", "judge": "claude-opus-5-5", "shown": "浙", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:178:5:9b", "v": "ok", "judge": "claude-opus-5-5", "shown": "藏", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:186:2:9", "v": "wrong", "judge": "claude-opus-5-5", "char": "迎", "shown": "𨒦", "note": "[S8] 將迎意必，图是常见「迎」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:187:6:12", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[S8] 少卿，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:188:2:20", "v": "wrong", "judge": "claude-opus-5-5", "char": "八", "shown": "人", "note": "[S8] 太陽八卦（iron）", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:190:9:10a", "v": "ok", "judge": "claude-opus-5-5", "shown": "蘇", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:190:9:5a", "v": "ok", "judge": "claude-opus-5-5", "shown": "無", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:190:9:5b", "v": "ok", "judge": "claude-opus-5-5", "shown": "巡", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:190:9:6a", "v": "ok", "judge": "claude-opus-5-5", "shown": "卷", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:190:9:6b", "v": "ok", "judge": "claude-opus-5-5", "shown": "撫", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:190:9:7a", "v": "ok", "judge": "claude-opus-5-5", "shown": "數", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:190:9:7b", "v": "ok", "judge": "claude-opus-5-5", "shown": "採", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:190:9:8b", "v": "ok", "judge": "claude-opus-5-5", "shown": "進", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:190:9:9a", "v": "ok", "judge": "claude-opus-5-5", "shown": "江", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:191:3:20", "v": "ok", "judge": "claude-opus-5-5", "shown": "次", "note": "[S8] 編次，次对", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:2:10a", "v": "ok", "judge": "claude-opus-5-5", "shown": "蘇", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:2:10b", "v": "ok", "judge": "claude-opus-5-5", "shown": "本", "note": "[S8] 夹注「無卷數江蘇巡撫採進本」等，图都对；证人不录夹注或对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:2:5a", "v": "ok", "judge": "claude-opus-5-5", "shown": "無", "note": "[S8] 夹注「無卷數江蘇周厚□家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:2:5b", "v": "ok", "judge": "claude-opus-5-5", "shown": "周", "note": "[S8] 夹注「無卷數江蘇周厚□家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:2:6a", "v": "ok", "judge": "claude-opus-5-5", "shown": "卷", "note": "[S8] 夹注「無卷數江蘇周厚□家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:2:6b", "v": "ok", "judge": "claude-opus-5-5", "shown": "厚", "note": "[S8] 夹注「無卷數江蘇周厚□家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:2:7a", "v": "ok", "judge": "claude-opus-5-5", "shown": "數", "note": "[S8] 夹注「無卷數江蘇周厚□家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:2:8b", "v": "ok", "judge": "claude-opus-5-5", "shown": "家", "note": "[S8] 夹注「無卷數江蘇周厚□家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:2:9a", "v": "ok", "judge": "claude-opus-5-5", "shown": "江", "note": "[S8] 夹注「無卷數江蘇周厚□家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:2:9b", "v": "ok", "judge": "claude-opus-5-5", "shown": "藏", "note": "[S8] 夹注「無卷數江蘇周厚□家藏本」，证人不录夹注", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:3:11", "v": "ok", "judge": "claude-opus-5-5", "shown": "䞇", "note": "[S8] 贄的异体（李贄本名載贄）", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:3:7", "v": "wrong", "judge": "claude-opus-5-5", "char": "贄", "shown": "賢", "note": "[S8] 撰贄，图是「贄」，放行了「賢」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:193:8:6", "v": "ok", "judge": "claude-opus-5-5", "shown": "䞇", "note": "[S8] 贄的异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:10a", "v": "ok", "judge": "claude-opus-5-5", "shown": "江", "note": "[S8] 夹注，证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:10b", "v": "ok", "judge": "claude-opus-5-5", "shown": "本", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，图都对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:4", "v": "ok", "judge": "claude-opus-5-5", "shown": "解", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，图都对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:5a", "v": "ok", "judge": "claude-opus-5-5", "shown": "無", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，图都对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:5b", "v": "ok", "judge": "claude-opus-5-5", "shown": "吳", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，图都对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:6b", "v": "ok", "judge": "claude-opus-5-5", "shown": "玉", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，图都对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:7a", "v": "ok", "judge": "claude-opus-5-5", "shown": "數", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，图都对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:7b", "v": "ok", "judge": "claude-opus-5-5", "shown": "墀", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，图都对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:8b", "v": "ok", "judge": "claude-opus-5-5", "shown": "家", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，图都对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:9a", "v": "ok", "judge": "claude-opus-5-5", "shown": "浙", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，图都对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:195:9:9b", "v": "ok", "judge": "claude-opus-5-5", "shown": "藏", "note": "[S8] 夹注「無卷數浙江吳玉墀家藏本」，图都对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:196:2:21", "v": "wrong", "judge": "claude-opus-5-5", "shown": "一", "note": "[S8] 切分错：「三」底横被切出读成一", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:196:8:21", "v": "wrong", "judge": "claude-opus-5-5", "shown": "且", "note": "[S8] 非字（碎块/界行/污点读成字）：「字」下方碎块读成「且」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:197:1:3", "v": "ok", "judge": "claude-opus-5-5", "shown": "矣", "note": "[S8] 矣对；证人书名「淮海易譚四卷」在旁", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:197:4:3", "v": "ok", "judge": "claude-opus-5-5", "shown": "臯", "note": "[S8] 臯/皐异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:198:1:21", "v": "wrong", "judge": "claude-opus-5-5", "char": "宗", "shown": "宸", "note": "[S8] 其宗旨", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:199:4:2", "v": "wrong", "judge": "claude-opus-5-5", "char": "黔", "shown": "𠧐", "note": "[S8] 切分错：「黔」顶部被切出，读成𠧐；应为黔", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:199:7:11", "v": "ok", "judge": "claude-opus-5-5", "shown": "卷", "note": "[S8] 卷对；「内府」夹注在旁", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:202:3:5", "v": "ok", "judge": "claude-opus-5-5", "shown": "歴", "note": "[S8] 萬歷，歷/厯异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:205:9:21", "v": "wrong", "judge": "claude-opus-5-5", "char": "主", "shown": "𠰅", "note": "[S8] 图是「主」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:206:1:2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "𧟩", "note": "[S8] 非字（碎块/界行/污点读成字）：「大」上方小点读成𧟩", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:208:8:9", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[S8] 元卿，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:209:6:8", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[S8] 元卿（iron），证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:209:9:9", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[S8] 少卿，证人漏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:212:6:19", "v": "ok", "judge": "claude-opus-5-5", "shown": "𫎇", "note": "[S8] 蒙异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:216:6:-1", "v": "wrong", "judge": "claude-opus-5-5", "shown": "丨", "note": "[S8] 非字（碎块/界行/污点读成字）：界行竖线读成「丨」", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:216:6:2", "v": "wrong", "judge": "claude-opus-5-5", "shown": "丨", "note": "[S8] 非字（碎块/界行/污点读成字）：同上", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:217:7:17", "v": "ok", "judge": "claude-opus-5-5", "shown": "𢑴", "note": "[S8] 彝异体", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:218:2:13a", "v": "ok", "judge": "claude-opus-5-5", "shown": "下", "note": "[S8] 下对；证人对齐偏", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:218:2:14", "v": "wrong", "judge": "claude-opus-5-5", "shown": "如", "note": "[S8] 切分错：格框跨界行两列（若+經），放行如；p218c2 夹注切分错", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:218:2:15", "v": "wrong", "judge": "claude-opus-5-5", "shown": "中", "note": "[S8] 切分错：同上，格框跨两列，放行中", "ts": "2026-10-06T07:32:00Z"}
+{"cell": "vol04:3:9:17", "v": "ok", "judge": "claude-opus-5-5", "shown": "注", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:31:9:13", "v": "ok", "judge": "claude-opus-5-5", "shown": "曰", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:35:6:11", "v": "ok", "judge": "claude-opus-5-5", "shown": "會", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:40:2:2", "v": "wrong", "judge": "claude-opus-5-5", "char": "日", "shown": "曰", "note": "[iron_gate量效果] 書名《讀易日鈔》；证人作日", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:42:9:6", "v": "ok", "judge": "claude-opus-5-5", "shown": "會", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:60:9:6", "v": "wrong", "judge": "claude-opus-5-5", "char": "日", "shown": "曰", "note": "[iron_gate量效果] 卦直日（分卦直日）；证人作日", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:75:1:8", "v": "ok", "judge": "claude-opus-5-5", "shown": "別", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:80:9:16", "v": "ok", "judge": "claude-opus-5-5", "shown": "別", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:91:9:9", "v": "ok", "judge": "claude-opus-5-5", "shown": "會", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:92:7:13", "v": "ok", "judge": "claude-opus-5-5", "shown": "別", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:102:7:20", "v": "ok", "judge": "claude-opus-5-5", "shown": "曰", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:120:5:7", "v": "ok", "judge": "claude-opus-5-5", "shown": "太", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:123:6:17", "v": "ok", "judge": "claude-opus-5-5", "shown": "別", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:162:8:15", "v": "ok", "judge": "claude-opus-5-5", "shown": "田", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:172:5:5", "v": "ok", "judge": "claude-opus-5-5", "shown": "確", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:173:3:8", "v": "ok", "judge": "claude-opus-5-5", "shown": "圓", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:188:2:20", "v": "wrong", "judge": "claude-opus-5-5", "char": "八", "shown": "人", "note": "[iron_gate量效果] 太陽八卦；图上两笔分离是「八」；证人作八", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:188:7:13", "v": "ok", "judge": "claude-opus-5-5", "shown": "宫", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:203:8:18", "v": "ok", "judge": "claude-opus-5-5", "shown": "曰", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:209:6:8", "v": "ok", "judge": "claude-opus-5-5", "shown": "卿", "note": "[iron_gate量效果] iron 通道新放行，看图与文意都对", "ts": "2026-10-06T07:20:00Z"}
+{"cell": "vol04:16:1:6", "v": "wrong", "judge": "claude-opus-5-5", "char": "己", "shown": "巳", "note": "[S10] 先列己說（按文意）", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:59:8:10", "v": "wrong", "judge": "claude-opus-5-5", "char": "已", "shown": "巳", "note": "[S10] 實已畧備於斯（按文意）", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:73:5:9", "v": "wrong", "judge": "claude-opus-5-5", "char": "已", "shown": "巳", "note": "[S10] 先已刋板（按文意）", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:144:5:19", "v": "wrong", "judge": "claude-opus-5-5", "char": "已", "shown": "巳", "note": "[S10] 年已𦒷矣（按文意）", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:218:8:21", "v": "wrong", "judge": "claude-opus-5-5", "char": "己", "shown": "巳", "note": "[S10] 言及己所論註（按文意）", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:69:4:5", "v": "ok", "judge": "claude-opus-5-5", "shown": "巳", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:76:4:19", "v": "ok", "judge": "claude-opus-5-5", "shown": "巳", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:113:8:13", "v": "ok", "judge": "claude-opus-5-5", "shown": "巳", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:142:3:15", "v": "ok", "judge": "claude-opus-5-5", "shown": "已", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:143:2:20", "v": "ok", "judge": "claude-opus-5-5", "shown": "巳", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:161:9:13b", "v": "ok", "judge": "claude-opus-5-5", "shown": "巳", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:165:6:6", "v": "ok", "judge": "claude-opus-5-5", "shown": "己", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:176:8:17", "v": "ok", "judge": "claude-opus-5-5", "shown": "巳", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:185:4:16", "v": "ok", "judge": "claude-opus-5-5", "shown": "己", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:186:5:16", "v": "ok", "judge": "claude-opus-5-5", "shown": "己", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:191:7:13", "v": "ok", "judge": "claude-opus-5-5", "shown": "己", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:200:7:7", "v": "ok", "judge": "claude-opus-5-5", "shown": "已", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:202:3:7", "v": "ok", "judge": "claude-opus-5-5", "shown": "巳", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:212:3:19", "v": "ok", "judge": "claude-opus-5-5", "shown": "己", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:214:4:7", "v": "ok", "judge": "claude-opus-5-5", "shown": "巳", "note": "[S10] 按文意：干支用字对", "ts": "2026-10-06T07:34:00Z"}
+{"cell": "vol04:130:2:13", "v": "wrong", "judge": "claude-sonnet-5-5", "shown": "雖", "note": "[360开关量效果] 放行字不对（噪点）；被 #360 护栏正确退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:130:2:14", "v": "wrong", "judge": "claude-sonnet-5-5", "shown": "𪧲", "note": "[360开关量效果] 放行字不对（噪点）；被 #360 护栏正确退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:163:1:17a", "v": "wrong", "judge": "claude-sonnet-5-5", "char": "其", "shown": "典", "note": "[360开关量效果] 放行字不对（图是其，放了典）；被 #360 护栏正确退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:216:6:14a", "v": "wrong", "judge": "claude-sonnet-5-5", "char": "三", "shown": "𫡆", "note": "[360开关量效果] 放行字不对（图是三，放了𫡆）；被 #360 护栏正确退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:216:6:15a", "v": "wrong", "judge": "claude-sonnet-5-5", "char": "子", "shown": "𭙒", "note": "[360开关量效果] 放行字不对（图是子，放了𭙒）；被 #360 护栏正确退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:3:1:13", "v": "wrong", "judge": "claude-sonnet-5-5", "shown": "辠", "note": "[360开关量效果] 放行字不对（印泥/噪点）；被 #360 护栏正确退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:11:6:10", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "會", "note": "[360开关量效果] 放行字对（會对，证人作㑹异体）；被 ctx_guard_ref 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:64:9:5", "v": "wrong", "judge": "claude-sonnet-5-5", "shown": "然", "note": "[360开关量效果] 放行字不对（图是宻/密类，放了然）；被 #360 护栏正确退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:66:1:14", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "會", "note": "[360开关量效果] 放行字对（會对）；被 ctx_guard_ref 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:90:5:19", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "會", "note": "[360开关量效果] 放行字对（會对）；被 ctx_guard_ref 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:103:1:15", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "徤", "note": "[360开关量效果] 放行字对（徤异体合理）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:118:6:18", "v": "wrong", "judge": "claude-sonnet-5-5", "char": "漏", "shown": "𣼣", "note": "[360开关量效果] 放行字不对（图是漏，放了𣼣）；被 #360 护栏正确退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:143:5:17", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "𨄫", "note": "[360开关量效果] 放行字对（踰的异体，刻本原字）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:144:5:20", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "𦒷", "note": "[360开关量效果] 放行字对（耄的异体）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:17:4:16", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "帯", "note": "[360开关量效果] 放行字对（帯/帶异体）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:203:4:19", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旨", "note": "[360开关量效果] 放行字对（旨/㫖）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:208:4:10", "v": "wrong", "judge": "claude-sonnet-5-5", "char": "賊", "shown": "戝", "note": "[360开关量效果] 放行字不对（图是賊，放戝）；被 #360 护栏正确退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:50:3:5", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "茘", "note": "[360开关量效果] 放行字对（荔/茘异体）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:50:3:8", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "茘", "note": "[360开关量效果] 放行字对（荔/茘异体）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:60:4:12", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旨", "note": "[360开关量效果] 放行字对（旨/㫖）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:61:7:18", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "竒", "note": "[360开关量效果] 放行字对（奇/竒异体）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:66:6:10", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "㓂", "note": "[360开关量效果] 放行字对（寇/㓂异体）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:87:1:13", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旨", "note": "[360开关量效果] 放行字对（旨/㫖）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:94:5:21", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "考", "note": "[360开关量效果] 放行字对（考，与证人一致）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:68:6:10", "v": "wrong", "judge": "claude-sonnet-5-5", "char": "變", "shown": "𠮓", "note": "[360开关量效果] 放行字不对（图是變，放码位𠮓）；被 #360 护栏正确退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:104:9:9", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "尙", "note": "[360开关量效果] 放行字对（尙，放行=证人=图）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:110:7:8", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "刋", "note": "[360开关量效果] 放行字对（刋）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:112:3:11", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "郞", "note": "[360开关量效果] 放行字对（郞）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:123:1:9", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旣", "note": "[360开关量效果] 放行字对（旣）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:138:6:4", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "郞", "note": "[360开关量效果] 放行字对（郞）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:138:9:5", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "郞", "note": "[360开关量效果] 放行字对（郞）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:139:1:18", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "郞", "note": "[360开关量效果] 放行字对（郞）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:142:9:16", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "郞", "note": "[360开关量效果] 放行字对（郞）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:149:8:11", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旣", "note": "[360开关量效果] 放行字对（旣）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:173:3:11", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "尙", "note": "[360开关量效果] 放行字对（尙）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:179:3:18", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "吕", "note": "[360开关量效果] 放行字对（呂）；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:179:9:9", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "靑", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:180:3:20", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "靑", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:180:6:14", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "靑", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:181:4:8", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "靑", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:181:5:11", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "靑", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:195:3:10", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "尙", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:195:4:16", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旣", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:197:3:15", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "靑", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:199:1:11", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "尙", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:202:9:3", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "凖", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:204:6:16", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "軰", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:205:3:20", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "尙", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:206:4:7", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旣", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:207:8:21", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "緖", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:211:2:7", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旣", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:211:3:20", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旣", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:215:8:7", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "靑", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:216:8:16", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旣", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:21:4:7", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旣", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:25:8:9", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旣", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:54:3:7", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "凖", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:73:5:10", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "刋", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:73:8:11", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "刋", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:74:2:14", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "刋", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:87:4:7", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "緖", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:98:1:13", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旣", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:171:4:17", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旨", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:206:1:4", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旨", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:93:3:10", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旨", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:99:9:9", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "旨", "note": "[360开关量效果] 放行字对（放行字=证人字=图（或旨/㫖异体））；被 shadow_veto 误退回待审", "ts": "2026-10-06T08:40:00Z"}
+{"cell": "vol04:40:4:6", "v": "wrong", "judge": "claude-sonnet-5-5", "char": "己", "shown": "已", "note": "[ctx_rule量效果] 戌進士授内閣中書己未召試博學鴻詞：干支「己未」（康熙十八年博學鴻詞科），规则放行成了已（ji_yi_si_ctx_rule 新放行，按文意）", "ts": "2026-10-06T09:25:00Z"}
+{"cell": "vol04:68:5:11", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "已", "note": "[ctx_rule量效果] 先儒言之已備（ji_yi_si_ctx_rule 新放行，按文意）", "ts": "2026-10-06T09:25:00Z"}
+{"cell": "vol04:100:6:8", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "己", "note": "[ctx_rule量效果] 乾隆己未進士：干支（ji_yi_si_ctx_rule 新放行，按文意）", "ts": "2026-10-06T09:25:00Z"}
+{"cell": "vol04:140:5:16", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "已", "note": "[ctx_rule量效果] 叢書已著於錄（ji_yi_si_ctx_rule 新放行，按文意）", "ts": "2026-10-06T09:25:00Z"}
+{"cell": "vol04:149:3:6", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "已", "note": "[ctx_rule量效果] 漢中書已别著錄（ji_yi_si_ctx_rule 新放行，按文意）", "ts": "2026-10-06T09:25:00Z"}
+{"cell": "vol04:151:8:10", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "已", "note": "[ctx_rule量效果] 前經之所已言者（ji_yi_si_ctx_rule 新放行，按文意）", "ts": "2026-10-06T09:25:00Z"}
+{"cell": "vol04:154:2:4", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "已", "note": "[ctx_rule量效果] 升而不已必困（ji_yi_si_ctx_rule 新放行，按文意）", "ts": "2026-10-06T09:25:00Z"}
+{"cell": "vol04:157:1:18", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "已", "note": "[ctx_rule量效果] 總註云已上諸圖（已上=以上）（ji_yi_si_ctx_rule 新放行，按文意）", "ts": "2026-10-06T09:25:00Z"}
+{"cell": "vol04:166:9:14", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "已", "note": "[ctx_rule量效果] 則當時已别行矣（ji_yi_si_ctx_rule 新放行，按文意）", "ts": "2026-10-06T09:25:00Z"}
+{"cell": "vol04:203:3:19", "v": "ok", "judge": "claude-sonnet-5-5", "shown": "己", "note": "[ctx_rule量效果] 務申己意（ji_yi_si_ctx_rule 新放行，按文意）", "ts": "2026-10-06T09:25:00Z"}

@@ -1,0 +1,44 @@
+{
+ "book": "vol19",
+ "pages": 164,
+ "columns": {
+  "cells": 65,
+  "same": 1202,
+  "geom": 97,
+  "text": 83,
+  "state": 11
+ },
+ "a": {
+  "cells": 25951,
+  "review": 494,
+  "admit": 25457,
+  "human": 0,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.01904
+ },
+ "b": {
+  "cells": 25880,
+  "review": 382,
+  "admit": 25498,
+  "human": 0,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.01476
+ },
+ "flips": {
+  "切没了": 107,
+  "新切出": 36,
+  "切没了·原是送审": 45,
+  "新切出·送审": 8,
+  "review→admit": 111,
+  "admit→review": 36,
+  "放行字变": 16
+ },
+ "missing": {
+  "a": [],
+  "b": []
+ },
+ "a_root": "/tmp/claude-0/-home-user/ee94cd05-27e4-5531-99cf-6632a77e83b1/scratchpad/vol19/base",
+ "b_root": "/home/user/guji-workspace/96mid1ogzk-欽定四庫全書總目武英殿刻本/products"
+}

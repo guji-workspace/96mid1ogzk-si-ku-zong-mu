@@ -1,0 +1,6 @@
+cell_id	page	change	v059_state	v059_char	v059_channel	new_state	new_char	new_channel	new_verdict	new_cov	doubt	new_doubts
+vol11:21:1:12	21	放行→送审	放行	象	context	送审	𧰼		unsure	0.9801	ctx_guard_ref	库 unsure(cov=0.980);near_form;ctx_guard_ref;group_flow_abstain
+vol11:34:1:3	34	放行字变	放行	在	context	放行	衽	coord_fallback	unsure	0.9516		lane_coord_fallback
+vol11:62:1:15	62	放行字变	放行	藏	context	放行	𧃲	coord_fallback	unsure	0.9381		lane_coord_fallback
+vol11:67:1:10	67	放行字变	放行	則	context	放行	朗	coord_fallback	unsure	0.9707		lane_coord_fallback
+vol11:83:1:6	83	放行字变	放行	正	context	放行	丘	coord_fallback	unsure	0.9589		lane_coord_fallback

@@ -1,0 +1,11 @@
+side	id	slot	sub	char_final	admit	channel	ocr_char	align_char	align_op	ref_run	lib_top3	lib_verdict	lib_cov	lib_matched_id
+A_v057	vol14:60:1:4	4		高	True	match_ref		高	equal	2	高:0.9962; 萬:0.953; 南:0.914	same	0.9962	vol01:133:7:3
+B_v059	vol14:60:1:4	4		高	True	match_ref		高	equal	2	高:0.9962; 萬:0.953; 南:0.914	same	0.9962	vol01:133:7:3
+A_v057	vol14:60:1:5	5		拱	True	context		拱	replace	1	撤:0.9391; 挾:0.9344; 按:0.9277	unsure	0.9391	
+B_v059	vol14:60:1:5	5		撰	True	match_ref		撰	equal	1	撰:0.9393; 撤:0.9391; 挾:0.9344	unsure	0.9393	
+A_v057	vol14:60:1:6	6		撰	True	match_ref		撰	equal	1	撰:0.9842	unsure	0.9842	
+B_v059	vol14:60:1:6	6		撰	True	context					撰:0.9842	unsure	0.9842	
+A_v057	vol14:60:1:7	7		拱	True	rare_ref		拱	replace	1	揆:0.9552; 捜:0.9454; 搜:0.9345	unsure	0.9552	
+B_v059	vol14:60:1:7	7		揆	False						揆:0.9552; 捜:0.9454; 搜:0.9345	unsure	0.9552	
+A_v057	vol14:60:1:8	8		字	True	match_ref		字	equal	2	字:0.9951	same	0.9951	
+B_v059	vol14:60:1:8	8		字	True	match_ref		字	equal	2	字:0.9951	same	0.9951	

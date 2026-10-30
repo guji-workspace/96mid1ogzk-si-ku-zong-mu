@@ -1,0 +1,184 @@
+page	col	cell_a	cell_b	state_a	state_b	char_a	char_b	change	new_channel	provenance	group	cov	ctx_margin
+3	1	vol18:3:1:9		review		巻		切没了					
+3	1	vol18:3:1:10		review		三		切没了					
+3	1	vol18:3:1:12		review		七		切没了					
+3	1	vol18:3:1:13		review				切没了					
+3	1		vol18:3:1:9		review		巻	新切出				0.7713	
+3	1		vol18:3:1:10		review		三	新切出				0.7635	
+3	1		vol18:3:1:12		review		七	新切出				0.5656	
+3	2	vol18:3:2:1	vol18:3:2:2	review	admit	經	經	review→admit	seal	seal		0.9498	
+3	2	vol18:3:2:2	vol18:3:2:3	review	admit	部	部	review→admit	seal	seal		0.9845	
+3	2	vol18:3:2:3	vol18:3:2:4	review	admit	三	三	review→admit	seal	seal		0.9405	
+3	2	vol18:3:2:4	vol18:3:2:5	review	admit	十	十	review→admit	seal	seal		0.9704	
+3	2	vol18:3:2:5	vol18:3:2:6	review	admit	七	七	review→admit	seal	seal		0.9961	
+3	2	vol18:3:2:-1		review				切没了					
+3	2	vol18:3:2:6		review				切没了					
+3	2	vol18:3:2:8		review				切没了					
+3	2	vol18:3:2:9		review				切没了					
+3	2	vol18:3:2:10		review				切没了					
+3	2	vol18:3:2:11		review				切没了					
+3	2	vol18:3:2:12		review				切没了					
+3	2	vol18:3:2:13		review				切没了					
+3	2	vol18:3:2:21		admit		一		切没了					
+3	3	vol18:3:3:1		admit				切没了					
+3	3	vol18:3:3:2		admit				切没了					
+3	3	vol18:3:3:8		admit				切没了					
+3	3	vol18:3:3:9		admit				切没了					
+3	3	vol18:3:3:10		admit				切没了					
+3	3	vol18:3:3:11		admit				切没了					
+3	3	vol18:3:3:12		admit				切没了					
+3	3	vol18:3:3:13		admit				切没了					
+3	3	vol18:3:3:14		admit				切没了					
+3	4	vol18:3:4:12		admit				切没了					
+3	4	vol18:3:4:13		admit				切没了					
+3	4	vol18:3:4:14		admit				切没了					
+3	4	vol18:3:4:15		admit				切没了					
+3	5	vol18:3:5:1		admit				切没了					
+3	5	vol18:3:5:2		admit				切没了					
+3	6	vol18:3:6:1		admit				切没了					
+3	6	vol18:3:6:2		admit				切没了					
+3	7	vol18:3:7:1		admit				切没了					
+3	7	vol18:3:7:2		admit				切没了					
+3	8	vol18:3:8:1		admit				切没了					
+3	8	vol18:3:8:2		admit				切没了					
+3	9	vol18:3:9:1		admit				切没了					
+3	9	vol18:3:9:2		admit				切没了					
+4	1	vol18:4:1:18	vol18:4:1:18	review	admit	㒗	儓	review→admit	rare_ref	rare_ref		0.891	0.3448
+4	3	vol18:4:3:17	vol18:4:3:17	review	review	㥊	刪	review→review				0.8028	1.0
+4	3	vol18:4:3:18	vol18:4:3:18	review	admit	昌	吕	review→admit	group_flow	match		0.9548	0.3519
+4	6	vol18:4:6:8	vol18:4:6:8	admit	review	點	㸃	admit→review				0.9454	0.3545
+6	9	vol18:6:9:21	vol18:6:9:21	review	admit	罒	曰	review→admit	match_ref	match		0.9977	0.8737
+6	9	vol18:6:9:20		review		𣆇		切没了					
+9	6	vol18:9:6:20		admit		三		切没了					
+9	6		vol18:9:6:20		admit		三	新切出	match_ref	match		0.9974	1.0
+9	6		vol18:9:6:21		admit		十	新切出	match_ref	match		0.9996	1.0
+12	1	vol18:12:1:3	vol18:12:1:3	review	review	美	葢	review→review				0.8883	1.0
+28	1	vol18:28:1:15	vol18:28:1:15	admit	review	諭	諭	admit→review				0.9834	0.8461
+28	6	vol18:28:6:12		review		棰		切没了					
+28	6		vol18:28:6:13a		admit		通	新切出	match_ref	match	a	0.9757	0.5573
+28	6		vol18:28:6:13b		admit		本	新切出	match_ref	match	b	0.9685	1.0
+34	8	vol18:34:8:19	vol18:34:8:19	admit	admit	暁	曉	放行字变	ref_lib	match		0.9211	0.7164
+35	3	vol18:35:3:13		review		冊		切没了					
+36	6	vol18:36:6:6	vol18:36:6:6	admit	admit	骈	駢	放行字变	rare_ref	rare_ref		0.9139	0.1167
+37	3	vol18:37:3:17a	vol18:37:3:17	review	admit	上	其	review→admit	match_ref	match		0.9704	1.0
+37	3	vol18:37:3:17b		admit		其		切没了					
+37	3	vol18:37:3:18a		review		𬑹		切没了					
+37	3	vol18:37:3:18b		review		亻		切没了					
+37	3		vol18:37:3:18		admit		何	新切出	match_ref	match		0.9911	0.1746
+40	9	vol18:40:9:21	vol18:40:9:21	admit	admit	雑	雜	放行字变	match_ref	match		0.9628	0.1162
+42	3	vol18:42:3:14	vol18:42:3:14	review	admit	配	聖	review→admit	match_ref	match		0.9307	0.0042
+42	3	vol18:42:3:16	vol18:42:3:16	review	admit	𨓜	逸	review→admit	match_ref	match		0.9494	0.4939
+42	3	vol18:42:3:20	vol18:42:3:20	review	admit	𰏼	庸	review→admit	match_ref	match		0.9542	0.8443
+44	9	vol18:44:9:3	vol18:44:9:3	review	admit	𥃿	首	review→admit	match_ref	match		0.9865	1.0
+44	9	vol18:44:9:4	vol18:44:9:4	review	admit	草	章	review→admit	match_ref	match		0.9705	1.0
+44	9	vol18:44:9:2		review		䒑		切没了					
+48	3	vol18:48:3:8	vol18:48:3:8	review	admit	肖	尙	review→admit	match_ref	match		0.9519	0.2361
+48	7	vol18:48:7:3	vol18:48:7:3	review	admit	佚	俟	review→admit	match_ref	match		0.9914	0.0068
+48	7	vol18:48:7:7	vol18:48:7:7	review	admit	毋	母	review→admit	witness3	witness3		0.9739	0.5079
+48	7	vol18:48:7:2		review		宀		切没了					
+49	1	vol18:49:1:11	vol18:49:1:11a	review	admit	龝	啟	review→admit	match_ref	match	a	0.9888	0.2078
+49	1		vol18:49:1:11b		admit		本	新切出	match_ref	match	b	0.9931	1.0
+49	3	vol18:49:3:3	vol18:49:3:3	review	admit	𨆻	諸	review→admit	match_ref	match		0.9699	1.0
+49	3	vol18:49:3:4	vol18:49:3:4	review	admit	䀃	家	review→admit	match_ref	match		0.9772	1.0
+49	3	vol18:49:3:2		review		蜀		切没了					
+50	1	vol18:50:1:9		review		𥶥		切没了					
+50	1		vol18:50:1:9a		admit		直	新切出	match_ref	match	a	0.985	0.0739
+50	1		vol18:50:1:9b		admit		本	新切出	match_ref	match	b	0.9712	0.9589
+50	2	vol18:50:2:18	vol18:50:2:18	review	admit	𤼩	癸	review→admit	match_ref	match		0.9361	0.0132
+50	9	vol18:50:9:3	vol18:50:9:3	review	admit	外	亦	review→admit	match_ref	match		0.991	1.0
+50	9	vol18:50:9:2		review		十		切没了					
+51	7	vol18:51:7:19	vol18:51:7:19	review	admit	叟	叟	review→admit	match_ref	match		0.9621	0.0159
+53	3	vol18:53:3:3	vol18:53:3:3	review	admit	𦵮	薛	review→admit	match_ref	match		0.9296	1.0
+54	1	vol18:54:1:20	vol18:54:1:21	admit	admit	十	士	放行字变	match_ref	match		0.9993	1.0
+54	1	vol18:54:1:21		review		一		切没了					
+54	7	vol18:54:7:21		review		一		切没了					
+58	5	vol18:58:5:9b		review		墨		切没了					
+59	1	vol18:59:1:9a	vol18:59:1:10a	review	admit	𨽾	𨽾	review→admit	note_lexicon	match	a	0.9665	1.0
+60	6	vol18:60:6:12		admit		一		切没了					
+60	6		vol18:60:6:12		admit		一	新切出	match_ref	match		0.9999	1.0
+62	7	vol18:62:7:9a	vol18:62:7:9a	review	admit	直	直	review→admit	note_lexicon	match	a	0.9882	0.4572
+62	7	vol18:62:7:10a	vol18:62:7:10a	review	admit	𨽾	𨽾	review→admit	note_lexicon	match	a	0.9677	1.0
+63	9	vol18:63:9:11	vol18:63:9:11	admit	admit	㑹	會	放行字变	group_flow	match		0.9706	0.348
+67	8	vol18:67:8:11	vol18:67:8:11a	review	admit	㮮	通	review→admit	match_ref	match	a	0.976	0.1622
+67	8		vol18:67:8:11b		admit		本	新切出	match_ref	match	b	0.9958	1.0
+69	1	vol18:69:1:12	vol18:69:1:12	admit	admit	廗	席	放行字变	rare_ref	rare_ref		0.9551	0.1198
+72	9	vol18:72:9:21	vol18:72:9:21	review	review	惟	定	review→review				0.7637	1.0
+73	1	vol18:73:1:10	vol18:73:1:10	admit	review	寜	寧	admit→review				0.9459	0.0077
+73	6	vol18:73:6:14	vol18:73:6:14	admit	review	問	問	admit→review				0.9929	0.3625
+73	8	vol18:73:8:14	vol18:73:8:14	admit	review	直	直	admit→review				0.9744	0.3492
+74	4	vol18:74:4:10	vol18:74:4:10	review	admit	直	直	review→admit	context	context		0.9872	1.0
+77	8	vol18:77:8:18	vol18:77:8:18	review	review	已	己	review→review				0.9989	0.0143
+79	1	vol18:79:1:15	vol18:79:1:15	review	admit	人	人	review→admit	context	context		0.9993	1.0
+81	6	vol18:81:6:4a	vol18:81:6:4a	review	admit	𨽾	𨽾	review→admit	note_lexicon	match	a	0.9627	1.0
+83	7	vol18:83:7:-1	vol18:83:7:-1	review	review	吾	書	review→review				0.8955	0.0044
+83	7	vol18:83:7:11	vol18:83:7:11	review	admit	植	愼	review→admit	match_ref	match		0.969	0.3217
+83	8	vol18:83:8:-1	vol18:83:8:-1	review	admit	存	行	review→admit	match_ref	match		0.9178	0.0069
+83	9	vol18:83:9:8	vol18:83:9:8	review	admit	㓗	潔	review→admit	rare_ref	rare_ref		0.9135	0.3225
+83	9	vol18:83:9:-1		admit		上		切没了					
+83	9		vol18:83:9:-1		admit		上	新切出	rare_ref	rare_ref		0.8303	1.0
+87	6	vol18:87:6:10	vol18:87:6:10	admit	admit	顯	類	放行字变	context	context		0.9709	0.7286
+89	7	vol18:89:7:12	vol18:89:7:12	review	review	𩼊	肅	review→review				0.9069	0.2296
+89	7	vol18:89:7:20	vol18:89:7:20	review	review	𪽆	獻	review→review				0.8916	0.1058
+90	3	vol18:90:3:19	vol18:90:3:19a	review	admit	龝	通	review→admit	match_ref	match	a	0.9529	0.4617
+90	3		vol18:90:3:19b		admit		本	新切出	match_ref	match	b	0.9748	1.0
+90	4	vol18:90:4:2	vol18:90:4:2	review	admit	漍	國	review→admit	witness3	witness3		0.9382	0.0087
+91	1	vol18:91:1:9	vol18:91:1:9	review	admit	幸	字	review→admit	witness3	witness3		0.8571	1.0
+91	1	vol18:91:1:15	vol18:91:1:15	review	admit	未	本	review→admit	match_ref	match		0.9798	0.6573
+91	1	vol18:91:1:19a	vol18:91:1:19	review	admit	𦦾	發	review→admit	match_ref	match		0.9571	0.2449
+91	1	vol18:91:1:18a		review		𩌏		切没了					
+91	1	vol18:91:1:18b		review		𢎆		切没了					
+91	1	vol18:91:1:19b		review		𪙖		切没了					
+91	1	vol18:91:1:20a		review		𡬋		切没了					
+91	1	vol18:91:1:20b		review		孔		切没了					
+91	1		vol18:91:1:18		admit		其	新切出	match_ref	match		0.956	0.4598
+91	1		vol18:91:1:20		admit		揮	新切出	match_ref	match		0.9552	0.304
+100	8	vol18:100:8:7	vol18:100:8:7	review	admit	一	二	review→admit	group_flow	match		0.9993	0.3841
+101	4	vol18:101:4:3	vol18:101:4:3	admit	review	㕘	㕘	admit→review				0.975	1.0
+102	5	vol18:102:5:20	vol18:102:5:21	review	admit	𪅱	熙	review→admit	match_ref	match		0.9775	0.795
+102	5	vol18:102:5:21		review		使		切没了					
+102	6	vol18:102:6:21		review		辶		切没了					
+102	7	vol18:102:7:2		review		亠		切没了					
+102	7		vol18:102:7:3		admit		十	新切出	match_ref	match		0.9996	1.0
+102	8	vol18:102:8:19	vol18:102:8:20	review	admit	掌	字	review→admit	match_ref	match		0.9913	0.9535
+102	8	vol18:102:8:20		review		𣺌		切没了					
+103	5	vol18:103:5:8	vol18:103:5:8	review	admit	岀	出	review→admit	context	context		0.9966	0.8883
+104	4	vol18:104:4:18	vol18:104:4:18	review	review	乖	埀	review→review				0.952	0.2012
+106	3	vol18:106:3:9b		review		董		切没了					
+107	6	vol18:107:6:7	vol18:107:6:7	admit	admit	叔	叙	放行字变	group_flow	match		0.9642	0.008
+109	9	vol18:109:9:9a	vol18:109:9:9a	review	admit	直	直	review→admit	note_lexicon	match	a	0.9551	0.5037
+111	1	vol18:111:1:21	vol18:111:1:21	review	admit	𥦻	竄	review→admit	match_ref	match		0.9276	0.7418
+111	3	vol18:111:3:9		review		雜		切没了					
+111	3	vol18:111:3:10		review		𠧐		切没了					
+111	3	vol18:111:3:11		review		㮮		切没了					
+111	3		vol18:111:3:9a		admit		江	新切出	match_ref	match	a	0.9717	0.567
+111	3		vol18:111:3:9b		admit		採	新切出	match_ref	match	b	0.9538	0.6101
+111	3		vol18:111:3:10a		admit		蘇	新切出	match_ref	match	a	0.9352	0.3516
+111	3		vol18:111:3:10b		admit		進	新切出	match_ref	match	b	0.974	1.0
+111	3		vol18:111:3:11a		admit		巡	新切出	match_ref	match	a	0.951	0.1025
+111	3		vol18:111:3:11b		admit		本	新切出	match_ref	match	b	0.9809	0.9287
+112	6	vol18:112:6:16	vol18:112:6:16	review	admit	𣹢	涵	review→admit	rare_ref	rare_ref		0.9335	0.0034
+113	2	vol18:113:2:13	vol18:113:2:13	review	admit	𤼩	癸	review→admit	match_ref	match		0.9247	0.7658
+114	3	vol18:114:3:8	vol18:114:3:8b	review	admit	𮌾	採	review→admit	match_ref	match	b	0.9746	0.7508
+114	3	vol18:114:3:9a	vol18:114:3:9a	review	admit	𦐘	西	review→admit	match_ref	match	a	0.9155	0.0485
+114	3		vol18:114:3:8a		admit		山	新切出	witness3	witness3	a	0.6904	1.0
+115	1	vol18:115:1:1		review		𪛙		切没了					
+117	2	vol18:117:2:8	vol18:117:2:8	admit	review	𨽾	𨽾	admit→review				0.96	1.0
+117	3	vol18:117:3:20	vol18:117:3:20	admit	review	面	面	admit→review				0.9971	0.9368
+118	4	vol18:118:4:1		admit				切没了					
+118	4	vol18:118:4:2		admit				切没了					
+118	4	vol18:118:4:3		admit		樂		切没了					
+118	4	vol18:118:4:4		admit		類		切没了					
+118	4	vol18:118:4:5		admit				切没了					
+118	5	vol18:118:5:-1		review				切没了					
+118	5	vol18:118:5:1		review				切没了					
+118	5	vol18:118:5:2		review				切没了					
+118	5	vol18:118:5:3		review				切没了					
+118	5	vol18:118:5:4		review				切没了					
+118	5	vol18:118:5:5		review				切没了					
+118	6	vol18:118:6:-1		review				切没了					
+118	6	vol18:118:6:1		review				切没了					
+118	6	vol18:118:6:2		review				切没了					
+118	6	vol18:118:6:3		review				切没了					
+118	6	vol18:118:6:4		review				切没了					
+118	6	vol18:118:6:5		review				切没了					
+118	7	vol18:118:7:-1		review				切没了					

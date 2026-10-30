@@ -1,0 +1,3 @@
+id	page	col	slot	char_v059	char_refprefer	admit_v059	admit_refprefer	channel_refprefer	doubt	cov
+vol14:186:3:6	186	3	6	一	綱	True	False	None	ctx_guard_ref	0.9027
+vol14:186:3:15	186	3	15	二	秋	True	False	None	ctx_guard_ref	0.9063

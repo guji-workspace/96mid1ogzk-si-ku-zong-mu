@@ -1,0 +1,22 @@
+# 库索引：二进制 96 MB，可从 glyph_store 重建。历史里存过几十版，撑爆了旧仓
+output/glyph.db
+output/glyph-g1.db
+output/*.sqlite-journal
+glyph_store/glyphdb.sqlite
+
+# 派生产物：可重算
+__pycache__/
+*.pyc
+.venv/
+cache/
+
+# 一次性报告
+output/collation_*
+output/review_*.html
+
+# 2026-09-13 起运行时数据全部归 workspace（引擎仓 open-guji-cv 不再落书的数据）：
+# products/ 是可重算的数值产物（设计 §5 C 层），不进 git；review/batches、feedback/、
+# config/crop_exclusions*.jsonl 是人产生的，进 git
+products/
+products_snap/   # guji snapshot 冻结的产物快照，可重做（并行分工 §三·2）
+output/glyph.db.bak-*

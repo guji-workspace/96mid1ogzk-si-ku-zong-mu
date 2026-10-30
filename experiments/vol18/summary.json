@@ -1,0 +1,44 @@
+{
+ "book": "vol18",
+ "pages": 118,
+ "columns": {
+  "cells": 40,
+  "text": 28,
+  "same": 893,
+  "geom": 70,
+  "state": 13
+ },
+ "a": {
+  "cells": 18339,
+  "review": 183,
+  "admit": 18156,
+  "human": 0,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.00998
+ },
+ "b": {
+  "cells": 18279,
+  "review": 93,
+  "admit": 18186,
+  "human": 0,
+  "excluded": 0,
+  "no_seed_admit": 0,
+  "review_rate": 0.00509
+ },
+ "flips": {
+  "切没了": 85,
+  "新切出": 25,
+  "切没了·原是送审": 52,
+  "新切出·送审": 3,
+  "review→admit": 49,
+  "admit→review": 8,
+  "放行字变": 8
+ },
+ "missing": {
+  "a": [],
+  "b": []
+ },
+ "a_root": "/tmp/claude-0/-home-user/ee94cd05-27e4-5531-99cf-6632a77e83b1/scratchpad/vol18/base",
+ "b_root": "/home/user/guji-workspace/96mid1ogzk-欽定四庫全書總目武英殿刻本/products"
+}
