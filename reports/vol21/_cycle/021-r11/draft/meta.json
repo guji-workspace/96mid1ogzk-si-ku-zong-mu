@@ -1,0 +1,25 @@
+{
+ "book": "vol21",
+ "site_book": "96mid1ogzk",
+ "rev": "021-r11",
+ "votes_from": "网站管理读 /api/cellreview?items=1：条目票 0 条",
+ "recheck": 0,
+ "overrides": 0,
+ "sheet": "/root/.guji-data/main/siku-zongmu/feedback/lists/proofing/96mid1ogzk/021.pending.json",
+ "cord": null,
+ "pack": "cv0.7.70-c36-g24-m3-r14var",
+ "items": true,
+ "products_root": "/home/user/96mid1ogzk-si-ku-zong-mu/_packs/cv0.7.70-c36-g24-m3-r14var",
+ "n_raw": 0,
+ "n_votes": 0,
+ "dropped": {},
+ "ready": 0,
+ "held": 0,
+ "skipped": [],
+ "empty_confirmed": {
+  "by_rev": 0,
+  "by_item": 0,
+  "read_at": "2026-11-18T20:40:02Z",
+  "site": "https://www.openguji.com"
+ }
+}

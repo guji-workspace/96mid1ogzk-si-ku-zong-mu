@@ -1,0 +1,38 @@
+guji-manager 9952311
+没有可写的票，跳过落票
+票账 088-r5：有效 0 格 = 写入 0 ＋ 一致 0 ＋ 看不出 0 ＋ 挂起 0 ＋ 未落 0（账平）（票源：网站 KV：按单版 0 票＋按条目 0 票）
+产物用现成的 /home/user/96mid1ogzk-si-ku-zong-mu/_packs/cv0.7.70-c36-g24-m3-r14var-a2（引擎换版本后自己从头跑好的），不再重跑 seed_admit
+$ git status --porcelain --untracked-files=no
+$ git fetch -q origin +refs/heads/dev:refs/remotes/origin/dev
+$ git checkout -q -B dev origin/dev
+$ /opt/guji-venv/bin/python3 /home/user/open-guji/open-guji-cv/scripts/export_guji_format.py --products /home/user/96mid1ogzk-si-ku-zong-mu/_packs/cv0.7.70-c36-g24-m3-r14var-a2 --book vol88 --chapter 088 --out /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol88/_cycle/088-r5/export --format char-cord --keys cv --text-version 0.14.2 --meta /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol88/_cycle/088-r5/meta_vol88.json --split-table /home/user/open-guji/open-guji-cv/doc/formats/samples/guji_page_v0.2/split_table_siku.json
+vol88 章 088（char-cord，keys=cv）：194 页、29608 格（有框 29608）、阙文 12（其中带推测字 0）；没写进 cord 的 {'regions': 0, 'columns': 0, 'cells': 0, 'marks': 0} → /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol88/_cycle/088-r5/export
+   char schema：过
+   cord schema：过
+   格位/页号/列号一致：过
+   往返：char 生成的分行稿与 lines.md 逐字节相同（1931 行）
+文本改动 65 格：人裁 0 格、机器改字 65 格进文本；机器推翻人裁 0 格留人裁的字、进复审
+$ /opt/guji-venv/bin/python3 /home/user/open-guji/open-guji-cv/scripts/zhengli/republish.py issue --book vol88 -w /home/user/96mid1ogzk-si-ku-zong-mu --export-dir /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol88/_cycle/088-r5/export --rev 088-r6 --book-text /home/user/book-text-swap --note vol88 精校一轮：088-r5 的 0 条人裁（H-web-vol88-2026-11-18-088-r5），待审单 088-r6 --held-file /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol88/_cycle/088-r5/draft/held.tsv --allow-empty --engine /root/.guji-engines/ce94ec75712c --no-publish-web --cv-commit ce94ec75712ce88ffb0da6999fe41abae6581d96
+rts/vol88/_cycle/088-r5/export/088.cord.json --pending /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol88/_publish/088-r6/routed/088.pending.json --raw-dir /home/user/96mid1ogzk-si-ku-zong-mu/data_full/qiefen/vol88 --book 96mid1ogzk --vol 88 --out /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol88/_publish/088-r6/sprites
+$ /opt/guji-venv/bin/python3 /home/user/open-guji/open-guji-cv/scripts/zhengli/alt_build.py --pending /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol88/_publish/088-r6/sprites/pending.with-img.json --chapter 088 --out /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol88/_publish/088-r6/sprites
+
+vol88 待审单 088-r5 41 格 → 088-r6 13 格（去掉 31，新增 3）
+差异单：/home/user/96mid1ogzk-si-ku-zong-mu/reports/vol88/_publish/088-r6/差异单.md
+看过没问题再：python republish.py push --book vol88 -w /home/user/96mid1ogzk-si-ku-zong-mu --rev 088-r6 --yes
+单子体检：通过
+旧单 088-r5 的票（网站 KV：按单版 0 票＋按条目 0 票）：票账 088-r5：有效 0 格 = 写入 0 ＋ 一致 0 ＋ 看不出 0 ＋ 挂起 0 ＋ 未落 0 ＋ 无法对位 0（账平）
+  ⓘ 旧单出在换图源之前：单子记的页表 rev 3 ≠ 册 yaml source_rev 4；旧格号经迁移事件（没给 --cells 格级对照表） 对到新格
+$ git status --porcelain --untracked-files=no
+$ git fetch -q origin +refs/heads/dev:refs/remotes/origin/dev
+$ git checkout -q -B dev origin/dev
+格号变动：{'同格': 29583, '改号': 22, '删': 2, '新增': 3, '对上但改字': 72}；字 {'machine_change': 35, 'return_to_blank': 12, 'pending_same': 1}；锚点挪 7845、留待重标 1、专名复核 12
+$ /opt/guji-venv/bin/python3 scripts/book-text/bump_original.py /home/user/book-text-swap/Book/g/z/k/96mid1ogzk/default --line text --level patch --chapter 088 --note vol88 精校一轮：088-r5 的 0 条人裁（H-web-vol88-2026-11-18-088-r5），待审单 088-r6
+版本记录: 96mid1ogzk/088 | 文本 | 0.14.2→0.14.3 | vol88 精校一轮：088-r5 的 0 条人裁（H-web-vol88-2026-11-18-088-r5），待审单 088-r6
+2026-11-18 ｜ 96mid1ogzk/088 ｜ 文本 ｜ 0.14.2→0.14.3 ｜ vol88 精校一轮：088-r5 的 0 条人裁（H-web-vol88-2026-11-18-088-r5），待审单 088-r6 ｜ 
+$ /opt/guji-venv/bin/python3 scripts/book-text/bump_original.py /home/user/book-text-swap/Book/g/z/k/96mid1ogzk/default --line punct --level patch --chapter 088 --note vol88 换包格号变动：按格级对照表挪锚（留待重标 1，复核 12）
+  ⓘ vol01 7105 条；vol02 8610 条；vol03 3457 条；vol04 1999 条；vol05 1255 条；vol06 902 条；vol07 676 条；vol08 467 条；vol09 983 条；vol10 482 条；vol11 19 条；vol12 44 条；vol13 21 条；vol14 44 条；vol15 27 条；vol16 20 条；vol17 10 条；vol18 27 条；vol19 152 条；vol20 158 条；vol21 43 条；vol22 32 条；vol23 16 条；vol24 37 条；vol25 20 条；vol26 42 条；vol27 28 条；vol28 49 条；vol29 28 条；vol30 48 条；vol31 42 条；vol32 17 条；vol33 35 条；vol34 21 条；vol35 76 条；vol36 64 条；vol37 18 条；vol38 47 条；vol39 30 条；vol40 66 条；vol41 61 条；vol42 33 条；vol43 26 条；vol44 55 条；vol45 35 条；vol46 70 条；vol47 41 条；vol48 90 条；vol49 140 条；vol50 109 条；vol51 32 条；vol52 16 条；vol53 26 条；vol54 24 条；vol55 10 条；vol56 20 条；vol57 26 条；vol58 12 条；vol59 12 条；vol60 36 条；vol61 16 条；vol62 30 条；vol63 29 条；vol64 24 条；vol65 34 条；vol66 28 条；vol67 20 条；vol68 96 条；vol69 20 条；vol70 22 条；vol71 14 条；vol72 24 条；vol73 24 条；vol74 14 条；vol75 22 条；vol76 14 条；vol77 38 条；vol78 40 条；vol79 53 条；vol80 14 条；vol81 24 条；vol82 38 条；vol83 16 条；vol84 20 条；vol85 30 条；vol86 16 条；vol87 41 条；vol88 35 条；vol89 38 条；vol90 30 条；vol91 8 条；vol92 6 条；vol93 30 条；vol94 18 条；vol95 24 条；vol96 27 条；vol97 24 条；vol98 50 条；vol99 16 条：事件锚里的页表 rev 与册 yaml 的 source_rev 不符（换图源前的旧页号），不采信
+human_chars(vol88)：35 条事件锚里页表 rev 与册 yaml 的 source_rev 不符，不采信
+  ⓘ vol01 7105 条；vol02 8610 条；vol03 3457 条；vol04 1999 条；vol05 1255 条；vol06 902 条；vol07 676 条；vol08 467 条；vol09 983 条；vol10 482 条；vol11 19 条；vol12 44 条；vol13 21 条；vol14 44 条；vol15 27 条；vol16 20 条；vol17 10 条；vol18 27 条；vol19 152 条；vol20 158 条；vol21 43 条；vol22 32 条；vol23 16 条；vol24 37 条；vol25 20 条；vol26 42 条；vol27 28 条；vol28 49 条；vol29 28 条；vol30 48 条；vol31 42 条；vol32 17 条；vol33 35 条；vol34 21 条；vol35 76 条；vol36 64 条；vol37 18 条；vol38 47 条；vol39 30 条；vol40 66 条；vol41 61 条；vol42 33 条；vol43 26 条；vol44 55 条；vol45 35 条；vol46 70 条；vol47 41 条；vol48 90 条；vol49 140 条；vol50 109 条；vol51 32 条；vol52 16 条；vol53 26 条；vol54 24 条；vol55 10 条；vol56 20 条；vol57 26 条；vol58 12 条；vol59 12 条；vol60 36 条；vol61 16 条；vol62 30 条；vol63 29 条；vol64 24 条；vol65 34 条；vol66 28 条；vol67 20 条；vol68 96 条；vol69 20 条；vol70 22 条；vol71 14 条；vol72 24 条；vol73 24 条；vol74 14 条；vol75 22 条；vol76 14 条；vol77 38 条；vol78 40 条；vol79 53 条；vol80 14 条；vol81 24 条；vol82 38 条；vol83 16 条；vol84 20 条；vol85 30 条；vol86 16 条；vol87 41 条；vol88 35 条；vol89 38 条；vol90 30 条；vol91 8 条；vol92 6 条；vol93 30 条；vol94 18 条；vol95 24 条；vol96 27 条；vol97 24 条；vol98 50 条；vol99 16 条：事件锚里的页表 rev 与册 yaml 的 source_rev 不符（换图源前的旧页号），不采信
+human_chars(vol88)：35 条事件锚里页表 rev 与册 yaml 的 source_rev 不符，不采信
+错误：088.punct.json 还有 1 处锚点和当前文本对不上，先修好再升：标点 #3635 锚点 129:9:11b 校验字应为 '小'，文本现为 '本'
+✗ book-text 这步失败：bump punct（）

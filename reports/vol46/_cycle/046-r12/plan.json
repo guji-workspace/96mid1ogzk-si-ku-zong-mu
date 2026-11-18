@@ -1,0 +1,32 @@
+{
+ "book": "vol46",
+ "text_id": "96mid1ogzk",
+ "chapter": "046",
+ "rev": "046-r12",
+ "batch": "H-web-vol46-2026-11-18-046-r12",
+ "reviewer": "ZM",
+ "draft_dir": "/home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/draft",
+ "drafts_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+ "ready": 0,
+ "held": 0,
+ "skipped": 0,
+ "votes": 0,
+ "votes_from": "网站管理读 /api/cellreview?items=1：条目票 0 条",
+ "pack": "cv0.7.70-c37-g24-m3-r14var",
+ "pack_cv_commit": "ce94ec75712ce88ffb0da6999fe41abae6581d96",
+ "pack_cv_version": "0.7.70",
+ "cord": null,
+ "pages": [],
+ "full_book": true,
+ "engine": "/root/.guji-engines/ce94ec75712c",
+ "engine_commit": "ce94ec75712ce88ffb0da6999fe41abae6581d96",
+ "empty_confirmed": {
+  "by_rev": 0,
+  "by_item": 0,
+  "read_at": "2026-11-18T21:33:30Z",
+  "site": "https://www.openguji.com"
+ },
+ "recheck": 0,
+ "created": "2026-11-18T21:33:32Z",
+ "hash": "adc371cd61f64306"
+}
