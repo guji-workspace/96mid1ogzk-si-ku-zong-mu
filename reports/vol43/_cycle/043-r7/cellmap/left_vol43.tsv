@@ -1,0 +1,20 @@
+层	条目	旧锚	新锚	内容	原因码｜说明
+punct	#3	1:2:21		\n\n	ADD_DEL｜旧格无对应（删除格）
+punct	#7	1:4:9b		\n\n	ADD_DEL｜旧格无对应（删除格）
+punct	#8	1:5:5	1:5:5	。	ANCHOR_MISS｜校验字变了：撰→深
+punct	#9	1:5:8	1:5:8	《	ANCHOR_MISS｜校验字变了：南→有
+punct	#10	1:5:11	1:5:11	》	ANCHOR_MISS｜校验字变了：錄→日
+punct	#11	1:5:11	1:5:11	，	ANCHOR_MISS｜校验字变了：錄→日
+punct	#12	1:5:14	1:5:14	。	ANCHOR_MISS｜校验字变了：錄→著
+punct	#13	1:6:4		《	ADD_DEL｜旧格无对应（删除格）
+punct	#14	1:6:5		》	ADD_DEL｜旧格无对应（删除格）
+punct	#15	1:6:9		，	ADD_DEL｜旧格无对应（删除格）
+punct	#16	1:6:13		，	ADD_DEL｜旧格无对应（删除格）
+punct	#17	1:6:21		。	ADD_DEL｜旧格无对应（删除格）
+punct	#18	1:7:6	1:8:7	《	ANCHOR_MISS｜校验字变了：因→篇
+punct	#26	1:8:3	1:9:3	，	ANCHOR_MISS｜校验字变了：簡→要
+entity	e00002	1:4:7a～1:4:8a	1:4:7b～1:4:8b	江蘇	ANCHOR_MISS｜文字变了：江蘇→採進
+entity	e02059	1:5:3～1:5:3	1:5:3～1:5:3	陸	ANCHOR_MISS｜文字变了：陸→明
+entity	e02060	1:5:4～1:5:5	1:5:4～1:5:5	深撰	ANCHOR_MISS｜文字变了：深撰→陸深
+entity	e02069	1:5:19～1:5:19	1:5:19～1:5:19	劉	ANCHOR_MISS｜文字变了：劉→唐
+entity	e02071	1:6:4～1:6:5	～	三撰	ADD_DEL｜首尾格无对应（删除格）
