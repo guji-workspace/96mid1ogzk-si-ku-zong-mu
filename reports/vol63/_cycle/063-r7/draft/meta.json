@@ -1,0 +1,25 @@
+{
+ "book": "vol63",
+ "site_book": "96mid1ogzk",
+ "rev": "063-r7",
+ "votes_from": "网站管理读 /api/cellreview?items=1：条目票 1 条",
+ "recheck": 0,
+ "overrides": 0,
+ "sheet": "/root/.guji-data/main/siku-zongmu/feedback/lists/proofing/96mid1ogzk/063.pending.json",
+ "cord": null,
+ "pack": "cv0.7.70-c36-g24-m3-r14var-a2",
+ "items": true,
+ "products_root": "/home/user/96mid1ogzk-si-ku-zong-mu/_packs/cv0.7.70-c36-g24-m3-r14var-a2",
+ "n_raw": 1,
+ "n_votes": 1,
+ "dropped": {},
+ "old_sheet": 0,
+ "ready": 0,
+ "held": 0,
+ "skipped": [
+  [
+   "208:3:5",
+   "与已有人裁 evt_H-web-vol63-2026-11-19-063-r7_000001 一致"
+  ]
+ ]
+}
