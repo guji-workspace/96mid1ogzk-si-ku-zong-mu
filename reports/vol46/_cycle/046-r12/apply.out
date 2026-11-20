@@ -1,40 +1,38 @@
-guji-manager 9952311
+guji-manager e4bcc4c
 没有可写的票，跳过落票
 票账 046-r12：有效 0 格 = 写入 0 ＋ 一致 0 ＋ 看不出 0 ＋ 挂起 0 ＋ 未落 0（账平）（票源：网站 KV：按单版 0 票＋按条目 0 票）
-产物用现成的 /home/user/96mid1ogzk-si-ku-zong-mu/_packs/cv0.7.70-c37-g24-m3-r14var（引擎换版本后自己从头跑好的），不再重跑 seed_admit
+产物用现成的 /home/user/96mid1ogzk-si-ku-zong-mu/_packs/cv0.7.70-c37-g24-m3-r15seg2-a2（引擎换版本后自己从头跑好的），不再重跑 seed_admit
 $ git status --porcelain --untracked-files=no
 $ git fetch -q origin +refs/heads/dev:refs/remotes/origin/dev
 $ git checkout -q -B dev origin/dev
-$ /opt/guji-venv/bin/python3 /home/user/open-guji/open-guji-cv/scripts/export_guji_format.py --products /home/user/96mid1ogzk-si-ku-zong-mu/_packs/cv0.7.70-c37-g24-m3-r14var --book vol46 --chapter 046 --out /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/export --format char-cord --keys cv --text-version 0.14.2 --meta /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/meta_vol46.json --split-table /home/user/open-guji/open-guji-cv/doc/formats/samples/guji_page_v0.2/split_table_siku.json
-vol46 章 046（char-cord，keys=cv）：224 页、34347 格（有框 34347）、阙文 49（其中带推测字 0）；没写进 cord 的 {'regions': 0, 'columns': 0, 'cells': 0, 'marks': 0} → /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/export
+$ /opt/guji-venv/bin/python /home/user/cv-wt/scripts/export_guji_format.py --products /home/user/96mid1ogzk-si-ku-zong-mu/_packs/cv0.7.70-c37-g24-m3-r15seg2-a2 --book vol46 --chapter 046 --out /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/export --format char-cord --keys cv --text-version 0.14.2 --meta /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/meta_vol46.json --split-table /home/user/cv-wt/doc/formats/samples/guji_page_v0.2/split_table_siku.json
+vol46 章 046（char-cord，keys=cv）：224 页、34347 格（有框 34347）、阙文 46（其中带推测字 0）；没写进 cord 的 {'regions': 0, 'columns': 0, 'cells': 0, 'marks': 0} → /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/export
    char schema：过
    cord schema：过
    格位/页号/列号一致：过
    往返：char 生成的分行稿与 lines.md 逐字节相同（2215 行）
-文本改动 69 格：人裁 0 格、机器改字 69 格进文本；机器推翻人裁 0 格留人裁的字、进复审
-$ /opt/guji-venv/bin/python3 /home/user/open-guji/open-guji-cv/scripts/zhengli/republish.py issue --book vol46 -w /home/user/96mid1ogzk-si-ku-zong-mu --export-dir /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/export --rev 046-r13 --book-text /home/user/book-text-swap --note vol46 精校一轮：046-r12 的 0 条人裁（H-web-vol46-2026-11-18-046-r12），待审单 046-r13 --held-file /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/draft/held.tsv --allow-empty --engine /root/.guji-engines/ce94ec75712c --no-publish-web --cv-commit ce94ec75712ce88ffb0da6999fe41abae6581d96
-/home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_publish/046-r13/sprites/pending.with-img.json --chapter 046 --out /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_publish/046-r13/sprites
+文本改动 68 格：人裁 0 格、机器改字 68 格进文本；机器推翻人裁 0 格留人裁的字、进复审
+$ /opt/guji-venv/bin/python /home/user/cv-wt/scripts/zhengli/republish.py issue --book vol46 -w /home/user/96mid1ogzk-si-ku-zong-mu --export-dir /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/export --rev 046-r13 --book-text /home/user/book-text-swap --note vol46 精校一轮：046-r12 的 0 条人裁（H-web-vol46-2026-11-19-046-r12），待审单 046-r13 --held-file /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/draft/held.tsv --allow-empty --engine /root/.guji-engines/ce94ec75712c --cells /home/user/ai-team/domain/CV/图源迁移/siku-qiefen-v2/results/old_new_cells --no-publish-web --cv-commit ce94ec75712ce88ffb0da6999fe41abae6581d96
+build.py --cord /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_cycle/046-r12/export/046.cord.json --pending /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_publish/046-r13/routed/046.pending.json --raw-dir /home/user/96mid1ogzk-si-ku-zong-mu/data_full/qiefen/vol46 --book 96mid1ogzk --vol 46 --out /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_publish/046-r13/sprites
+$ /opt/guji-venv/bin/python /home/user/cv-wt/scripts/zhengli/alt_build.py --pending /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_publish/046-r13/sprites/pending.with-img.json --chapter 046 --out /home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_publish/046-r13/sprites
 
-vol46 待审单 046-r12 52 格 → 046-r13 50 格（去掉 30，新增 28）
+vol46 待审单 046-r12 52 格 → 046-r13 47 格（去掉 30，新增 25）
 差异单：/home/user/96mid1ogzk-si-ku-zong-mu/reports/vol46/_publish/046-r13/差异单.md
 看过没问题再：python republish.py push --book vol46 -w /home/user/96mid1ogzk-si-ku-zong-mu --rev 046-r13 --yes
 单子体检：通过
-旧单 046-r12 的票（网站 KV：按单版 0 票＋按条目 0 票）：票账 046-r12：有效 0 格 = 写入 0 ＋ 一致 0 ＋ 看不出 0 ＋ 挂起 0 ＋ 未落 0 ＋ 无法对位 0（账平）
-  ⓘ 旧单出在换图源之前：单子记的页表 rev 3 ≠ 册 yaml source_rev 4；旧格号经迁移事件（没给 --cells 格级对照表） 对到新格
+旧单 046-r12 的票（网站 KV：按单版 0 票＋按条目 0 票）：票账 046-r12：有效 0 格 = 写入 0 ＋ 一致 0 ＋ 看不出 0 ＋ 挂起 0 ＋ 未落 0（账平）
 $ git status --porcelain --untracked-files=no
 $ git fetch -q origin +refs/heads/dev:refs/remotes/origin/dev
 $ git checkout -q -B dev origin/dev
-格号变动：{'同格': 34334, '删': 2, '新增': 5, '改号': 8, '对上但改字': 83}；字 {'pending_same': 1, 'return_to_blank': 49, 'machine_change': 14, 'machine_flaw': 1, 'human_keep': 1}；锚点挪 9423、留待重标 1、专名复核 2
-$ /opt/guji-venv/bin/python3 scripts/book-text/bump_original.py /home/user/book-text-swap/Book/g/z/k/96mid1ogzk/default --line text --level patch --chapter 046 --note vol46 精校一轮：046-r12 的 0 条人裁（H-web-vol46-2026-11-18-046-r12），待审单 046-r13
-版本记录: 96mid1ogzk/046 | 文本 | 0.14.2→0.14.3 | vol46 精校一轮：046-r12 的 0 条人裁（H-web-vol46-2026-11-18-046-r12），待审单 046-r13
-2026-11-18 ｜ 96mid1ogzk/046 ｜ 文本 ｜ 0.14.2→0.14.3 ｜ vol46 精校一轮：046-r12 的 0 条人裁（H-web-vol46-2026-11-18-046-r12），待审单 046-r13 ｜ 
-$ /opt/guji-venv/bin/python3 scripts/book-text/bump_original.py /home/user/book-text-swap/Book/g/z/k/96mid1ogzk/default --line punct --level patch --chapter 046 --note vol46 换包格号变动：按格级对照表挪锚（留待重标 1，复核 2）
-版本记录: 96mid1ogzk/046 | 标点 | 0.1.13→0.1.14 | vol46 换包格号变动：按格级对照表挪锚（留待重标 1，复核 2）
-2026-11-18 ｜ 96mid1ogzk/046 ｜ 标点 ｜ 0.1.13→0.1.14 ｜ vol46 换包格号变动：按格级对照表挪锚（留待重标 1，复核 2） ｜ 
-$ /opt/guji-venv/bin/python3 scripts/book-text/bump_original.py /home/user/book-text-swap/Book/g/z/k/96mid1ogzk/default --line entity --level patch --chapter 046 --note vol46 换包格号变动：按格级对照表挪锚（留待重标 1，复核 2）
+格号变动：{'同格': 34334, '删': 2, '新增': 5, '改号': 8, '对上但改字': 79}；字 {'pending_same': 1, 'return_to_blank': 45, 'machine_change': 14, 'machine_flaw': 1, 'human_keep': 1}；锚点挪 9422、留待重标 2、专名复核 2
+$ /opt/guji-venv/bin/python scripts/book-text/bump_original.py /home/user/book-text-swap/Book/g/z/k/96mid1ogzk/default --line text --level patch --chapter 046 --note vol46 精校一轮：046-r12 的 0 条人裁（H-web-vol46-2026-11-19-046-r12），待审单 046-r13
+版本记录: 96mid1ogzk/046 | 文本 | 0.14.2→0.14.3 | vol46 精校一轮：046-r12 的 0 条人裁（H-web-vol46-2026-11-19-046-r12），待审单 046-r13
+2026-11-19 ｜ 96mid1ogzk/046 ｜ 文本 ｜ 0.14.2→0.14.3 ｜ vol46 精校一轮：046-r12 的 0 条人裁（H-web-vol46-2026-11-19-046-r12），待审单 046-r13 ｜ 
+$ /opt/guji-venv/bin/python scripts/book-text/bump_original.py /home/user/book-text-swap/Book/g/z/k/96mid1ogzk/default --line punct --level patch --chapter 046 --note vol46 换包格号变动：按格级对照表挪锚（留待重标 2，复核 2）
   ⓘ vol01 7105 条；vol02 8610 条；vol03 3457 条；vol04 1999 条；vol05 1255 条；vol06 902 条；vol07 676 条；vol08 467 条；vol09 983 条；vol10 482 条；vol11 19 条；vol12 44 条；vol13 21 条；vol14 44 条；vol15 27 条；vol16 20 条；vol17 10 条；vol18 27 条；vol19 152 条；vol20 158 条；vol21 43 条；vol22 32 条；vol23 16 条；vol24 37 条；vol25 20 条；vol26 42 条；vol27 28 条；vol28 49 条；vol29 28 条；vol30 48 条；vol31 42 条；vol32 17 条；vol33 35 条；vol34 21 条；vol35 76 条；vol36 64 条；vol37 18 条；vol38 47 条；vol39 30 条；vol40 66 条；vol41 61 条；vol42 33 条；vol43 26 条；vol44 55 条；vol45 35 条；vol46 70 条；vol47 41 条；vol48 90 条；vol49 140 条；vol50 109 条；vol51 32 条；vol52 16 条；vol53 26 条；vol54 24 条；vol55 10 条；vol56 20 条；vol57 26 条；vol58 12 条；vol59 12 条；vol60 36 条；vol61 16 条；vol62 30 条；vol63 29 条；vol64 24 条；vol65 34 条；vol66 28 条；vol67 20 条；vol68 96 条；vol69 20 条；vol70 22 条；vol71 14 条；vol72 24 条；vol73 24 条；vol74 14 条；vol75 22 条；vol76 14 条；vol77 38 条；vol78 40 条；vol79 53 条；vol80 14 条；vol81 24 条；vol82 38 条；vol83 16 条；vol84 20 条；vol85 30 条；vol86 16 条；vol87 41 条；vol88 35 条；vol89 38 条；vol90 30 条；vol91 8 条；vol92 6 条；vol93 30 条；vol94 18 条；vol95 24 条；vol96 27 条；vol97 24 条；vol98 50 条；vol99 16 条：事件锚里的页表 rev 与册 yaml 的 source_rev 不符（换图源前的旧页号），不采信
 human_chars(vol46)：70 条事件锚里页表 rev 与册 yaml 的 source_rev 不符，不采信
+  ⓘ 单子出自页表 r3，册 yaml 是 r4：中间只换 rev、像素和页号都没变，按同一套格号比
   ⓘ vol01 7105 条；vol02 8610 条；vol03 3457 条；vol04 1999 条；vol05 1255 条；vol06 902 条；vol07 676 条；vol08 467 条；vol09 983 条；vol10 482 条；vol11 19 条；vol12 44 条；vol13 21 条；vol14 44 条；vol15 27 条；vol16 20 条；vol17 10 条；vol18 27 条；vol19 152 条；vol20 158 条；vol21 43 条；vol22 32 条；vol23 16 条；vol24 37 条；vol25 20 条；vol26 42 条；vol27 28 条；vol28 49 条；vol29 28 条；vol30 48 条；vol31 42 条；vol32 17 条；vol33 35 条；vol34 21 条；vol35 76 条；vol36 64 条；vol37 18 条；vol38 47 条；vol39 30 条；vol40 66 条；vol41 61 条；vol42 33 条；vol43 26 条；vol44 55 条；vol45 35 条；vol46 70 条；vol47 41 条；vol48 90 条；vol49 140 条；vol50 109 条；vol51 32 条；vol52 16 条；vol53 26 条；vol54 24 条；vol55 10 条；vol56 20 条；vol57 26 条；vol58 12 条；vol59 12 条；vol60 36 条；vol61 16 条；vol62 30 条；vol63 29 条；vol64 24 条；vol65 34 条；vol66 28 条；vol67 20 条；vol68 96 条；vol69 20 条；vol70 22 条；vol71 14 条；vol72 24 条；vol73 24 条；vol74 14 条；vol75 22 条；vol76 14 条；vol77 38 条；vol78 40 条；vol79 53 条；vol80 14 条；vol81 24 条；vol82 38 条；vol83 16 条；vol84 20 条；vol85 30 条；vol86 16 条；vol87 41 条；vol88 35 条；vol89 38 条；vol90 30 条；vol91 8 条；vol92 6 条；vol93 30 条；vol94 18 条；vol95 24 条；vol96 27 条；vol97 24 条；vol98 50 条；vol99 16 条：事件锚里的页表 rev 与册 yaml 的 source_rev 不符（换图源前的旧页号），不采信
 human_chars(vol46)：70 条事件锚里页表 rev 与册 yaml 的 source_rev 不符，不采信
-错误：046.entity.json 还有 1 处锚点和当前文本对不上，先修好再升：实体 #1274 100:3:21–100:4:3 校验字应为 '楊慎'，文本现为 '楊丹'
-✗ book-text 这步失败：bump entity（）
+错误：046.punct.json 还有 2 处锚点和当前文本对不上，先修好再升：标点 #2862 锚点 100:4:11 在文本里已不存在；标点 #2863 锚点 100:4:11 在文本里已不存在
+✗ book-text 这步失败：bump punct（）
