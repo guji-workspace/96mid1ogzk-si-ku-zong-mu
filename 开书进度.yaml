@@ -1,0 +1,11 @@
+# 开书进度：本仓只补了能从仓里确认的字段。殿本是老书，开书时没记授权与小步状态，未知的写「未记」。
+book_id: 96mid1ogzk
+title: 欽定四庫全書總目（武英殿刻本）
+ws_repo: guji-workspace/96mid1ogzk-si-ku-zong-mu
+workspace_id: siku-zongmu          # workspace.yaml 的 id；与规范「id＝书 ID」不一致，未改
+vols: {total: 99}                  # 99 册：见 经验/实验记录/2026-11-26-宫宮官CNN小模型.md「殿本 99 册」
+goal: 未记
+approvals: 未记
+gates: 未记
+steps: 未记
+note: 状态与经验见 经验/README.md
