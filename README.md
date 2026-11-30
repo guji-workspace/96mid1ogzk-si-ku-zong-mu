@@ -82,3 +82,7 @@ GUJI_WORKSPACE=/path/to/guji-workspace/96mid1ogzk-欽定四庫全書總目武英
 
 进度与设计文档在 overview 仓 `项目进展/图片初步数字化/`，
 正本技术文档在 open-guji-cv 的 `.claude/doc/`。
+
+## 经验
+
+人写的经验、实验记录、决定记录在 [经验/README.md](经验/README.md)（索引）。`experiments/` 是工具按产物包生成的页，不手写。
