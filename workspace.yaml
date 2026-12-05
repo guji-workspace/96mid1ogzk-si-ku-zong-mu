@@ -2,3 +2,6 @@
 # 不给就退回目录名——本仓目录名是 `<book-index id>-<书名>`，整串中文进 URL 太长，
 # 这里固定成短 id。见 open-guji-cv `console/routers/workspace.py::_ws_id`。
 id: siku-zongmu
+seg_check:
+  clip_end_low: true   # ZM 12-02（CV0/CV2 定）：末格 CLIP 且边线压墨 0 的单列低档提示（manager ≥0.7.83；关着时报告逐字不变，GM2 评审验过）
+  head_pages: 1   # ZM 12-02（CV0 定）：每册第 1 页当卷首页单列（版心大印页，seg check 不按正文算）
