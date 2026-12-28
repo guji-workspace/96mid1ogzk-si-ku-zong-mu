@@ -85,4 +85,8 @@ GUJI_WORKSPACE=/path/to/guji-workspace/96mid1ogzk-欽定四庫全書總目武英
 
 ## 经验
 
-人写的经验、实验记录、决定记录在 [经验/README.md](经验/README.md)（索引）。`experiments/` 是工具按产物包生成的页，不手写。
+人写的经验、实验记录、决定记录在 [经验/README.md](经验/README.md)（索引）。
+
+## 归档
+
+已退役的早期产物（`book9`、`vol01`、`vol02`、各轮自评、早期 `reports/` 与 `experiments/`）已于 2026-12-28 迁入 [`archive/`](archive/README.md) 集中保存；2026-09 的 `feedback/*.bak-*` 临时备份已清理。
