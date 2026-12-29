@@ -90,3 +90,8 @@ GUJI_WORKSPACE=/path/to/guji-workspace/96mid1ogzk-欽定四庫全書總目武英
 ## 归档
 
 已退役的早期产物（`book9`、`vol01`、`vol02`、各轮自评、早期 `reports/` 与 `experiments/`）已于 2026-12-28 迁入 [`archive/`](archive/README.md) 集中保存；2026-09 的 `feedback/*.bak-*` 临时备份已清理。
+
+**4f 归档状态（2026-12-29）**：本书已完成 `4e` 质检与 `4f` 分层归档，**正式转入 `GM6` 归档后反馈与持续迭代（不再整册重跑）**。
+- 质检基线与逐图核实：[`archive/qc4e-20261228/`](archive/qc4e-20261228/README.md)
+- SCADA 监控与报警闸门：[`open-guji-core/guji-scada#26`](https://github.com/open-guji-core/guji-scada/pull/26)、[`#29`](https://github.com/open-guji-core/guji-scada/pull/29)
+- 待正常推库落地的 2 条尾项：`v2:44:84:9:21 春`（撤例 JSONL 已备）、`27:137:7 目`（`manual-cells` 待正式钉入）。

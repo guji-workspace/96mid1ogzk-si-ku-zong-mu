@@ -1,18 +1,30 @@
-# 开书进度：本仓只补了能从仓里确认的字段。殿本是老书，开书时没记授权与小步状态，未知的写「未记」。
+# 开书进度：本仓已于 2026-12-29 按 4f 规范完成归档，转入 GM6（不再整册重跑）。
 book_id: 96mid1ogzk
 title: 欽定四庫全書總目（武英殿刻本）
 ws_repo: guji-workspace/96mid1ogzk-si-ku-zong-mu
 workspace_id: siku-zongmu          # workspace.yaml 的 id；与规范「id＝书 ID」不一致，未改
-vols: {total: 99}                  # 99 册：见 经验/实验记录/2026-11-26-宫宮官CNN小模型.md「殿本 99 册」
-goal: 未记
-approvals: 未记
-gates: 未记
-steps: 未记
-note: 状态与经验见 经验/README.md
+vols: {total: 99}
+lifecycle: archived_4f
+handoff: GM6
+goal: 4f 分层归档，转入 GM6 归档后反馈与持续迭代（不打 1.0 标签、不删 R2 正式包）
+approvals: 用户 2026-12-28/29 确认执行 4e 质检、4f 归档、统一 卑→𤰞
+gates:
+  qc4e_pr: open-guji/guji-manager#2534
+  workflow_docs_pr: open-guji/guji-agent#177
+  scada_seg_defect_pr: open-guji-core/guji-scada#26
+  scada_qc4e_alarms_pr: open-guji-core/guji-scada#29
+  book_text_fixes: ["#752", "#753", "#755", "#756", "#761", "#766"]
+  archive_reports: archive/qc4e-20261228/
+steps:
+  4e_qc: done
+  4f_archive: done
+  gm6_feedback: active
+note: 详细基线、门禁快照与逐图核实见 archive/qc4e-20261228/；历史数据放本仓 archive/，不放 R2
 dashboard:
-  as_of: 2026-12-02
-  steps: [done, done, doing, part, done, part, todo, done]
-  notes: ["", "12-02 收住（CV0 同意）：11 页重切已落、改钉 0.10.17＋v39；85/91/99 22 列零星钉进行中；丢笔 15 列等 CV2", "切分收住后转推：缺字补刻例、库泄漏清理（删键须 Sheldon 点卡）", "暂停推库（Sheldon 12-01 定按层推进）", "99 册已出 v0.1", "AI 放行已落 b/c/d/e/f 批；收单 12-02 22:36Z 起纳入定时（collect-all CV_TAG v0.10.22，#1653）", "", "1–99 册文字标点对校 11-15 完成"]
-  now: "字形层：出执行计划（补刻例、sparse/unrecognized 清单、库泄漏）；切分零星：85/91/99 22 列钉"
-  next: "切分 12-02 已收住（CV0 同意；85/91/99 22 列零星钉、15 列丢笔等 CV2）；转推字形层（补刻例、清库泄漏）"
-  block: "删 47 行 stale_verdicts 卡等 Sheldon（210 格人裁 12-02 已核全在 book-text）"
+  as_of: 2026-12-29
+  steps: [done, done, done, done, done, done, done, done]
+  now: "4f 已归档，正式转入 GM6 长期维护（不再整册重跑）"
+  next: "按 GM6 走意见池→修订 PR；SCADA qc4e_monitors（#29）持续监控"
+  handoffs:
+    - "v2:44:84:9:21 春：标准撤例请求已备好在 archive/qc4e-20261228/glyph_eviction_requests_20261229.jsonl，待字形线一次 db push 写入 output/glyph_store/evictions.jsonl"
+    - "27:137:7 目：book-text 框已修；待正式推库流程钉入 manual-cells"
