@@ -1,0 +1,120 @@
+{
+  "book_id": "96mid1ogzk",
+  "as_of": "2026-12-28",
+  "notes": {
+    "seg_defect": "book-text fixed 33 cord.json boxes + 1 char (#753/#756); agy/siku-seg-fix direct D1 writes reverted, 4 cols re-written properly, 27:137:7 left for review.",
+    "glyph_u": "agy/siku-u-backfill (48,107 / 52,231 = 92.1043%) direct D1 write is PENDING CV0 verification (revert or properly re-commit with checksum).",
+    "ref4d": "2 lacuna cells recovered & merged in book-text#761 (06:39:3:12 易, 35:67:8:4 貯); remaining 0.",
+    "visual_4c": "11,316 patches / 1,197 clusters; 1 outlier <0.35 (v2:44:84:9:21 春, 0.3285, swallowed left border, text ok).",
+    "index_meta": "01/02/03 proofing closed in book-text#752; 18/91 source_pack added in #755."
+  },
+  "overall": "FAIL",
+  "fail_keys": [
+    "GLYPH_STALE_PROV_DIFF_CNT"
+  ],
+  "warn_keys": [
+    "GLYPH_LABEL_DIFF_U_CNT",
+    "VISUAL_OUTLIERS_LT_035"
+  ],
+  "gates": [
+    {
+      "key": "SEG_DEFECT_GEOM_FLAGGED",
+      "value": null,
+      "target": 0,
+      "op": "==",
+      "status": "SKIP",
+      "severity": "fail",
+      "desc": "已核 seg_defect+选字格无未修几何畸变"
+    },
+    {
+      "key": "SEG_DEFECT_CHAR_DIFF_WITH_U",
+      "value": null,
+      "target": 0,
+      "op": "==",
+      "status": "SKIP",
+      "severity": "warn",
+      "desc": "带 u 的 seg_defect 选字与 book-text 差异"
+    },
+    {
+      "key": "GLYPH_U_COVERAGE_RATE",
+      "value": 0.9787,
+      "target": 0.9,
+      "op": ">=",
+      "status": "PASS",
+      "severity": "fail",
+      "desc": "活跃刻例带稳定 u 覆盖率 ≥ 90%（剔除孤儿/过期行）"
+    },
+    {
+      "key": "GLYPH_LABEL_DIFF_U_CNT",
+      "value": 103,
+      "target": 0,
+      "op": "==",
+      "status": "WARN",
+      "severity": "warn",
+      "desc": "按 u 精确命中但库标≠book-text 条数"
+    },
+    {
+      "key": "GLYPH_STALE_PROV_DIFF_CNT",
+      "value": 2,
+      "target": 0,
+      "op": "==",
+      "status": "FAIL",
+      "severity": "fail",
+      "desc": "human_stale_* 且与现行书文异标的活跃刻例"
+    },
+    {
+      "key": "VISUAL_MEAN_LOO_COSINE",
+      "value": 0.9501,
+      "target": 0.9,
+      "op": ">=",
+      "status": "PASS",
+      "severity": "fail",
+      "desc": "视觉 4c 全库平均留一余弦 ≥ 0.90"
+    },
+    {
+      "key": "VISUAL_BLANK_PATCHES",
+      "value": 0,
+      "target": 0,
+      "op": "==",
+      "status": "PASS",
+      "severity": "fail",
+      "desc": "视觉 4c 空白切片 = 0"
+    },
+    {
+      "key": "VISUAL_OUTLIERS_LT_035",
+      "value": 1,
+      "target": 0,
+      "op": "==",
+      "status": "WARN",
+      "severity": "warn",
+      "desc": "视觉 4c 严重离群（<0.35）已逐个核图结清"
+    },
+    {
+      "key": "REF4D_LACUNA_RECOVER_CNT",
+      "value": 0,
+      "target": 0,
+      "op": "==",
+      "status": "PASS",
+      "severity": "fail",
+      "desc": "4d 独立参校本可恢复 □ 缺字已核图清零"
+    },
+    {
+      "key": "META_V1_PROOFING_OPEN_CNT",
+      "value": 0,
+      "target": 0,
+      "op": "==",
+      "status": "PASS",
+      "severity": "fail",
+      "desc": "text_version >= 1.0 章节不再挂 proofing=true"
+    },
+    {
+      "key": "META_CV_PROOF_LEFTOVER",
+      "value": false,
+      "target": false,
+      "op": "==",
+      "status": "PASS",
+      "severity": "warn",
+      "desc": "book-text 无未清理 cv-proof/ 目录"
+    }
+  ]
+}

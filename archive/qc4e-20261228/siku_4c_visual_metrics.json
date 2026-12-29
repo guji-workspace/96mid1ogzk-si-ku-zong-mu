@@ -1,0 +1,227 @@
+{
+  "step": "4c-visual",
+  "book_id": "96mid1ogzk",
+  "as_of": "2026-12-28",
+  "active_instances": 52231,
+  "distinct_chars": 5109,
+  "singleton_chars": 1251,
+  "rare_2_chars": 611,
+  "special_chars": {
+    "EXT_B_TO_G": 577,
+    "NON_CJK_SYMBOL": 8
+  },
+  "special_samples": {
+    "EXT_B_TO_G": [
+      "𨽾",
+      "𫝊",
+      "𫎇",
+      "𠮓",
+      "𤯝",
+      "𨚫",
+      "𤓰",
+      "𥨥",
+      "𦒿",
+      "𨕖",
+      "𣲸",
+      "𱚔",
+      "𲜡",
+      "𩂥",
+      "𡘾",
+      "𨽻",
+      "𭔃",
+      "𡚶",
+      "𣕎",
+      "𧧍"
+    ],
+    "NON_CJK_SYMBOL": [
+      [
+        "○",
+        "v2:04:77:7:11"
+      ],
+      [
+        "○",
+        "v2:04:77:7:14"
+      ],
+      [
+        "○",
+        "v2:25:119:9:12"
+      ],
+      [
+        "○",
+        "v2:46:87:8:18"
+      ],
+      [
+        "⊙",
+        "v2:vol05:146:1:20"
+      ],
+      [
+        "○",
+        "v2:vol05:146:1:21"
+      ],
+      [
+        "○",
+        "v2:vol05:177:9:11"
+      ],
+      [
+        "╳",
+        "v2:vol05:177:9:14"
+      ]
+    ]
+  },
+  "clusters_audited": 1197,
+  "patches_fetched": 11316,
+  "fetch_errors": 51,
+  "blank_patches": 0,
+  "global_mean_loo_cosine": 0.9501,
+  "global_p05_loo_cosine": 0.8915,
+  "outliers_lt_045": 3,
+  "outliers_lt_035": 1,
+  "lowest_cohesion_clusters_top15": [
+    {
+      "char": "山",
+      "sampled_n": 10,
+      "total_n": 25,
+      "mean_sim": 0.8304,
+      "min_sim": 0.5115,
+      "p10_sim": 0.6042
+    },
+    {
+      "char": "沔",
+      "sampled_n": 6,
+      "total_n": 6,
+      "mean_sim": 0.8448,
+      "min_sim": 0.8141,
+      "p10_sim": 0.8219
+    },
+    {
+      "char": "採",
+      "sampled_n": 10,
+      "total_n": 34,
+      "mean_sim": 0.8538,
+      "min_sim": 0.555,
+      "p10_sim": 0.5704
+    },
+    {
+      "char": "六",
+      "sampled_n": 10,
+      "total_n": 31,
+      "mean_sim": 0.8712,
+      "min_sim": 0.4105,
+      "p10_sim": 0.8188
+    },
+    {
+      "char": "鍊",
+      "sampled_n": 5,
+      "total_n": 5,
+      "mean_sim": 0.8731,
+      "min_sim": 0.822,
+      "p10_sim": 0.8298
+    },
+    {
+      "char": "二",
+      "sampled_n": 10,
+      "total_n": 65,
+      "mean_sim": 0.8735,
+      "min_sim": 0.6559,
+      "p10_sim": 0.7127
+    },
+    {
+      "char": "易",
+      "sampled_n": 10,
+      "total_n": 34,
+      "mean_sim": 0.8789,
+      "min_sim": 0.3987,
+      "p10_sim": 0.6816
+    },
+    {
+      "char": "似",
+      "sampled_n": 10,
+      "total_n": 21,
+      "mean_sim": 0.8809,
+      "min_sim": 0.4958,
+      "p10_sim": 0.8412
+    },
+    {
+      "char": "戸",
+      "sampled_n": 10,
+      "total_n": 20,
+      "mean_sim": 0.8835,
+      "min_sim": 0.6941,
+      "p10_sim": 0.7403
+    },
+    {
+      "char": "字",
+      "sampled_n": 10,
+      "total_n": 38,
+      "mean_sim": 0.8853,
+      "min_sim": 0.6395,
+      "p10_sim": 0.8311
+    },
+    {
+      "char": "元",
+      "sampled_n": 10,
+      "total_n": 23,
+      "mean_sim": 0.886,
+      "min_sim": 0.6581,
+      "p10_sim": 0.7716
+    },
+    {
+      "char": "巡",
+      "sampled_n": 10,
+      "total_n": 23,
+      "mean_sim": 0.8885,
+      "min_sim": 0.7356,
+      "p10_sim": 0.8126
+    },
+    {
+      "char": "玉",
+      "sampled_n": 10,
+      "total_n": 31,
+      "mean_sim": 0.8886,
+      "min_sim": 0.7934,
+      "p10_sim": 0.8048
+    },
+    {
+      "char": "仁",
+      "sampled_n": 10,
+      "total_n": 20,
+      "mean_sim": 0.8903,
+      "min_sim": 0.6666,
+      "p10_sim": 0.8407
+    },
+    {
+      "char": "江",
+      "sampled_n": 10,
+      "total_n": 26,
+      "mean_sim": 0.8911,
+      "min_sim": 0.8536,
+      "p10_sim": 0.8664
+    }
+  ],
+  "worst_outliers_top20": [
+    {
+      "char": "春",
+      "instance_id": "v2:44:84:9:21",
+      "patch_sha": "aa1641d5201a5ab2c32b1c300511aae698981bb40deac8eb339a758a15846a4b",
+      "provenance": "human",
+      "loo_cosine": 0.3285,
+      "cluster_n": 10
+    },
+    {
+      "char": "易",
+      "instance_id": "v2:64:90:9:21",
+      "patch_sha": "960539c1fe1f8407f5a7954328d7caf402535434a21dc4413762cb43f91cceb5",
+      "provenance": "human",
+      "loo_cosine": 0.3987,
+      "cluster_n": 10
+    },
+    {
+      "char": "六",
+      "instance_id": "v2:72:1:2:4",
+      "patch_sha": "7868fd7178fe48b85a7aecb87be1d2554b3f4e6bb88f640bd467d046afc01e53",
+      "provenance": "human",
+      "loo_cosine": 0.4105,
+      "cluster_n": 10
+    }
+  ]
+}

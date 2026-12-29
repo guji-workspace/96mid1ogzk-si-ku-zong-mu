@@ -1,0 +1,76 @@
+{
+  "step": "4c",
+  "book_id": "96mid1ogzk",
+  "as_of": "2026-12-28",
+  "active_instances": 52231,
+  "has_u_cnt": 51120,
+  "missing_u_cnt": 1111,
+  "u_coverage_rate": 0.9787,
+  "status_counts": {
+    "LABEL_DIFF": 580,
+    "MISSING_CELL": 1976,
+    "MATCH": 49675
+  },
+  "match_rate": 0.9511,
+  "label_diff_by_provenance": {
+    "align": 248,
+    "human": 246,
+    "match": 39,
+    "context": 30,
+    "human_stale_20260917": 2,
+    "auto": 15
+  },
+  "label_diff_by_vol_top10": [
+    [
+      "01",
+      370
+    ],
+    [
+      "02",
+      88
+    ],
+    [
+      "04",
+      23
+    ],
+    [
+      "03",
+      22
+    ],
+    [
+      "05",
+      10
+    ],
+    [
+      "06",
+      10
+    ],
+    [
+      "07",
+      8
+    ],
+    [
+      "10",
+      7
+    ],
+    [
+      "09",
+      5
+    ],
+    [
+      "14",
+      4
+    ]
+  ],
+  "geom_flags": {
+    "TINY_H": 7,
+    "LOW_INK": 1
+  },
+  "human_stale_20260917_active": 58,
+  "issues_rows_written": 2616,
+  "exit_gate_target": {
+    "sample_n": 60,
+    "max_errors": 3,
+    "unanchored_max": 0
+  }
+}
