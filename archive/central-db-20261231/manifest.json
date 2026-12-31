@@ -1,0 +1,137 @@
+{
+ "pending_items": {
+  "cols": [
+   "ws",
+   "src_path",
+   "src_line",
+   "item_id",
+   "ver",
+   "book",
+   "vol",
+   "cell",
+   "state",
+   "op",
+   "src",
+   "actor",
+   "at",
+   "why",
+   "recheck",
+   "raw",
+   "rev",
+   "ingested_at",
+   "row_sha"
+  ],
+  "rows": 17309,
+  "sum_sha256": "595018e99824beda1298d22f09e618c947e3005218d29fab071a12cc11182e02",
+  "gz_bytes": 7925393,
+  "sha256_gz": "c11517f32cf68a03c747be1a654201aecd0377ba6fa672c4e092283a68b31beb"
+ },
+ "text_decision": {
+  "cols": [
+   "ws",
+   "id",
+   "book",
+   "unit",
+   "u",
+   "u2",
+   "cell_key",
+   "sub",
+   "kind",
+   "value",
+   "item",
+   "item_ver",
+   "level",
+   "submitted_by",
+   "source",
+   "batch",
+   "ts",
+   "note",
+   "extra",
+   "confirmed",
+   "confirmed_by",
+   "confirmed_at",
+   "consumed",
+   "consumed_ver",
+   "consumed_at",
+   "ingested_at"
+  ],
+  "rows": 82801,
+  "sum_sha256": "1fb44f80818c1196def4bf212dc304c071faadae85ed83fda3928f311b9b7ca4",
+  "gz_bytes": 29339509,
+  "sha256_gz": "9a2225e1d54c83a58b20cf40c342f7287d8b358a0fa93cd8d3c9a225475d1512"
+ },
+ "ctx_ruling": {
+  "cols": [
+   "ws",
+   "src_path",
+   "id",
+   "book",
+   "ts",
+   "src_line",
+   "raw",
+   "rev",
+   "ingested_at",
+   "row_sha"
+  ],
+  "rows": 61273,
+  "sum_sha256": "2b83bbe93a388d22a2e571a866ce58267c399531b97a8705c9135234cbbfa6d7",
+  "gz_bytes": 10807302,
+  "sha256_gz": "e6c86455b9c8ddfc78bdaf84c55d815012c85e2b3c3c5db48c107c9a6a07bcbc"
+ },
+ "decision_void_log": {
+  "cols": [
+   "seq",
+   "ws",
+   "id",
+   "row_json",
+   "void_by",
+   "reason",
+   "void_batch",
+   "at",
+   "restored_at"
+  ],
+  "rows": 1260,
+  "sum_sha256": "76f49d5402499a4e5c11fe17ad27eab365909526b8c674ca9519e9205c9ef5c1",
+  "gz_bytes": 73040,
+  "sha256_gz": "e81c0ac667d31f1ea1410af74ea247237321dc4ebf822143f27626a60d923a0c"
+ },
+ "_meta": {
+  "ws": "96mid1ogzk",
+  "books": [
+   "96mid1ogzk"
+  ],
+  "at": "2026-12-31T00:11:18Z",
+  "skipped": {
+   "changes": "版本账，不导出（另有分表／汇总方案）",
+   "pending_live": "触发器维护，恢复时自动重建",
+   "pending_vol_at": "触发器维护，恢复时自动重建",
+   "text_decision_change": "触发器维护的变更账"
+  }
+ },
+ "events": {
+  "cols": [
+   "ws",
+   "src_path",
+   "id",
+   "stream",
+   "book",
+   "batch",
+   "seq",
+   "kind",
+   "actor",
+   "reviewer",
+   "ts",
+   "payload_old",
+   "target_old",
+   "src_line",
+   "raw",
+   "rev",
+   "ingested_at",
+   "row_sha"
+  ],
+  "rows": 5790,
+  "sum_sha256": "407e712e3f03cb3009a429fdfdd7deeb02fa74ee721f90f509f311d49bc823d4",
+  "gz_bytes": 975003,
+  "sha256_gz": "d9e29d86945e912d644f9c938b3ba2bba25cc44974f4480bc35022cc937cfbaf"
+ }
+}
